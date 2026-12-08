@@ -1,0 +1,16 @@
+{
+  "primary_model": "flan_t5_xl",
+  "models": ["flan_t5_xl", "flan_t5_xxl", "gpt"],
+  "datasets": ["squad", "nq", "trivia", "musique", "hotpotqa", "2wikimultihopqa"],
+  "single_hop": ["squad", "nq", "trivia"],
+  "primary_metric": "exact_match",
+  "primary_budget": 1.0,
+  "budgets": [0.0, 0.5, 1.0, 1.5, 2.0, 3.0, 5.0],
+  "primary_comparators": ["mixture", "posterior_a"],
+  "seed": 42,
+  "bootstrap_replicates": 10000,
+  "lambda_log_grid": {"start": -4, "stop": 1, "count": 121},
+  "regularization": [0.1, 1.0, 10.0],
+  "near_duplicate_cosine": 0.92,
+  "threads": 1
+}

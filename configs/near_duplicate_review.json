@@ -1,0 +1,223 @@
+[
+  {
+    "a": [
+      "musique",
+      "2hop__109242_113442"
+    ],
+    "b": [
+      "musique",
+      "2hop__540035_113442"
+    ],
+    "cosine": 0.965834,
+    "same_question": true,
+    "review_reason": "Same entity and equivalent wording"
+  },
+  {
+    "a": [
+      "musique",
+      "3hop1__268450_503371_21711"
+    ],
+    "b": [
+      "musique",
+      "3hop1__609479_503371_21711"
+    ],
+    "cosine": 0.922667,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "3hop1__438364_443779_52195"
+    ],
+    "b": [
+      "musique",
+      "3hop1__489567_443779_52195"
+    ],
+    "cosine": 0.920009,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "3hop1__671542_651917_47686"
+    ],
+    "b": [
+      "musique",
+      "3hop1__671542_665330_47686"
+    ],
+    "cosine": 0.923381,
+    "same_question": false,
+    "review_reason": "Birth versus band formation changes the requested relation"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop2__71753_158279_70784_61381"
+    ],
+    "b": [
+      "musique",
+      "4hop2__71753_158279_70784_79935"
+    ],
+    "cosine": 0.927422,
+    "same_question": true,
+    "review_reason": "Same entity and equivalent wording"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__220945_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__257340_88460_30152_20999"
+    ],
+    "cosine": 0.933384,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__220945_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__426860_88460_30152_20999"
+    ],
+    "cosine": 0.947259,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__220945_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__839787_88460_30152_20999"
+    ],
+    "cosine": 0.932423,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__257340_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__426860_88460_30152_20999"
+    ],
+    "cosine": 0.935355,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__257340_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__839787_88460_30152_20999"
+    ],
+    "cosine": 0.922761,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__405277_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__754156_88460_30152_20999"
+    ],
+    "cosine": 0.926511,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__426860_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__839787_88460_30152_20999"
+    ],
+    "cosine": 0.934392,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__439878_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__577443_88460_30152_20999"
+    ],
+    "cosine": 0.95013,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__439878_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__650050_88460_30152_20999"
+    ],
+    "cosine": 0.931503,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__577443_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__638064_88460_30152_20999"
+    ],
+    "cosine": 0.925048,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__577443_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__650050_88460_30152_20999"
+    ],
+    "cosine": 0.93897,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  },
+  {
+    "a": [
+      "musique",
+      "4hop3__638064_88460_30152_20999"
+    ],
+    "b": [
+      "musique",
+      "4hop3__650050_88460_30152_20999"
+    ],
+    "cosine": 0.922415,
+    "same_question": false,
+    "review_reason": "A named entity or geographic reference changes"
+  }
+]
