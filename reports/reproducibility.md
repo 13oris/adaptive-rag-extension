@@ -48,3 +48,17 @@ python scripts/study_matched_cost.py
 Selector overhead on the Apple Silicon CPU was 1.26 ms p50 and 1.53 ms p95 for B+C.
 These are batch-1 routing measurements only. The question-independent mixture and Always-B
 have zero model work by definition. [Timing table](../results/tables/strategy_study/selector_timing.csv).
+
+## Frozen diagnostic tables
+
+After `score`, run `python scripts/study_frozen_diagnostics.py` against the same local
+run directory. The script verifies the frozen forecast and estimator hashes. It uses
+the development validation predictions for gain-bin boundaries and exports held-out
+error patterns, pairwise rescue and harm, confidence discrimination and C-step MAE.
+These diagnostics do not change the frozen decisions or the primary hypothesis tests.
+[Diagnostic manifest](../results/tables/strategy_study/diagnostics_manifest.json).
+
+The original full CPU run used local code commit
+`f214daa3ce8b44c483ebdb886c287702713b0723`. The experiment manifest keeps that
+run-time identifier. The same study code is present in the published history at
+`573f714`, where the local implementation was applied to the GitHub baseline.

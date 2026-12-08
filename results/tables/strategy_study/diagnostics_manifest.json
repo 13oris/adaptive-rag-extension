@@ -1,0 +1,13 @@
+{
+  "source_lock_sha256": "9fc51b25e47ddddf3ddaaa7669b495a720fd661b8fb42ceb2d427b23b81a6244",
+  "source_forecasts_sha256": "ff2c986d2c047566e059ebbe48df4dfc179e75a573e111d8f52acc581401eaea",
+  "diagnostic_code_sha256": "866e89e3b163b68709d4de2a48ce9c87e9772ab36427e8656d6790e2896fde30",
+  "bootstrap_replicates": 10000,
+  "output_sha256": {
+    "complexity_patterns.csv": "c952f956f083d9ac1e5a13489d2b9f2e916b18a639bc32b8a02c2470d2a6e890",
+    "arm_rescue_harm.csv": "2e7468a33b9d72ef45e3fffe852359a6ef2656d7cf5bec890cbed304fd464f96",
+    "confidence_discrimination.csv": "97dcb822f72723c8f0fb908d12effc79a25a6204f2943c727085b555e32b3b88",
+    "pairwise_gain_reliability.csv": "067a17c906890472239bb2c7dac474574c5d341e68e292afedc3c3812f7367eb",
+    "c_step_error.csv": "b38ae35809c7f2d89bf1a7658adf178ecb79541bf821396c26d3e4dff0f24b29"
+  }
+}

@@ -1,0 +1,32 @@
+test_adaptive_uses_composite_identity (test_replay.ReplayTests.test_adaptive_uses_composite_identity) ... ok
+test_archive_rejects_traversal_links_and_duplicates (test_replay.ReplayTests.test_archive_rejects_traversal_links_and_duplicates) ... ok
+test_deterministic_compressed_jsonl (test_replay.ReplayTests.test_deterministic_compressed_jsonl) ... ok
+test_duplicate_json_and_rows_are_rejected (test_replay.ReplayTests.test_duplicate_json_and_rows_are_rejected) ... ok
+test_id_alignment_tracks_both_missing_and_extra (test_replay.ReplayTests.test_id_alignment_tracks_both_missing_and_extra) ... ok
+test_leakage_is_dataset_scoped (test_replay.ReplayTests.test_leakage_is_dataset_scoped) ... ok
+test_missing_metrics_maintain_explicit_denominators (test_replay.ReplayTests.test_missing_metrics_maintain_explicit_denominators) ... ok
+test_missing_prediction_remains_json_null (test_replay.ReplayTests.test_missing_prediction_remains_json_null) ... ok
+test_musique_gold_uses_final_subquestion_and_context (test_replay.ReplayTests.test_musique_gold_uses_final_subquestion_and_context) ... ok
+test_steps_count_continuations_and_validate_ids (test_replay.ReplayTests.test_steps_count_continuations_and_validate_ids) ... ok
+test_upstream_prediction_cleanup (test_replay.ReplayTests.test_upstream_prediction_cleanup) ... ok
+test_budget_mix_and_fractional_oracle (test_strategy_study.StudyTests.test_budget_mix_and_fractional_oracle) ... ok
+test_cost_ties_use_low_cost_then_fixed_arm (test_strategy_study.StudyTests.test_cost_ties_use_low_cost_then_fixed_arm) ... ok
+test_cross_dataset_alias_and_raw_id_overlap (test_strategy_study.StudyTests.test_cross_dataset_alias_and_raw_id_overlap) ... ok
+test_group_bootstrap_preserves_cross_dataset_pairing (test_strategy_study.StudyTests.test_group_bootstrap_preserves_cross_dataset_pairing) ... ok
+test_reward_grid_is_direct_ridge_regression (test_strategy_study.StudyTests.test_reward_grid_is_direct_ridge_regression) ... ok
+test_test_outcome_mutation_does_not_reach_fit_loader (test_strategy_study.StudyTests.test_test_outcome_mutation_does_not_reach_fit_loader) ... ok
+test_label_tokenizer_contract (test_upstream_metrics.UpstreamMetricTests.test_label_tokenizer_contract) ... ok
+test_qa_metrics (test_upstream_metrics.UpstreamMetricTests.test_qa_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.044s
+
+OK
+
+Verification lock SHA256: fc21da21d15aa9c4608f0f0f0d8a66ee8528d5b464076bb958636ba79378e989
+Verified 54,000 unique strategy records across 108 complete replay cells.
+Verified composite query IDs and no active split overlap by raw ID, normalized text or group.
+Refitted all three generators with the same packages, split, hyperparameters and validation policy settings.
+All three models' test decisions and probability/cost forecasts reproduced byte for byte.
+Both fixed-baseline CSVs and 19 scientific and diagnostic CSVs reproduced byte for byte.
+The rerun's estimator serialization hashes and measured runtime differed.

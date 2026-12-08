@@ -7,20 +7,36 @@ single-step because that vertex maximized validation EM at this cap.
 
 ## Main test
 
-| FLAN-T5-XL policy | Validation steps | Test steps | EM (%) | F1 (%) | Accuracy (%) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| B+C · per-arm EM + predicted cost | 0.936 | 0.937 | 34.17 | 43.51 | 38.07 |
-| Validation-optimal mixture, B weight 1 | 1.000 | 1.000 | 34.83 | 44.32 | 38.87 |
-| Calibrated complexity posterior + common cost | 0.911 | 0.927 | 33.27 | 42.72 | 37.43 |
-| MBA-style reward ridge | 0.973 | 0.956 | 32.83 | 41.86 | 36.70 |
-| New clean complexity argmax, unconstrained | — | 2.133 | 37.37 | 47.28 | 42.30 |
-| Historical Adaptive-RAG, paper Table 1 | — | 2.17 | 37.17 | 46.94 | 42.10 |
-| Hindsight EM oracle, cap 1.0 | — | 0.554 | 45.97 | 50.22 | 46.60 |
+| FLAN-T5-XL policy | Validation steps | Test steps | EM (%) | F1 (%) | Accuracy (%) | Meets 1.0 cap |
+| --- | ---: | ---: | ---: | ---: | ---: | :---: |
+| Always No Retrieval | 0.000 | 0.000 | 14.87 | 21.12 | 15.97 | Yes |
+| Always Single-step | 1.000 | 1.000 | 34.83 | 44.32 | 38.87 | Yes |
+| Always Multi-step | 4.778 | 4.691 | 39.00 | 48.85 | 43.70 | No |
+| Clean Complexity Classifier | 2.142 | 2.133 | 37.37 | 47.28 | 42.30 | No |
+| Simple Cost-Sensitive Selector | 0.570 | 0.561 | 28.70 | 37.11 | 32.13 | Yes |
+| Uncertainty-Aware Selector + common cost | 0.911 | 0.927 | 33.27 | 42.71 | 37.43 | Yes |
+| MBA-RAG-style reward regression | 0.973 | 0.956 | 32.83 | 41.86 | 36.70 | Yes |
+| Multi-label Argmax | 4.171 | 4.055 | 39.10 | 48.93 | 43.73 | No |
+| Budget-matched mixture, B weight 1 | 1.000 | 1.000 | 34.83 | 44.32 | 38.87 | Yes |
+| Query-Level Utility Prediction | 0.936 | 0.937 | 34.17 | 43.51 | 38.07 | Yes |
+| Budget-Constrained Oracle | — | 0.554 | 45.97 | 50.22 | 46.60 | Yes |
 
-The historical row has no paired decisions. The clean model was newly fitted on development
-questions. The oracle can inspect correct answers retrospectively, so its scores are an upper
-bound for EM routing under the cap. Oracle F1 and accuracy are the values of its EM-optimal
-choices, not F1 or accuracy upper bounds.
+The clean classifier was fitted on development questions. The MBA-RAG-style selector
+uses full-information reward regression with the shared features. The oracle uses
+observed correct answers to compute the EM upper bound under the cap. Its F1 and accuracy
+score those EM-optimal choices.
+
+## Historical Adaptive-RAG
+
+| Generator | EM (%) | F1 (%) | Accuracy (%) | Steps/query |
+| --- | ---: | ---: | ---: | ---: |
+| FLAN-T5-XL | 37.17 | 46.94 | 42.10 | 2.17 |
+| FLAN-T5-XXL | 38.90 | 48.62 | 43.77 | 1.35 |
+| GPT-3.5-Turbo-Instruct | 37.97 | 50.91 | 48.97 | 1.03 |
+
+The paper scores serve as historical references. The paired tests use the frozen
+replay policies, for which individual routes are available.
+[Paper Tables 1 and 2](../results/tables/strategy_study/historical_adaptive.csv).
 
 ## Paired uncertainty
 
@@ -82,3 +98,9 @@ the A/C boundary vertex was calculated from the frozen validation C cost. Its we
 draw achieved 20.20% EM at 1.046 steps, exceeding the cap. This is a deliberately constrained
 random allocation and does not replace the stronger optimized mixture in the primary test.
 [Random allocation sensitivity](../results/tables/strategy_study/random_ac_sensitivity.csv).
+
+Across all seven caps, six FLAN-T5-XL, five FLAN-T5-XXL and seven GPT-3.5 policy/cap
+combinations exceeded their validation-set budgets on test. The metrics CSV retains
+the realized steps and violation magnitude for each combination. All three proposed
+policies met the primary 1.0-step cap. Original per-query latency and token usage are
+N/A. The separately measured CPU selector overhead describes only the router.
