@@ -1,0 +1,88 @@
+test_adaptive_uses_composite_identity (test_replay.ReplayTests.test_adaptive_uses_composite_identity) ... ok
+test_archive_rejects_traversal_links_and_duplicates (test_replay.ReplayTests.test_archive_rejects_traversal_links_and_duplicates) ... ok
+test_deterministic_compressed_jsonl (test_replay.ReplayTests.test_deterministic_compressed_jsonl) ... ok
+test_duplicate_json_and_rows_are_rejected (test_replay.ReplayTests.test_duplicate_json_and_rows_are_rejected) ... ok
+test_id_alignment_tracks_both_missing_and_extra (test_replay.ReplayTests.test_id_alignment_tracks_both_missing_and_extra) ... ok
+test_leakage_is_dataset_scoped (test_replay.ReplayTests.test_leakage_is_dataset_scoped) ... ok
+test_missing_metrics_maintain_explicit_denominators (test_replay.ReplayTests.test_missing_metrics_maintain_explicit_denominators) ... ok
+test_missing_prediction_remains_json_null (test_replay.ReplayTests.test_missing_prediction_remains_json_null) ... ok
+test_musique_gold_uses_final_subquestion_and_context (test_replay.ReplayTests.test_musique_gold_uses_final_subquestion_and_context) ... ok
+test_steps_count_continuations_and_validate_ids (test_replay.ReplayTests.test_steps_count_continuations_and_validate_ids) ... ok
+test_upstream_prediction_cleanup (test_replay.ReplayTests.test_upstream_prediction_cleanup) ... ok
+test_budget_mix_and_fractional_oracle (test_strategy_study.StudyTests.test_budget_mix_and_fractional_oracle) ... ok
+test_cost_ties_use_low_cost_then_fixed_arm (test_strategy_study.StudyTests.test_cost_ties_use_low_cost_then_fixed_arm) ... ok
+test_cross_dataset_alias_and_raw_id_overlap (test_strategy_study.StudyTests.test_cross_dataset_alias_and_raw_id_overlap) ... ok
+test_group_bootstrap_preserves_cross_dataset_pairing (test_strategy_study.StudyTests.test_group_bootstrap_preserves_cross_dataset_pairing) ... ok
+test_reward_grid_is_direct_ridge_regression (test_strategy_study.StudyTests.test_reward_grid_is_direct_ridge_regression) ... ok
+test_test_outcome_mutation_does_not_reach_fit_loader (test_strategy_study.StudyTests.test_test_outcome_mutation_does_not_reach_fit_loader) ... ok
+test_label_tokenizer_contract (test_upstream_metrics.UpstreamMetricTests.test_label_tokenizer_contract) ... ok
+test_qa_metrics (test_upstream_metrics.UpstreamMetricTests.test_qa_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.035s
+
+OK
+Validated 04_error_analysis.ipynb
+clean_argmax any_correct 1379 / 3000
+clean_argmax all_correct 324 / 3000
+clean_argmax all_wrong 1621 / 3000
+clean_argmax no_retrieval_sufficient 446 / 3000
+clean_argmax single_step_sufficient_when_a_wrong 704 / 3000
+clean_argmax multi_step_essential 229 / 3000
+clean_argmax a_to_b_rescue 704 / 3000
+clean_argmax a_to_b_harm 105 / 3000
+clean_argmax b_to_c_rescue 256 / 3000
+clean_argmax b_to_c_harm 131 / 3000
+clean_argmax c_no_em_improvement_over_b 2744 / 3000
+clean_argmax any_retrieval_harm_vs_a 122 / 3000
+clean_argmax selected_under_retrieval 141 / 3000
+clean_argmax selected_over_retrieval 2069 / 3000
+clean_argmax avoidable_em_failure 258 / 3000
+proposed_bc any_correct 1379 / 3000
+proposed_bc all_correct 324 / 3000
+proposed_bc all_wrong 1621 / 3000
+proposed_bc no_retrieval_sufficient 446 / 3000
+proposed_bc single_step_sufficient_when_a_wrong 704 / 3000
+proposed_bc multi_step_essential 229 / 3000
+proposed_bc a_to_b_rescue 704 / 3000
+proposed_bc a_to_b_harm 105 / 3000
+proposed_bc b_to_c_rescue 256 / 3000
+proposed_bc b_to_c_harm 131 / 3000
+proposed_bc c_no_em_improvement_over_b 2744 / 3000
+proposed_bc any_retrieval_harm_vs_a 122 / 3000
+proposed_bc selected_under_retrieval 255 / 3000
+proposed_bc selected_over_retrieval 1931 / 3000
+proposed_bc avoidable_em_failure 354 / 3000
+<IPython.core.display.Image object>
+<IPython.core.display.Image object>
+Failure examples: /Users/hjpark/Documents/Codex/2026-12-08/x20/outputs/adaptive-rag-extension/results/tables/strategy_study/failure_cases.csv
+Passed local notebook cells: 04_error_analysis.ipynb
+Validated 05_proposed_methods.ipynb
+/Users/hjpark/Documents/Codex/2026-12-08/x20/outputs/adaptive-rag-extension/results/raw/strategy_study/full/lock.json
+Passed local notebook cells: 05_proposed_methods.ipynb
+Validated 06_budget_evaluation.ipynb
+<IPython.core.display.Image object>
+/Users/hjpark/Documents/Codex/2026-12-08/x20/outputs/adaptive-rag-extension/results/tables/strategy_study/metrics.csv
+/Users/hjpark/Documents/Codex/2026-12-08/x20/outputs/adaptive-rag-extension/results/tables/strategy_study/bootstrap.csv
+Passed local notebook cells: 06_budget_evaluation.ipynb
+Validated 07_ablation_study.ipynb
+proposed_bc EM=34.17% steps=0.937
+posterior_a EM=33.27% steps=0.927
+posterior_raw EM=33.30% steps=0.926
+posterior_symmetric EM=32.03% steps=0.892
+posterior_class_cost EM=33.27% steps=0.899
+hard_common EM=30.73% steps=0.924
+simple_cost EM=28.70% steps=0.561
+constant_c EM=34.17% steps=0.937
+f1_target EM=35.27% steps=1.019
+mba_reward EM=32.83% steps=0.956
+confidence_escalation EM=14.87% steps=0.000
+mixture EM=34.83% steps=1.000
+budget_oracle EM=45.97% steps=0.554
+fractional_oracle EM=45.97% steps=0.554
+<IPython.core.display.Image object>
+Passed local notebook cells: 07_ablation_study.ipynb
+Validated 08_flan_t5_xl_validation.ipynb
+Live model loading and generation are disabled. Run Notebook 05 before opting in.
+Passed local notebook cells: 08_flan_t5_xl_validation.ipynb
+Reduced BM25 search and six-query pilot selection smoke passed without model generation.

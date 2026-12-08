@@ -11,3 +11,13 @@
 | Colab notebooks | Partially verified | All four notebooks and the ZIP bootstrap passed local execution; managed Colab runtime and Drive auth pending |
 | Automated tests | Verified | 13 unit tests, deterministic real replay, separate synthetic T5 CPU run and resume |
 | New selector | Deferred | Experiment design preserved pending historical baseline verification |
+
+## Follow-on strategy study
+
+The CPU study of B+C, clean complexity routing, posterior and asymmetric loss controls,
+MBA-style reward regression, mixtures and the budget oracle is complete for the three LLMs.
+The 1.0-step XL setting was primary. B+C met its budget and improved over the posterior
+comparator; it scored below the optimized mixture. All uncertainty intervals and observed
+budget violations are retained. The historical Adaptive-RAG router remains a paper-only
+reference. Notebook 08 is prepared as a separate reduced-corpus pilot.
+[Experimental results](../reports/experimental_results.md).

@@ -60,3 +60,14 @@ key. Raw archives and checkpoints are kept out of Git. The alignment audit gives
 missing fields, and classifier train/test overlap. The table `research/paper_tables.tsv` contains
 independent reference values for Tables 1, 2, 7 and 8. [Research analysis](research/original_adaptive_rag_analysis.md) ·
 [Experiment status](research/experiment_status.md) · [Coverage](results/tables/coverage.csv).
+
+
+## Budget-constrained strategy selection
+
+The follow-on CPU study uses the released caches and the frozen protocol in
+`research/work/`. All three generators retain their original candidate answers.
+FLAN-T5-XL, Exact Match and 1.0 retrieval-and-generate step per question define
+the primary analysis. See [experimental results](reports/experimental_results.md),
+[reproducibility](reports/reproducibility.md) and
+[the budget curve](results/figures/strategy_study/budget_vs_em.pdf).
+Notebooks 04–07 expose the analyses, and Notebook 08 prepares a separate reduced-corpus live pilot.

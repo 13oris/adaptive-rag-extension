@@ -1,0 +1,23 @@
+{
+  "evaluated_after_main_test": true,
+  "bound_to_main_lock_sha256": "9fc51b25e47ddddf3ddaaa7669b495a720fd661b8fb42ceb2d427b23b81a6244",
+  "coefficients_from_locked_validation_only": {
+    "flan_t5_xl": [
+      0.7906895344767239,
+      0.0,
+      0.20931046552327617
+    ],
+    "flan_t5_xxl": [
+      0.5246422893481717,
+      0.0,
+      0.47535771065182825
+    ],
+    "gpt": [
+      0.6551326412918108,
+      0.0,
+      0.34486735870818913
+    ]
+  },
+  "cap": 1.0,
+  "frozen_at_utc": "2026-12-08T02:46:13.979144+00:00"
+}
