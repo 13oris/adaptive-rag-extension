@@ -22,9 +22,9 @@ OpenAI Completion API, with a GPT-2 tokenizer for prompt-length estimation.
   and C (`ircot_qa`) interleaves BM25 retrieval and sentence generation before final QA. C’s
   exit controller terminates on answer extraction or its configured limits. Counting steps
   uses 0 for A, 1 for B, and one plus the number of `Exit? No.` lines for C.
-- Release runs use prompt set 1. A uses no-context direct QA demonstrations. B/C use demonstrations
-  with gold context and one distractor; C uses contextual CoT examples to generate reasoning
-  and a direct prompt for final QA. See the archived Jsonnet and the checksummed `prompts/`
+- Release runs use prompt set 1. A uses no-context QA demonstrations. B/C use demonstrations
+  with gold context and one distractor. FLAN uses direct final QA in A/B/C; GPT uses CoT final
+  QA in all three. C separately uses contextual CoT examples to generate reasoning. See the archived Jsonnet and the checksummed `prompts/`
   files (`*_qa_flan_t5.txt`, `*_qa_codex.txt`). The alignment audit records the exact instantiated
   config path and checksum for each released run.
 - Standard FLAN configs use a 6,000-token prompt budget and `max_length=200` passed as

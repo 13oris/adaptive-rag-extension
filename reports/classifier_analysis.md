@@ -6,7 +6,8 @@ Public archives include supervision and unlabeled inputs. [Original inference](h
 
 The extension validates distinct one-token encodings and expected EOS. The public T5-Large
 tokenizer uses A=71, B=272, C=205, EOS=1. Conditional route probabilities use the same
-first-token rule and are uncalibrated. Raw first-token logits and generation scores are
+first-token rule and are uncalibrated. Inference keeps the original 30-token generation
+length setting and stops after collecting the first decoder step. Raw first-token logits and generation scores are
 exported separately. An additional teacher-forced score sums full-vocabulary log probabilities
 for the label plus EOS. Sequence scores can rank the classes differently.
 

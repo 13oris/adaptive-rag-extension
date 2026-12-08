@@ -17,6 +17,10 @@ def label_tokens(tokenizer):
 
 def score_batch(model, tokenizer, questions, device):
     import torch
+    from transformers import StoppingCriteriaList
+
+    def first_step_complete(input_ids, scores, **kwargs):
+        return input_ids.shape[1] >= 2
 
     label_ids, eos = label_tokens(tokenizer)
     inputs = tokenizer(
@@ -25,7 +29,8 @@ def score_batch(model, tokenizer, questions, device):
     ).to(device)
     with torch.inference_mode():
         generated = model.generate(
-            **inputs, max_new_tokens=1, return_dict_in_generate=True, output_scores=True,
+            **inputs, max_length=30, return_dict_in_generate=True, output_scores=True,
+            stopping_criteria=StoppingCriteriaList([first_step_complete]),
         ).scores[0]
         if generated.shape != (len(questions), model.config.vocab_size):
             raise ValueError("Unexpected decoding shape; check checkpoint beam settings")
