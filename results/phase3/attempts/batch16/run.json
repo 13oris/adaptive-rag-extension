@@ -1,0 +1,116 @@
+{
+  "started_at": "2026-12-08T12:24:24.501+00:00",
+  "status": "stopped_for_memory_pressure",
+  "runtime": {
+    "architecture": "arm64",
+    "macos": "27.2.1",
+    "python": "3.12.6",
+    "packages": {
+      "torch": "2.9.1",
+      "transformers": "4.57.3",
+      "accelerate": "1.12.0",
+      "sentencepiece": "0.2.1",
+      "protobuf": "6.33.2",
+      "safetensors": "0.7.0",
+      "huggingface-hub": "0.36.2",
+      "psutil": "7.2.2"
+    },
+    "pytorch_environment": {
+      "PYTORCH_ENABLE_MPS_FALLBACK": "0",
+      "PYTORCH_MPS_HIGH_WATERMARK_RATIO": null,
+      "PYTORCH_MPS_LOW_WATERMARK_RATIO": null
+    }
+  },
+  "device": "mps:0",
+  "cpu_fallback": "disabled",
+  "base_repo": "google-t5/t5-large",
+  "base_revision": "150ebc2c4b72291e770f58e6057481c8d2ed331a",
+  "peft": "LoRA r8 alpha16 dropout0.05 q/v",
+  "locally_trained": true,
+  "seed": 13370,
+  "config": {
+    "output": "training",
+    "adapter_run": "full-fp32",
+    "precision": "fp32",
+    "epochs": 3,
+    "micro_batch": 16,
+    "accumulate": 1,
+    "pilot_updates": 0,
+    "learning_rate": 0.0001,
+    "telemetry_every": 8,
+    "gradient_checkpointing": false
+  },
+  "effective_batch": 16,
+  "label_ids": {
+    "A": 71,
+    "B": 272,
+    "C": 205
+  },
+  "eos_id": 1,
+  "trainable_parameters": 2359296,
+  "parameter_counts_by_dtype": {
+    "torch.float32": 740027392
+  },
+  "loaded_s": 2.4857089170254767,
+  "train_rows": 2582,
+  "validation_rows": 369,
+  "before_load": {
+    "rss_bytes": 376111104,
+    "peak_rss_bytes": 376111104,
+    "mps_live_bytes": 0,
+    "mps_driver_bytes": 475136,
+    "mps_recommended_max_bytes": 12713115648,
+    "host": {
+      "ram_total_bytes": 17179869184,
+      "ram_available_bytes": 9810509824,
+      "memory_pressure_free_percent": 75,
+      "memory_pressure_command": {
+        "exit_code": 0,
+        "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 75%",
+        "stderr": ""
+      },
+      "swap_command": {
+        "exit_code": 0,
+        "stdout": "total = 6144.00M  used = 5215.88M  free = 928.12M  (encrypted)",
+        "stderr": ""
+      },
+      "swap_used_bytes": 5469241344,
+      "memory_pressure_level": 1
+    }
+  },
+  "after_load": {
+    "rss_bytes": 433733632,
+    "peak_rss_bytes": 435503104,
+    "mps_live_bytes": 2960109568,
+    "mps_driver_bytes": 2967945216,
+    "mps_recommended_max_bytes": 12713115648,
+    "host": {
+      "ram_total_bytes": 17179869184,
+      "ram_available_bytes": 6683541504,
+      "memory_pressure_free_percent": 56,
+      "memory_pressure_command": {
+        "exit_code": 0,
+        "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 56%",
+        "stderr": ""
+      },
+      "swap_command": {
+        "exit_code": 0,
+        "stdout": "total = 6144.00M  used = 5215.88M  free = 928.12M  (encrypted)",
+        "stderr": ""
+      },
+      "swap_used_bytes": 5469241344,
+      "memory_pressure_level": 1
+    }
+  },
+  "locked_split_sha256": {
+    "train": "32f4ebdda13fbf1b8ea280e039d447bf7885a3ebb1484936bf9d4bfd30d358e5",
+    "validation": "11c77c1a13920e7efc5d4138e311f2fa61dbca6966c4559e0f525058b2fe51bd"
+  },
+  "max_train_input_tokens": 93,
+  "epochs_completed": [],
+  "finished_at": "2026-12-08T12:28:41.027+00:00",
+  "recorded_updates": 157,
+  "reason": "Operator interrupted the local process after MPS driver allocations exceeded the recommended working set and system memory pressure reached warning.",
+  "observed_driver_max_bytes": 15922741248,
+  "observed_system_swap_max_bytes": 8314683392
+}

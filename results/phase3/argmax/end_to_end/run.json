@@ -1,0 +1,239 @@
+{
+  "started_at": "2026-12-08T12:40:04.610+00:00",
+  "status": "pass",
+  "classifier": {
+    "started_at": "2026-12-08T12:38:56.593+00:00",
+    "mode": "route",
+    "status": "pass",
+    "model_type": "locally trained LoRA",
+    "adapter_sha256": "8b379b629aba6c4cd69e299462e7f321d9622384a1511387ee357d642e3fa5e2",
+    "best_epoch": 3,
+    "precision": "fp32",
+    "device": "mps:0",
+    "cpu_fallback": "disabled",
+    "before_load": {
+      "rss_bytes": 370245632,
+      "peak_rss_bytes": 370245632,
+      "mps_live_bytes": 0,
+      "mps_driver_bytes": 475136,
+      "mps_recommended_max_bytes": 12713115648,
+      "host": {
+        "ram_total_bytes": 17179869184,
+        "ram_available_bytes": 9642115072,
+        "memory_pressure_free_percent": 79,
+        "memory_pressure_command": {
+          "exit_code": 0,
+          "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 79%",
+          "stderr": ""
+        },
+        "swap_command": {
+          "exit_code": 0,
+          "stdout": "total = 7168.00M  used = 5770.88M  free = 1397.12M  (encrypted)",
+          "stderr": ""
+        },
+        "swap_used_bytes": 6051201024
+      }
+    },
+    "load_s": 1.0089995000162162,
+    "label_token_ids": {
+      "A": 71,
+      "B": 272,
+      "C": 205
+    },
+    "decoder_start_id": 0,
+    "eos_id": 1,
+    "after_load": {
+      "rss_bytes": 434192384,
+      "peak_rss_bytes": 438468608,
+      "mps_live_bytes": 2960109568,
+      "mps_driver_bytes": 2976350208,
+      "mps_recommended_max_bytes": 12713115648,
+      "host": {
+        "ram_total_bytes": 17179869184,
+        "ram_available_bytes": 6993690624,
+        "memory_pressure_free_percent": 60,
+        "memory_pressure_command": {
+          "exit_code": 0,
+          "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%",
+          "stderr": ""
+        },
+        "swap_command": {
+          "exit_code": 0,
+          "stdout": "total = 7168.00M  used = 5770.88M  free = 1397.12M  (encrypted)",
+          "stderr": ""
+        },
+        "swap_used_bytes": 6051201024
+      }
+    },
+    "warmup_s": 0.2817382079665549,
+    "rows": 3,
+    "end_to_end_qa_roster": [
+      "2hop__511176_22458",
+      "3hop1__454441_55349_651302",
+      "4hop1__668178_765799_282674_759393"
+    ],
+    "finished_at": "2026-12-08T12:38:58.367+00:00",
+    "final_memory": {
+      "rss_bytes": 540590080,
+      "peak_rss_bytes": 540590080,
+      "mps_live_bytes": 2960109568,
+      "mps_driver_bytes": 3004039168,
+      "mps_recommended_max_bytes": 12713115648,
+      "host": {
+        "ram_total_bytes": 17179869184,
+        "ram_available_bytes": 6993674240,
+        "memory_pressure_free_percent": 60,
+        "memory_pressure_command": {
+          "exit_code": 0,
+          "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%",
+          "stderr": ""
+        },
+        "swap_command": {
+          "exit_code": 0,
+          "stdout": "total = 7168.00M  used = 5770.88M  free = 1397.12M  (encrypted)",
+          "stderr": ""
+        },
+        "swap_used_bytes": 6051201024
+      }
+    }
+  },
+  "generator": {
+    "model_name": "flan-t5-xl",
+    "device": "mps:0",
+    "cpu_fallback": "disabled",
+    "input_token_limit": 6000,
+    "encoder_attention": {
+      "threshold": 1024,
+      "block_size": 256
+    },
+    "load": {
+      "tokenizer_load_s": 0.10024620802141726,
+      "model_load_s": 44.98586608399637,
+      "parameter_devices": [
+        "mps:0"
+      ],
+      "parameter_dtypes": [
+        "torch.float16",
+        "torch.float32"
+      ],
+      "parameter_counts_by_dtype": {
+        "torch.float16": 2346440704,
+        "torch.float32": 503316480
+      },
+      "parameter_count": 2849757184,
+      "status": "loaded",
+      "after_load": {
+        "rss_bytes": 54968320,
+        "peak_rss_bytes": 417284096,
+        "mps_live_bytes": 6706147328,
+        "mps_driver_bytes": 7657177088,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 4354162688,
+          "memory_pressure_free_percent": 33,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 33%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 8192.00M  used = 7076.00M  free = 1116.00M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 7419723776
+        }
+      }
+    }
+  },
+  "retriever": {
+    "service": "phase2-music-bm25",
+    "model": "BM25",
+    "elasticsearch": "8.19.9",
+    "lucene": "9.12.2"
+  },
+  "phase2_live_pipeline_commit": "d97ae9d",
+  "prompt_budget": 6000,
+  "generator_warmup": [
+    {
+      "kind": "generation",
+      "prompt_sha256": "115049a298532be2f181edb03f766770c0db84c22aff39003fec340deaec7545",
+      "request": {
+        "max_length": 8
+      },
+      "service_s": 0.8869564579799771,
+      "wall_s": 0.9872210000175983,
+      "generated_texts": [
+        "paris"
+      ],
+      "generated_num_tokens": [
+        4
+      ],
+      "run_time_in_seconds": 0.8869564579799771,
+      "model_name": "flan-t5-xl",
+      "input_tokens": 8,
+      "output_tokens": 3,
+      "ended_with_eos": true,
+      "device": "mps:0",
+      "cpu_fallback": "disabled",
+      "memory_before": {
+        "rss_bytes": 80412672,
+        "peak_rss_bytes": 417284096,
+        "mps_live_bytes": 6706155776,
+        "mps_driver_bytes": 7657177088,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 8875606016,
+          "memory_pressure_free_percent": 79,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 79%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 8192.00M  used = 6996.00M  free = 1196.00M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 7335837696
+        }
+      },
+      "sampled_peak_memory": {
+        "rss_bytes": 224591872,
+        "peak_rss_bytes": 417284096,
+        "mps_live_bytes": 6709991168,
+        "mps_driver_bytes": 7677050880,
+        "mps_recommended_max_bytes": 12713115648
+      },
+      "memory_after": {
+        "rss_bytes": 227508224,
+        "peak_rss_bytes": 417284096,
+        "mps_live_bytes": 6709797888,
+        "mps_driver_bytes": 7677034496,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 3745644544,
+          "memory_pressure_free_percent": 33,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 33%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 8192.00M  used = 6964.00M  free = 1228.00M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 7302283264
+        }
+      }
+    }
+  ],
+  "finished_at": "2026-12-08T12:50:40.906+00:00",
+  "attempted": 3,
+  "passed": 3,
+  "cold_pipeline_wall_s": 704.313
+}

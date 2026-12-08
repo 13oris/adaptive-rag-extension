@@ -25,3 +25,6 @@ __pycache__/
 
 # Phase 2 reruns stay separate from the recorded live smoke evidence.
 /results/phase2/reproduced/
+
+# Phase 3 reruns and native plotting caches
+/results/phase3/reproduced/

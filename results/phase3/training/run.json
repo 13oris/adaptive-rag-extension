@@ -1,0 +1,185 @@
+{
+  "started_at": "2026-12-08T12:29:21.284+00:00",
+  "status": "pass",
+  "runtime": {
+    "architecture": "arm64",
+    "macos": "27.2.1",
+    "python": "3.12.6",
+    "packages": {
+      "torch": "2.9.1",
+      "transformers": "4.57.3",
+      "accelerate": "1.12.0",
+      "sentencepiece": "0.2.1",
+      "protobuf": "6.33.2",
+      "safetensors": "0.7.0",
+      "huggingface-hub": "0.36.2",
+      "psutil": "7.2.2"
+    },
+    "pytorch_environment": {
+      "PYTORCH_ENABLE_MPS_FALLBACK": "0",
+      "PYTORCH_MPS_HIGH_WATERMARK_RATIO": null,
+      "PYTORCH_MPS_LOW_WATERMARK_RATIO": null
+    }
+  },
+  "device": "mps:0",
+  "cpu_fallback": "disabled",
+  "base_repo": "google-t5/t5-large",
+  "base_revision": "150ebc2c4b72291e770f58e6057481c8d2ed331a",
+  "peft": "LoRA r8 alpha16 dropout0.05 q/v",
+  "locally_trained": true,
+  "seed": 13370,
+  "config": {
+    "output": "training",
+    "adapter_run": "full-fp32-batch8",
+    "precision": "fp32",
+    "epochs": 3,
+    "micro_batch": 8,
+    "accumulate": 2,
+    "pilot_updates": 0,
+    "learning_rate": 0.0001,
+    "telemetry_every": 8,
+    "cache_every": 4,
+    "gradient_checkpointing": false
+  },
+  "effective_batch": 16,
+  "label_ids": {
+    "A": 71,
+    "B": 272,
+    "C": 205
+  },
+  "eos_id": 1,
+  "trainable_parameters": 2359296,
+  "parameter_counts_by_dtype": {
+    "torch.float32": 740027392
+  },
+  "loaded_s": 2.1962538749794476,
+  "train_rows": 2582,
+  "validation_rows": 369,
+  "before_load": {
+    "rss_bytes": 374931456,
+    "peak_rss_bytes": 374931456,
+    "mps_live_bytes": 0,
+    "mps_driver_bytes": 475136,
+    "mps_recommended_max_bytes": 12713115648,
+    "host": {
+      "ram_total_bytes": 17179869184,
+      "ram_available_bytes": 11386208256,
+      "memory_pressure_free_percent": 81,
+      "memory_pressure_command": {
+        "exit_code": 0,
+        "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 81%",
+        "stderr": ""
+      },
+      "swap_command": {
+        "exit_code": 0,
+        "stdout": "total = 8192.00M  used = 7034.19M  free = 1157.81M  (encrypted)",
+        "stderr": ""
+      },
+      "swap_used_bytes": 7375880192,
+      "memory_pressure_level": 1
+    }
+  },
+  "after_load": {
+    "rss_bytes": 435273728,
+    "peak_rss_bytes": 438108160,
+    "mps_live_bytes": 2960109568,
+    "mps_driver_bytes": 2967945216,
+    "mps_recommended_max_bytes": 12713115648,
+    "host": {
+      "ram_total_bytes": 17179869184,
+      "ram_available_bytes": 8323809280,
+      "memory_pressure_free_percent": 63,
+      "memory_pressure_command": {
+        "exit_code": 0,
+        "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 63%",
+        "stderr": ""
+      },
+      "swap_command": {
+        "exit_code": 0,
+        "stdout": "total = 8192.00M  used = 7034.19M  free = 1157.81M  (encrypted)",
+        "stderr": ""
+      },
+      "swap_used_bytes": 7375880192,
+      "memory_pressure_level": 1
+    }
+  },
+  "locked_split_sha256": {
+    "train": "32f4ebdda13fbf1b8ea280e039d447bf7885a3ebb1484936bf9d4bfd30d358e5",
+    "validation": "11c77c1a13920e7efc5d4138e311f2fa61dbca6966c4559e0f525058b2fe51bd"
+  },
+  "max_train_input_tokens": 93,
+  "epochs_completed": [
+    {
+      "epoch": 1,
+      "updates": 162,
+      "examples": 2582,
+      "mean_train_loss": 8.17140680036427,
+      "adapter": "epoch-01",
+      "validation": {
+        "rows": 369,
+        "accuracy": 0.46883468834688347,
+        "macro_f1": 0.32527837005448945,
+        "nll": 1.0156584960989314
+      },
+      "adapter_sha256": "2b3aeb3277390e5b82bb683a65ca5be79c23a3bcff5ec521e36796010ba36c73"
+    },
+    {
+      "epoch": 2,
+      "updates": 162,
+      "examples": 2582,
+      "mean_train_loss": 0.5833881550732954,
+      "adapter": "epoch-02",
+      "validation": {
+        "rows": 369,
+        "accuracy": 0.5962059620596206,
+        "macro_f1": 0.4125096129197641,
+        "nll": 0.8643711919423289
+      },
+      "adapter_sha256": "9a23413c2261b99c260b15ee71cdce05d592d959f92db908c0cbb07f07d20d7e"
+    },
+    {
+      "epoch": 3,
+      "updates": 162,
+      "examples": 2582,
+      "mean_train_loss": 0.47875723481914145,
+      "adapter": "epoch-03",
+      "validation": {
+        "rows": 369,
+        "accuracy": 0.6043360433604336,
+        "macro_f1": 0.4144603505574927,
+        "nll": 0.8428406505409105
+      },
+      "adapter_sha256": "8b379b629aba6c4cd69e299462e7f321d9622384a1511387ee357d642e3fa5e2"
+    }
+  ],
+  "best_epoch": 3,
+  "best_adapter": "epoch-03",
+  "best_adapter_sha256": "8b379b629aba6c4cd69e299462e7f321d9622384a1511387ee357d642e3fa5e2",
+  "completed_updates": 486,
+  "training_wall_s": 529.9020312910434,
+  "final_memory": {
+    "rss_bytes": 726417408,
+    "peak_rss_bytes": 987643904,
+    "mps_live_bytes": 3015176192,
+    "mps_driver_bytes": 3818307584,
+    "mps_recommended_max_bytes": 12713115648,
+    "host": {
+      "ram_total_bytes": 17179869184,
+      "ram_available_bytes": 6946553856,
+      "memory_pressure_free_percent": 59,
+      "memory_pressure_command": {
+        "exit_code": 0,
+        "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+        "stderr": ""
+      },
+      "swap_command": {
+        "exit_code": 0,
+        "stdout": "total = 8192.00M  used = 6482.12M  free = 1709.88M  (encrypted)",
+        "stderr": ""
+      },
+      "swap_used_bytes": 6797000704,
+      "memory_pressure_level": 1
+    }
+  },
+  "finished_at": "2026-12-08T12:38:13.721+00:00"
+}
