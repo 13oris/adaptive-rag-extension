@@ -1,0 +1,1068 @@
+{
+  "started_at": "2026-12-08T08:43:20.267+00:00",
+  "runtime": {
+    "architecture": "arm64",
+    "macos": "27.2.1",
+    "python": "3.12.6",
+    "packages": {
+      "torch": "2.9.1",
+      "transformers": "4.57.3",
+      "accelerate": "1.12.0",
+      "sentencepiece": "0.2.1",
+      "protobuf": "6.33.2",
+      "safetensors": "0.7.0",
+      "huggingface-hub": "0.36.2",
+      "psutil": "7.2.2"
+    },
+    "pytorch_environment": {
+      "PYTORCH_ENABLE_MPS_FALLBACK": "0",
+      "PYTORCH_MPS_HIGH_WATERMARK_RATIO": null,
+      "PYTORCH_MPS_LOW_WATERMARK_RATIO": null
+    }
+  },
+  "mode": "suite",
+  "requested_models": [
+    "t5-large"
+  ],
+  "device": "mps",
+  "precision": "fp16",
+  "batch_size": 1,
+  "max_new_tokens": 24,
+  "target_stress_s": null,
+  "mps_cpu_fallback": "disabled",
+  "status": "pass",
+  "models": [
+    {
+      "name": "t5-large",
+      "repo": "google-t5/t5-large",
+      "revision": "150ebc2c4b72291e770f58e6057481c8d2ed331a",
+      "status": "pass",
+      "rows": [
+        {
+          "case": "short_01",
+          "device": "mps:0",
+          "inference_s": 1.7161431250278838,
+          "tokenization_and_transfer_s": 0.006034166028257459,
+          "input_tokens": 9,
+          "output_tokens": 12,
+          "generated_ids": [
+            32099,
+            1919,
+            32098,
+            37,
+            1784,
+            13,
+            1410,
+            19,
+            1919,
+            3,
+            5,
+            1
+          ],
+          "text": "Paris The capital of France is Paris .",
+          "text_with_special_tokens": "<extra_id_0> Paris <extra_id_1> The capital of France is Paris .</s>",
+          "expected": "Paris",
+          "contains_expected": true,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": false,
+          "ended_with_eos": true,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -3.96484375
+            },
+            {
+              "id": 3,
+              "logit": -18.984375
+            },
+            {
+              "id": 1,
+              "logit": -20.65625
+            },
+            {
+              "id": 6,
+              "logit": -20.859375
+            },
+            {
+              "id": 5,
+              "logit": -20.90625
+            }
+          ],
+          "memory": {
+            "rss_bytes": 300384256,
+            "peak_rss_bytes": 334512128,
+            "mps_live_bytes": 1882112768,
+            "mps_driver_bytes": 2981150720,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "The capital of France is <extra_id_0>.",
+          "stage": "smoke"
+        },
+        {
+          "case": "short_01",
+          "device": "mps:0",
+          "inference_s": 0.7872389589902014,
+          "tokenization_and_transfer_s": 0.0010361659806221724,
+          "input_tokens": 9,
+          "output_tokens": 12,
+          "generated_ids": [
+            32099,
+            1919,
+            32098,
+            37,
+            1784,
+            13,
+            1410,
+            19,
+            1919,
+            3,
+            5,
+            1
+          ],
+          "text": "Paris The capital of France is Paris .",
+          "text_with_special_tokens": "<extra_id_0> Paris <extra_id_1> The capital of France is Paris .</s>",
+          "expected": "Paris",
+          "contains_expected": true,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": false,
+          "ended_with_eos": true,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -3.96484375
+            },
+            {
+              "id": 3,
+              "logit": -18.984375
+            },
+            {
+              "id": 1,
+              "logit": -20.65625
+            },
+            {
+              "id": 6,
+              "logit": -20.859375
+            },
+            {
+              "id": 5,
+              "logit": -20.90625
+            }
+          ],
+          "memory": {
+            "rss_bytes": 310132736,
+            "peak_rss_bytes": 334512128,
+            "mps_live_bytes": 1881746432,
+            "mps_driver_bytes": 2981150720,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "The capital of France is <extra_id_0>.",
+          "stage": "expanded"
+        },
+        {
+          "case": "short_02",
+          "device": "mps:0",
+          "inference_s": 2.2764631250174716,
+          "tokenization_and_transfer_s": 0.0011723749921657145,
+          "input_tokens": 8,
+          "output_tokens": 24,
+          "generated_ids": [
+            32099,
+            3,
+            5,
+            32098,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5
+          ],
+          "text": ". . . . . . . . . . .",
+          "text_with_special_tokens": "<extra_id_0> . <extra_id_1> . . . . . . . . . .",
+          "expected": "Mars",
+          "contains_expected": false,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": true,
+          "ended_with_eos": false,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -4.14453125
+            },
+            {
+              "id": 3,
+              "logit": -19.40625
+            },
+            {
+              "id": 5,
+              "logit": -20.890625
+            },
+            {
+              "id": 1,
+              "logit": -20.90625
+            },
+            {
+              "id": 37,
+              "logit": -21.21875
+            }
+          ],
+          "memory": {
+            "rss_bytes": 427376640,
+            "peak_rss_bytes": 427376640,
+            "mps_live_bytes": 1884751616,
+            "mps_driver_bytes": 3006562304,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "The Red Planet is <extra_id_0>.",
+          "stage": "expanded"
+        },
+        {
+          "case": "short_03",
+          "device": "mps:0",
+          "inference_s": 2.017409084015526,
+          "tokenization_and_transfer_s": 0.0012075419654138386,
+          "input_tokens": 9,
+          "output_tokens": 24,
+          "generated_ids": [
+            32099,
+            13,
+            32098,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3
+          ],
+          "text": "of . . . . . . . . . .",
+          "text_with_special_tokens": "<extra_id_0> of <extra_id_1> . . . . . . . . . .",
+          "expected": "H2O",
+          "contains_expected": false,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": true,
+          "ended_with_eos": false,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -3.845703125
+            },
+            {
+              "id": 3,
+              "logit": -21.015625
+            },
+            {
+              "id": 5,
+              "logit": -22.734375
+            },
+            {
+              "id": 1,
+              "logit": -22.734375
+            },
+            {
+              "id": 6,
+              "logit": -22.9375
+            }
+          ],
+          "memory": {
+            "rss_bytes": 438370304,
+            "peak_rss_bytes": 438370304,
+            "mps_live_bytes": 1884747776,
+            "mps_driver_bytes": 3006562304,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "Water has the chemical formula <extra_id_0>.",
+          "stage": "expanded"
+        },
+        {
+          "case": "short_04",
+          "device": "mps:0",
+          "inference_s": 1.2143577499664389,
+          "tokenization_and_transfer_s": 0.0014240409946069121,
+          "input_tokens": 9,
+          "output_tokens": 14,
+          "generated_ids": [
+            32099,
+            4599,
+            18191,
+            32098,
+            5845,
+            1655,
+            47,
+            1545,
+            57,
+            4599,
+            18191,
+            3,
+            5,
+            1
+          ],
+          "text": "William Shakespeare Hamlet was written by William Shakespeare .",
+          "text_with_special_tokens": "<extra_id_0> William Shakespeare <extra_id_1> Hamlet was written by William Shakespeare .</s>",
+          "expected": "William Shakespeare",
+          "contains_expected": true,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": false,
+          "ended_with_eos": true,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -5.71484375
+            },
+            {
+              "id": 3,
+              "logit": -20.3125
+            },
+            {
+              "id": 5,
+              "logit": -21.375
+            },
+            {
+              "id": 6,
+              "logit": -21.421875
+            },
+            {
+              "id": 11,
+              "logit": -21.609375
+            }
+          ],
+          "memory": {
+            "rss_bytes": 441761792,
+            "peak_rss_bytes": 441761792,
+            "mps_live_bytes": 1882074880,
+            "mps_driver_bytes": 3006562304,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "Hamlet was written by <extra_id_0>.",
+          "stage": "expanded"
+        },
+        {
+          "case": "short_05",
+          "device": "mps:0",
+          "inference_s": 1.9332730839960277,
+          "tokenization_and_transfer_s": 0.0012459580320864916,
+          "input_tokens": 7,
+          "output_tokens": 24,
+          "generated_ids": [
+            32099,
+            386,
+            32098,
+            3,
+            9,
+            1530,
+            11,
+            3,
+            9,
+            1247,
+            5,
+            32097,
+            386,
+            32096,
+            386,
+            32095,
+            71,
+            19938,
+            65,
+            386,
+            4458,
+            5,
+            71,
+            19938
+          ],
+          "text": "three a center and a base. three three A triangle has three sides. A triangle",
+          "text_with_special_tokens": "<extra_id_0> three <extra_id_1> a center and a base. <extra_id_2> three <extra_id_3> three <extra_id_4> A triangle has three sides. A triangle",
+          "expected": "three",
+          "contains_expected": true,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": false,
+          "ended_with_eos": false,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -2.4609375
+            },
+            {
+              "id": 3,
+              "logit": -20.765625
+            },
+            {
+              "id": 5,
+              "logit": -22.390625
+            },
+            {
+              "id": 1,
+              "logit": -22.625
+            },
+            {
+              "id": 71,
+              "logit": -22.78125
+            }
+          ],
+          "memory": {
+            "rss_bytes": 457441280,
+            "peak_rss_bytes": 457441280,
+            "mps_live_bytes": 1884747776,
+            "mps_driver_bytes": 3006595072,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "A triangle has <extra_id_0> sides.",
+          "stage": "expanded"
+        },
+        {
+          "case": "short_06",
+          "device": "mps:0",
+          "inference_s": 2.016113707970362,
+          "tokenization_and_transfer_s": 0.0018702910165302455,
+          "input_tokens": 9,
+          "output_tokens": 24,
+          "generated_ids": [
+            32099,
+            2557,
+            32098,
+            2015,
+            5431,
+            19,
+            8,
+            2015,
+            5431,
+            19,
+            8,
+            2015,
+            5431,
+            19,
+            8,
+            2015,
+            5431,
+            19,
+            8,
+            2015,
+            5431,
+            19,
+            8,
+            2015
+          ],
+          "text": "Indian largest ocean is the largest ocean is the largest ocean is the largest ocean is the largest ocean is the largest",
+          "text_with_special_tokens": "<extra_id_0> Indian <extra_id_1> largest ocean is the largest ocean is the largest ocean is the largest ocean is the largest ocean is the largest",
+          "expected": "Pacific",
+          "contains_expected": false,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": true,
+          "ended_with_eos": false,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -3.130859375
+            },
+            {
+              "id": 3,
+              "logit": -22.15625
+            },
+            {
+              "id": 5,
+              "logit": -24.1875
+            },
+            {
+              "id": 1,
+              "logit": -24.375
+            },
+            {
+              "id": 6,
+              "logit": -24.421875
+            }
+          ],
+          "memory": {
+            "rss_bytes": 463126528,
+            "peak_rss_bytes": 463126528,
+            "mps_live_bytes": 1884747776,
+            "mps_driver_bytes": 3006595072,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "The largest ocean is the <extra_id_0> Ocean.",
+          "stage": "expanded"
+        },
+        {
+          "case": "short_07",
+          "device": "mps:0",
+          "inference_s": 2.012568166013807,
+          "tokenization_and_transfer_s": 0.001229999994393438,
+          "input_tokens": 8,
+          "output_tokens": 24,
+          "generated_ids": [
+            32099,
+            339,
+            32098,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3
+          ],
+          "text": "free . . . . . . . . . .",
+          "text_with_special_tokens": "<extra_id_0> free <extra_id_1> . . . . . . . . . .",
+          "expected": "January",
+          "contains_expected": false,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": true,
+          "ended_with_eos": false,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -3.431640625
+            },
+            {
+              "id": 3,
+              "logit": -18.28125
+            },
+            {
+              "id": 1,
+              "logit": -19.6875
+            },
+            {
+              "id": 5,
+              "logit": -19.90625
+            },
+            {
+              "id": 6,
+              "logit": -20.296875
+            }
+          ],
+          "memory": {
+            "rss_bytes": 465747968,
+            "peak_rss_bytes": 465747968,
+            "mps_live_bytes": 1884747776,
+            "mps_driver_bytes": 3006595072,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "The first month is <extra_id_0>.",
+          "stage": "expanded"
+        },
+        {
+          "case": "short_08",
+          "device": "mps:0",
+          "inference_s": 2.1012497089686804,
+          "tokenization_and_transfer_s": 0.0011199580039829016,
+          "input_tokens": 9,
+          "output_tokens": 24,
+          "generated_ids": [
+            32099,
+            827,
+            32098,
+            5,
+            32097,
+            827,
+            45,
+            8,
+            1997,
+            32096,
+            827,
+            45,
+            8,
+            1997,
+            32095,
+            6041,
+            7,
+            8074,
+            827,
+            383,
+            1202,
+            17282,
+            5,
+            32094
+          ],
+          "text": "energy. energy from the sun energy from the sun Plants absorb energy during photosynthesis.",
+          "text_with_special_tokens": "<extra_id_0> energy <extra_id_1> . <extra_id_2> energy from the sun <extra_id_3> energy from the sun <extra_id_4> Plants absorb energy during photosynthesis. <extra_id_5>",
+          "expected": "carbon dioxide",
+          "contains_expected": false,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": false,
+          "ended_with_eos": false,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -3.90625
+            },
+            {
+              "id": 3,
+              "logit": -21.921875
+            },
+            {
+              "id": 6,
+              "logit": -24.453125
+            },
+            {
+              "id": 1,
+              "logit": -24.6875
+            },
+            {
+              "id": 5,
+              "logit": -24.703125
+            }
+          ],
+          "memory": {
+            "rss_bytes": 467402752,
+            "peak_rss_bytes": 467402752,
+            "mps_live_bytes": 1884747776,
+            "mps_driver_bytes": 3006595072,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "Plants absorb <extra_id_0> during photosynthesis.",
+          "stage": "expanded"
+        },
+        {
+          "case": "short_09",
+          "device": "mps:0",
+          "inference_s": 2.007546957989689,
+          "tokenization_and_transfer_s": 0.000993166002444923,
+          "input_tokens": 9,
+          "output_tokens": 24,
+          "generated_ids": [
+            32099,
+            3,
+            5,
+            3,
+            5,
+            32098,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5,
+            3,
+            5
+          ],
+          "text": ". . . . . . . . . . .",
+          "text_with_special_tokens": "<extra_id_0> . . <extra_id_1> . . . . . . . . .",
+          "expected": "56",
+          "contains_expected": false,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": true,
+          "ended_with_eos": false,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -3.49609375
+            },
+            {
+              "id": 3,
+              "logit": -19.40625
+            },
+            {
+              "id": 5,
+              "logit": -21.6875
+            },
+            {
+              "id": 1,
+              "logit": -21.8125
+            },
+            {
+              "id": 6,
+              "logit": -21.890625
+            }
+          ],
+          "memory": {
+            "rss_bytes": 469876736,
+            "peak_rss_bytes": 469876736,
+            "mps_live_bytes": 1884747776,
+            "mps_driver_bytes": 3006595072,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "Seven times eight equals <extra_id_0>.",
+          "stage": "expanded"
+        },
+        {
+          "case": "short_10",
+          "device": "mps:0",
+          "inference_s": 1.1891163340187632,
+          "tokenization_and_transfer_s": 0.0010114170145243406,
+          "input_tokens": 10,
+          "output_tokens": 13,
+          "generated_ids": [
+            32099,
+            10438,
+            32098,
+            10438,
+            19,
+            3,
+            4894,
+            1069,
+            16,
+            10438,
+            3,
+            5,
+            1
+          ],
+          "text": "Egypt Egypt is mainly located in Egypt .",
+          "text_with_special_tokens": "<extra_id_0> Egypt <extra_id_1> Egypt is mainly located in Egypt .</s>",
+          "expected": "Africa",
+          "contains_expected": false,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": false,
+          "ended_with_eos": true,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -4.91015625
+            },
+            {
+              "id": 3,
+              "logit": -21.78125
+            },
+            {
+              "id": 1,
+              "logit": -23.5
+            },
+            {
+              "id": 5,
+              "logit": -23.59375
+            },
+            {
+              "id": 6,
+              "logit": -23.609375
+            }
+          ],
+          "memory": {
+            "rss_bytes": 481050624,
+            "peak_rss_bytes": 481050624,
+            "mps_live_bytes": 1881952512,
+            "mps_driver_bytes": 3006644224,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "Egypt is mainly located in <extra_id_0>.",
+          "stage": "expanded"
+        },
+        {
+          "case": "context_budget_512",
+          "device": "mps:0",
+          "inference_s": 2.21620416699443,
+          "tokenization_and_transfer_s": 0.002598749997559935,
+          "input_tokens": 497,
+          "output_tokens": 24,
+          "generated_ids": [
+            32099,
+            12170,
+            883,
+            32098,
+            12170,
+            883,
+            32097,
+            12170,
+            883,
+            32096,
+            12170,
+            883,
+            32095,
+            12170,
+            883,
+            2473,
+            47,
+            261,
+            12,
+            2331,
+            27177,
+            139,
+            8,
+            3309
+          ],
+          "text": "Juniper Juniper Juniper Juniper Juniper River was used to carry pottery into the village",
+          "text_with_special_tokens": "<extra_id_0> Juniper <extra_id_1> Juniper <extra_id_2> Juniper <extra_id_3> Juniper <extra_id_4> Juniper River was used to carry pottery into the village",
+          "expected": "Juniper",
+          "contains_expected": true,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": false,
+          "ended_with_eos": false,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -3.544921875
+            },
+            {
+              "id": 3,
+              "logit": -24.171875
+            },
+            {
+              "id": 6,
+              "logit": -27.953125
+            },
+            {
+              "id": 5,
+              "logit": -28.171875
+            },
+            {
+              "id": 7,
+              "logit": -28.375
+            }
+          ],
+          "memory": {
+            "rss_bytes": 500547584,
+            "peak_rss_bytes": 500547584,
+            "mps_live_bytes": 1932722944,
+            "mps_driver_bytes": 3059040256,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "Context:\nField note 21. The town museum sorted donated maps according to the year in which they were printed.\n\nField note 19. A courier crossed the ridge before dusk and delivered letters to the northern post office.\n\nField note 17. During the spring survey, gardeners measured soil moisture around the village orchard.\n\nField note 15. The western workshop loaned tools to students and placed an inventory near the entrance.\n\nField note 13. The harbormaster published daily water levels and asked boat owners to mark damaged buoys.\n\nField note 11. The survey team photographed old signboards so the municipality could replace damaged signs.\n\nField note 9. The town museum sorted donated maps according to the year in which they were printed.\n\nField note 7. A courier crossed the ridge before dusk and delivered letters to the northern post office.\n\nField note 5. During the spring survey, gardeners measured soil moisture around the village orchard.\n\nField note 3. The western workshop loaned tools to students and placed an inventory near the entrance.\n\nField note 1. The harbormaster published daily water levels and asked boat owners to mark damaged buoys.\n\nField note 20. Several footpaths were closed temporarily while builders inspected the stone retaining walls.\n\nField note 18. The library collected navigation manuals and taught new readers to use the archive catalogue.\n\nField note 16. The market association counted visitor passes after moving the outdoor stalls to the arcade.\n\nField note 14. A volunteer group catalogued instruments and tested the batteries of the portable radios.\n\nField note 12. On weekdays the observatory opened an hour after sunrise and offered demonstrations for visitors.\n\nField note 10. The ferry crew logged departure times and moved the maintenance window to the afternoon.\n\nField note 8. Several footpaths were closed temporarily while builders inspected the stone retaining walls.\n\nField note 6. The library collected navigation manuals and taught new readers to use the archive catalogue.\n\nField note 4. The market association counted visitor passes after moving the outdoor stalls to the arcade.\n\nField note 2. A volunteer group catalogued instruments and tested the batteries of the portable radios.\n\nThe Ember Archive moved to Larkhaven after the flood. The archive accepts letters from residents every Tuesday.\n\nLarkhaven stands on the Juniper River. Trade boats used the river to carry pottery into the village.\n\nThe Ember Archive's new town stands on the <extra_id_0> River.",
+          "stage": "expanded"
+        },
+        {
+          "case": "context_budget_1024",
+          "device": "mps:0",
+          "inference_s": 3.689374749956187,
+          "tokenization_and_transfer_s": 0.005199041974265128,
+          "input_tokens": 1009,
+          "output_tokens": 24,
+          "generated_ids": [
+            32099,
+            12170,
+            883,
+            32098,
+            12170,
+            883,
+            2473,
+            5,
+            6550,
+            12285,
+            261,
+            8,
+            4033,
+            12,
+            2331,
+            27177,
+            139,
+            8,
+            3309,
+            5,
+            37,
+            3967,
+            1152,
+            17189
+          ],
+          "text": "Juniper Juniper River. Trade boats used the river to carry pottery into the village. The Ember Archiv",
+          "text_with_special_tokens": "<extra_id_0> Juniper <extra_id_1> Juniper River. Trade boats used the river to carry pottery into the village. The Ember Archiv",
+          "expected": "Juniper",
+          "contains_expected": true,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": false,
+          "ended_with_eos": false,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -3.73828125
+            },
+            {
+              "id": 3,
+              "logit": -25.0625
+            },
+            {
+              "id": 6,
+              "logit": -28.671875
+            },
+            {
+              "id": 5,
+              "logit": -28.859375
+            },
+            {
+              "id": 7,
+              "logit": -29.09375
+            }
+          ],
+          "memory": {
+            "rss_bytes": 517767168,
+            "peak_rss_bytes": 517767168,
+            "mps_live_bytes": 2150000128,
+            "mps_driver_bytes": 3067396096,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "Context:\nField note 45. The town museum sorted donated maps according to the year in which they were printed.\n\nField note 43. A courier crossed the ridge before dusk and delivered letters to the northern post office.\n\nField note 41. During the spring survey, gardeners measured soil moisture around the village orchard.\n\nField note 39. The western workshop loaned tools to students and placed an inventory near the entrance.\n\nField note 37. The harbormaster published daily water levels and asked boat owners to mark damaged buoys.\n\nField note 35. The survey team photographed old signboards so the municipality could replace damaged signs.\n\nField note 33. The town museum sorted donated maps according to the year in which they were printed.\n\nField note 31. A courier crossed the ridge before dusk and delivered letters to the northern post office.\n\nField note 29. During the spring survey, gardeners measured soil moisture around the village orchard.\n\nField note 27. The western workshop loaned tools to students and placed an inventory near the entrance.\n\nField note 25. The harbormaster published daily water levels and asked boat owners to mark damaged buoys.\n\nField note 23. The survey team photographed old signboards so the municipality could replace damaged signs.\n\nField note 21. The town museum sorted donated maps according to the year in which they were printed.\n\nField note 19. A courier crossed the ridge before dusk and delivered letters to the northern post office.\n\nField note 17. During the spring survey, gardeners measured soil moisture around the village orchard.\n\nField note 15. The western workshop loaned tools to students and placed an inventory near the entrance.\n\nField note 13. The harbormaster published daily water levels and asked boat owners to mark damaged buoys.\n\nField note 11. The survey team photographed old signboards so the municipality could replace damaged signs.\n\nField note 9. The town museum sorted donated maps according to the year in which they were printed.\n\nField note 7. A courier crossed the ridge before dusk and delivered letters to the northern post office.\n\nField note 5. During the spring survey, gardeners measured soil moisture around the village orchard.\n\nField note 3. The western workshop loaned tools to students and placed an inventory near the entrance.\n\nField note 1. The harbormaster published daily water levels and asked boat owners to mark damaged buoys.\n\nField note 44. Several footpaths were closed temporarily while builders inspected the stone retaining walls.\n\nField note 42. The library collected navigation manuals and taught new readers to use the archive catalogue.\n\nField note 40. The market association counted visitor passes after moving the outdoor stalls to the arcade.\n\nField note 38. A volunteer group catalogued instruments and tested the batteries of the portable radios.\n\nField note 36. On weekdays the observatory opened an hour after sunrise and offered demonstrations for visitors.\n\nField note 34. The ferry crew logged departure times and moved the maintenance window to the afternoon.\n\nField note 32. Several footpaths were closed temporarily while builders inspected the stone retaining walls.\n\nField note 30. The library collected navigation manuals and taught new readers to use the archive catalogue.\n\nField note 28. The market association counted visitor passes after moving the outdoor stalls to the arcade.\n\nField note 26. A volunteer group catalogued instruments and tested the batteries of the portable radios.\n\nField note 24. On weekdays the observatory opened an hour after sunrise and offered demonstrations for visitors.\n\nField note 22. The ferry crew logged departure times and moved the maintenance window to the afternoon.\n\nField note 20. Several footpaths were closed temporarily while builders inspected the stone retaining walls.\n\nField note 18. The library collected navigation manuals and taught new readers to use the archive catalogue.\n\nField note 16. The market association counted visitor passes after moving the outdoor stalls to the arcade.\n\nField note 14. A volunteer group catalogued instruments and tested the batteries of the portable radios.\n\nField note 12. On weekdays the observatory opened an hour after sunrise and offered demonstrations for visitors.\n\nField note 10. The ferry crew logged departure times and moved the maintenance window to the afternoon.\n\nField note 8. Several footpaths were closed temporarily while builders inspected the stone retaining walls.\n\nField note 6. The library collected navigation manuals and taught new readers to use the archive catalogue.\n\nField note 4. The market association counted visitor passes after moving the outdoor stalls to the arcade.\n\nField note 2. A volunteer group catalogued instruments and tested the batteries of the portable radios.\n\nThe Ember Archive moved to Larkhaven after the flood. The archive accepts letters from residents every Tuesday.\n\nLarkhaven stands on the Juniper River. Trade boats used the river to carry pottery into the village.\n\nThe Ember Archive's new town stands on the <extra_id_0> River.",
+          "stage": "expanded"
+        }
+      ],
+      "before_load": {
+        "rss_bytes": 206290944,
+        "peak_rss_bytes": 206864384,
+        "mps_live_bytes": 0,
+        "mps_driver_bytes": 475136,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 5190598656,
+          "memory_pressure_free_percent": 61,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 4096.00M  used = 2928.31M  free = 1167.69M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 3070558208
+        }
+      },
+      "tokenizer_load_s": 0.16028287500375882,
+      "model_load_s": 2.8344380420167,
+      "parameter_devices": [
+        "mps:0"
+      ],
+      "parameter_dtypes": [
+        "torch.float16",
+        "torch.float32"
+      ],
+      "parameter_counts_by_dtype": {
+        "torch.float16": 536341504,
+        "torch.float32": 201326592
+      },
+      "parameter_count": 737668096,
+      "after_load": {
+        "rss_bytes": 74514432,
+        "peak_rss_bytes": 334512128,
+        "mps_live_bytes": 1877989376,
+        "mps_driver_bytes": 2961653760,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 2645606400,
+          "memory_pressure_free_percent": 26,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 26%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 4096.00M  used = 3542.38M  free = 553.62M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 3714449408
+        }
+      },
+      "after_release": {
+        "rss_bytes": 638664704,
+        "peak_rss_bytes": 638697472,
+        "mps_live_bytes": 0,
+        "mps_driver_bytes": 13942784,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 3840835584,
+          "memory_pressure_free_percent": 40,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 40%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 4096.00M  used = 3542.38M  free = 553.62M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 3714449408
+        }
+      }
+    }
+  ],
+  "after_release": {
+    "rss_bytes": 638664704,
+    "peak_rss_bytes": 638697472,
+    "mps_live_bytes": 0,
+    "mps_driver_bytes": 13942784,
+    "mps_recommended_max_bytes": 12713115648,
+    "host": {
+      "ram_total_bytes": 17179869184,
+      "ram_available_bytes": 3840835584,
+      "memory_pressure_free_percent": 40,
+      "memory_pressure_command": {
+        "exit_code": 0,
+        "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 40%",
+        "stderr": ""
+      },
+      "swap_command": {
+        "exit_code": 0,
+        "stdout": "total = 4096.00M  used = 3542.38M  free = 553.62M  (encrypted)",
+        "stderr": ""
+      },
+      "swap_used_bytes": 3714449408
+    }
+  },
+  "finished_at": "2026-12-08T08:43:51.080+00:00"
+}

@@ -1,0 +1,393 @@
+{
+  "started_at": "2026-12-08T08:59:05.228+00:00",
+  "runtime": {
+    "architecture": "arm64",
+    "macos": "27.2.1",
+    "python": "3.12.6",
+    "packages": {
+      "torch": "2.9.1",
+      "transformers": "4.57.3",
+      "accelerate": "1.12.0",
+      "sentencepiece": "0.2.1",
+      "protobuf": "6.33.2",
+      "safetensors": "0.7.0",
+      "huggingface-hub": "0.36.2",
+      "psutil": "7.2.2"
+    },
+    "pytorch_environment": {
+      "PYTORCH_ENABLE_MPS_FALLBACK": "0",
+      "PYTORCH_MPS_HIGH_WATERMARK_RATIO": null,
+      "PYTORCH_MPS_LOW_WATERMARK_RATIO": null
+    }
+  },
+  "mode": "sequential",
+  "requested_models": [
+    "t5-large",
+    "flan-t5-xl"
+  ],
+  "device": "mps",
+  "precision": "fp16",
+  "batch_size": 1,
+  "max_new_tokens": 24,
+  "target_stress_s": null,
+  "mps_cpu_fallback": "disabled",
+  "status": "pass",
+  "models": [
+    {
+      "name": "t5-large",
+      "repo": "google-t5/t5-large",
+      "revision": "150ebc2c4b72291e770f58e6057481c8d2ed331a",
+      "status": "pass",
+      "rows": [
+        {
+          "case": "short_01",
+          "device": "mps:0",
+          "inference_s": 1.6691542089683935,
+          "tokenization_and_transfer_s": 0.0007742909947410226,
+          "input_tokens": 9,
+          "output_tokens": 12,
+          "generated_ids": [
+            32099,
+            1919,
+            32098,
+            37,
+            1784,
+            13,
+            1410,
+            19,
+            1919,
+            3,
+            5,
+            1
+          ],
+          "text": "Paris The capital of France is Paris .",
+          "text_with_special_tokens": "<extra_id_0> Paris <extra_id_1> The capital of France is Paris .</s>",
+          "expected": "Paris",
+          "contains_expected": true,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": false,
+          "ended_with_eos": true,
+          "first_step_top_logits": [
+            {
+              "id": 32099,
+              "logit": -3.96484375
+            },
+            {
+              "id": 3,
+              "logit": -18.984375
+            },
+            {
+              "id": 1,
+              "logit": -20.65625
+            },
+            {
+              "id": 6,
+              "logit": -20.859375
+            },
+            {
+              "id": 5,
+              "logit": -20.90625
+            }
+          ],
+          "memory": {
+            "rss_bytes": 588578816,
+            "peak_rss_bytes": 588578816,
+            "mps_live_bytes": 1883843072,
+            "mps_driver_bytes": 2989703168,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "The capital of France is <extra_id_0>.",
+          "stage": "smoke"
+        }
+      ],
+      "before_load": {
+        "rss_bytes": 205963264,
+        "peak_rss_bytes": 206520320,
+        "mps_live_bytes": 0,
+        "mps_driver_bytes": 475136,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 10896293888,
+          "memory_pressure_free_percent": 80,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 80%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 7168.00M  used = 6399.19M  free = 768.81M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 6710034432
+        }
+      },
+      "tokenizer_load_s": 0.16504012502264231,
+      "model_load_s": 3.540021999971941,
+      "parameter_devices": [
+        "mps:0"
+      ],
+      "parameter_dtypes": [
+        "torch.float16",
+        "torch.float32"
+      ],
+      "parameter_counts_by_dtype": {
+        "torch.float16": 536341504,
+        "torch.float32": 201326592
+      },
+      "parameter_count": 737668096,
+      "after_load": {
+        "rss_bytes": 336330752,
+        "peak_rss_bytes": 342867968,
+        "mps_live_bytes": 1877989376,
+        "mps_driver_bytes": 2961653760,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 6275416064,
+          "memory_pressure_free_percent": 61,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 7168.00M  used = 6383.19M  free = 784.81M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 6693257216
+        }
+      },
+      "classifier_path_probe": {
+        "checkpoint_role": "pretrained weights only; routing score sanity check",
+        "question": "What is the capital of France?",
+        "inference_s": 4.360677125048824,
+        "score": {
+          "classifier_prediction": "A",
+          "classifier_probability_a": 0.7806883454322815,
+          "classifier_probability_b": 0.027995703741908073,
+          "classifier_probability_c": 0.1913159042596817
+        },
+        "diagnostics": {
+          "upstream_generation_scores": {
+            "A": -28.703125,
+            "B": -32.03125,
+            "C": -30.109375
+          },
+          "raw_first_token_logits": {
+            "A": -28.703125,
+            "B": -32.03125,
+            "C": -30.109375
+          },
+          "label_plus_eos_log_likelihood": {
+            "A": -31.138517379760742,
+            "B": -33.892478942871094,
+            "C": -34.214141845703125
+          }
+        },
+        "memory": {
+          "rss_bytes": 476381184,
+          "peak_rss_bytes": 476381184,
+          "mps_live_bytes": 1877989376,
+          "mps_driver_bytes": 2981117952,
+          "mps_recommended_max_bytes": 12713115648
+        }
+      },
+      "after_release": {
+        "rss_bytes": 589987840,
+        "peak_rss_bytes": 589987840,
+        "mps_live_bytes": 0,
+        "mps_driver_bytes": 3358720,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 7323566080,
+          "memory_pressure_free_percent": 62,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 62%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 7168.00M  used = 6375.19M  free = 792.81M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 6684868608
+        }
+      }
+    },
+    {
+      "name": "flan-t5-xl",
+      "repo": "google/flan-t5-xl",
+      "revision": "7d6315df2c2fb742f0f5b556879d730926ca9001",
+      "status": "pass",
+      "rows": [
+        {
+          "case": "short_01",
+          "device": "mps:0",
+          "inference_s": 0.8704988340032287,
+          "tokenization_and_transfer_s": 0.020028875034768134,
+          "input_tokens": 8,
+          "output_tokens": 3,
+          "generated_ids": [
+            260,
+            159,
+            1
+          ],
+          "text": "paris",
+          "text_with_special_tokens": "paris</s>",
+          "expected": "Paris",
+          "contains_expected": true,
+          "has_nan": false,
+          "has_infinite_logits": false,
+          "empty_text": false,
+          "repetitive_text": false,
+          "ended_with_eos": true,
+          "first_step_top_logits": [
+            {
+              "id": 260,
+              "logit": 3.07421875
+            },
+            {
+              "id": 3,
+              "logit": 2.615234375
+            },
+            {
+              "id": 2515,
+              "logit": 1.0341796875
+            },
+            {
+              "id": 8113,
+              "logit": 0.78173828125
+            },
+            {
+              "id": 20,
+              "logit": -1.396484375
+            }
+          ],
+          "memory": {
+            "rss_bytes": 189743104,
+            "peak_rss_bytes": 614580224,
+            "mps_live_bytes": 6709296640,
+            "mps_driver_bytes": 7677984768,
+            "mps_recommended_max_bytes": 12713115648
+          },
+          "prompt": "What is the capital of France?",
+          "stage": "smoke"
+        }
+      ],
+      "before_load": {
+        "rss_bytes": 589987840,
+        "peak_rss_bytes": 589987840,
+        "mps_live_bytes": 0,
+        "mps_driver_bytes": 3358720,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 9605496832,
+          "memory_pressure_free_percent": 64,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 64%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 7168.00M  used = 6375.19M  free = 792.81M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 6684868608
+        }
+      },
+      "tokenizer_load_s": 0.1601645000046119,
+      "model_load_s": 14.964662624988705,
+      "parameter_devices": [
+        "mps:0"
+      ],
+      "parameter_dtypes": [
+        "torch.float16",
+        "torch.float32"
+      ],
+      "parameter_counts_by_dtype": {
+        "torch.float16": 2346440704,
+        "torch.float32": 503316480
+      },
+      "parameter_count": 2849757184,
+      "after_load": {
+        "rss_bytes": 92094464,
+        "peak_rss_bytes": 614580224,
+        "mps_live_bytes": 6706147328,
+        "mps_driver_bytes": 7657963520,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 4355735552,
+          "memory_pressure_free_percent": 34,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 34%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 8192.00M  used = 6948.88M  free = 1243.12M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 7286423552
+        }
+      },
+      "after_release": {
+        "rss_bytes": 322961408,
+        "peak_rss_bytes": 614580224,
+        "mps_live_bytes": 0,
+        "mps_driver_bytes": 4505600,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 4063395840,
+          "memory_pressure_free_percent": 34,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 34%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 8192.00M  used = 6860.88M  free = 1331.12M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 7194148864
+        }
+      }
+    }
+  ],
+  "after_release": {
+    "rss_bytes": 322945024,
+    "peak_rss_bytes": 614580224,
+    "mps_live_bytes": 0,
+    "mps_driver_bytes": 4505600,
+    "mps_recommended_max_bytes": 12713115648,
+    "host": {
+      "ram_total_bytes": 17179869184,
+      "ram_available_bytes": 4063395840,
+      "memory_pressure_free_percent": 81,
+      "memory_pressure_command": {
+        "exit_code": 0,
+        "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 81%",
+        "stderr": ""
+      },
+      "swap_command": {
+        "exit_code": 0,
+        "stdout": "total = 8192.00M  used = 6860.88M  free = 1331.12M  (encrypted)",
+        "stderr": ""
+      },
+      "swap_used_bytes": 7194148864
+    }
+  },
+  "finished_at": "2026-12-08T08:59:34.185+00:00"
+}

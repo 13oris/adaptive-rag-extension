@@ -17,3 +17,8 @@ __pycache__/
 /results/raw/
 
 /results/raw/
+
+# Phase 1 local inference environment and downloaded weights
+/.venv-local-m3/
+/.cache-local-m3/
+/results/local_m3/reproduced/

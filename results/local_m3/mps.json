@@ -1,0 +1,198 @@
+{
+  "started_at": "2026-12-08T08:37:30.940+00:00",
+  "runtime": {
+    "architecture": "arm64",
+    "macos": "27.2.1",
+    "python": "3.12.6",
+    "packages": {
+      "torch": "2.9.1",
+      "transformers": "4.57.3",
+      "accelerate": "1.12.0",
+      "sentencepiece": "0.2.1",
+      "protobuf": "6.33.2",
+      "safetensors": "0.7.0",
+      "huggingface-hub": "0.36.2",
+      "psutil": "7.2.2"
+    },
+    "pytorch_environment": {
+      "PYTORCH_ENABLE_MPS_FALLBACK": "0",
+      "PYTORCH_MPS_HIGH_WATERMARK_RATIO": null,
+      "PYTORCH_MPS_LOW_WATERMARK_RATIO": null
+    }
+  },
+  "hardware": {
+    "sw_vers": {
+      "exit_code": 0,
+      "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+      "stderr": ""
+    },
+    "architecture": {
+      "exit_code": 0,
+      "stdout": "arm64",
+      "stderr": ""
+    },
+    "sysctl": {
+      "hw.model": {
+        "exit_code": 0,
+        "stdout": "Mac15,13",
+        "stderr": ""
+      },
+      "hw.physicalcpu": {
+        "exit_code": 0,
+        "stdout": "8",
+        "stderr": ""
+      },
+      "hw.logicalcpu": {
+        "exit_code": 0,
+        "stdout": "8",
+        "stderr": ""
+      },
+      "hw.perflevel0.physicalcpu": {
+        "exit_code": 0,
+        "stdout": "4",
+        "stderr": ""
+      },
+      "hw.perflevel1.physicalcpu": {
+        "exit_code": 0,
+        "stdout": "4",
+        "stderr": ""
+      },
+      "hw.memsize": {
+        "exit_code": 0,
+        "stdout": "17179869184",
+        "stderr": ""
+      }
+    },
+    "gpu": {
+      "exit_code": 0,
+      "stdout": "Graphics/Displays:\n\n    Apple M3:\n\n      Chipset Model: Apple M3\n      Type: GPU\n      Bus: Built-In\n      Total Number of Cores: 10\n      Vendor: Apple (0x106b)\n      Metal Support: Metal 4\n      Displays:\n        Color LCD:\n          Display Type: Built-in Liquid Retina Display\n          Resolution: 2880 x 1864 Retina\n          Main Display: Yes\n          Mirror: Off\n          Online: Yes\n          Automatically Adjust Brightness: Yes\n          Connection Type: Internal\n        [LG] webOS TV OLED65C5ENA:\n          Resolution: 1920 x 1080 (1080p FHD - Full High Definition)\n          UI Looks like: 1920 x 1080 @ 60.00Hz\n          Framebuffer Depth: 24-Bit Color (ARGB8888)\n          Mirror: Off\n          Connection Type: AirPlay\n          Virtual Device: Yes",
+      "stderr": ""
+    },
+    "ssd": {
+      "exit_code": 0,
+      "stdout": "Disk Size:                 494.4 GB (494384795648 Bytes) (exactly 965595304 512-Byte-Units)\nContainer Total Space:     494.4 GB (494384795648 Bytes) (exactly 965595304 512-Byte-Units)\nContainer Free Space:      64.9 GB (64917856256 Bytes) (exactly 126792688 512-Byte-Units)\nDevice Location:           Internal\nSolid State:               Yes",
+      "stderr": ""
+    },
+    "df": {
+      "exit_code": 0,
+      "stdout": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   460Gi   374Gi    60Gi    87%    2.9M  634M    0%   /System/Volumes/Data",
+      "stderr": ""
+    },
+    "git": {
+      "exit_code": 0,
+      "stdout": "git version 2.39.5 (Apple Git-154)",
+      "stderr": ""
+    },
+    "homebrew": {
+      "exit_code": 0,
+      "stdout": "Homebrew 5.1.15",
+      "stderr": ""
+    }
+  },
+  "mps_built": true,
+  "mps_available": true,
+  "baseline_memory": {
+    "rss_bytes": 205864960,
+    "peak_rss_bytes": 206454784,
+    "mps_live_bytes": 0,
+    "mps_driver_bytes": 475136,
+    "mps_recommended_max_bytes": 12713115648,
+    "host": {
+      "ram_total_bytes": 17179869184,
+      "ram_available_bytes": 3898638336,
+      "memory_pressure_free_percent": 46,
+      "memory_pressure_command": {
+        "exit_code": 0,
+        "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 46%",
+        "stderr": ""
+      },
+      "swap_command": {
+        "exit_code": 0,
+        "stdout": "total = 2048.00M  used = 920.56M  free = 1127.44M  (encrypted)",
+        "stderr": ""
+      },
+      "swap_used_bytes": 965279744
+    }
+  },
+  "matrix_size": 2048,
+  "dtype": "float32",
+  "cpu_threads": 4,
+  "cpu_fallback": "disabled",
+  "status": "pass",
+  "cpu": {
+    "device": "cpu",
+    "milliseconds": [
+      21.21354202972725,
+      20.800707978196442,
+      20.536334021016955,
+      20.68587503163144,
+      21.30341704469174,
+      20.709875039756298,
+      20.887708000373095,
+      20.85641596931964,
+      21.222917013801634,
+      20.597167022060603
+    ],
+    "median_ms": 20.828561973758042,
+    "while_tensors_are_live": {
+      "rss_bytes": 283295744,
+      "peak_rss_bytes": 283295744,
+      "mps_live_bytes": 0,
+      "mps_driver_bytes": 475136,
+      "mps_recommended_max_bytes": 12713115648
+    }
+  },
+  "mps": {
+    "device": "mps:0",
+    "milliseconds": [
+      9.900916018523276,
+      10.598915978334844,
+      12.47037498978898,
+      11.993082996923476,
+      16.207584005314857,
+      13.018750003539026,
+      20.665999967604876,
+      22.776249970775098,
+      24.594042042735964,
+      31.810082960873842
+    ],
+    "median_ms": 14.613167004426941,
+    "while_tensors_are_live": {
+      "rss_bytes": 256524288,
+      "peak_rss_bytes": 284262400,
+      "mps_live_bytes": 50331648,
+      "mps_driver_bytes": 1074233344,
+      "mps_recommended_max_bytes": 12713115648
+    }
+  },
+  "numerics": {
+    "max_abs_difference": 0.0,
+    "allclose": true,
+    "cpu_at_0_0": 517.3588256835938,
+    "mps_at_0_0": 517.3588256835938
+  },
+  "finished_at": "2026-12-08T08:37:32.909+00:00",
+  "final_memory": {
+    "rss_bytes": 346521600,
+    "peak_rss_bytes": 346521600,
+    "mps_live_bytes": 0,
+    "mps_driver_bytes": 1074233344,
+    "mps_recommended_max_bytes": 12713115648,
+    "host": {
+      "ram_total_bytes": 17179869184,
+      "ram_available_bytes": 2878324736,
+      "memory_pressure_free_percent": 33,
+      "memory_pressure_command": {
+        "exit_code": 0,
+        "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 33%",
+        "stderr": ""
+      },
+      "swap_command": {
+        "exit_code": 0,
+        "stdout": "total = 2048.00M  used = 920.56M  free = 1127.44M  (encrypted)",
+        "stderr": ""
+      },
+      "swap_used_bytes": 965279744
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "started_at": "2026-12-08T08:39:29.105+00:00",
+  "runtime": {
+    "architecture": "arm64",
+    "macos": "27.2.1",
+    "python": "3.12.6",
+    "packages": {
+      "torch": "2.9.1",
+      "transformers": "4.57.3",
+      "accelerate": "1.12.0",
+      "sentencepiece": "0.2.1",
+      "protobuf": "6.33.2",
+      "safetensors": "0.7.0",
+      "huggingface-hub": "0.36.2",
+      "psutil": "7.2.2"
+    },
+    "pytorch_environment": {
+      "PYTORCH_ENABLE_MPS_FALLBACK": "0",
+      "PYTORCH_MPS_HIGH_WATERMARK_RATIO": null,
+      "PYTORCH_MPS_LOW_WATERMARK_RATIO": null
+    }
+  },
+  "mode": "suite",
+  "requested_models": [
+    "t5-large"
+  ],
+  "device": "mps",
+  "precision": "fp16",
+  "batch_size": 1,
+  "max_new_tokens": 24,
+  "target_stress_s": null,
+  "mps_cpu_fallback": "disabled",
+  "status": "failed",
+  "models": [
+    {
+      "name": "t5-large",
+      "repo": "google-t5/t5-large",
+      "revision": "150ebc2c4b72291e770f58e6057481c8d2ed331a",
+      "status": "failed",
+      "rows": [],
+      "before_load": {
+        "rss_bytes": 206192640,
+        "peak_rss_bytes": 206766080,
+        "mps_live_bytes": 0,
+        "mps_driver_bytes": 475136,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 4220092416,
+          "memory_pressure_free_percent": 50,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 50%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 2048.00M  used = 920.56M  free = 1127.44M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 965279744
+        }
+      },
+      "tokenizer_load_s": 0.2968743749661371,
+      "model_load_s": 4.799828499963041,
+      "parameter_devices": [
+        "mps:0"
+      ],
+      "parameter_dtypes": [
+        "torch.float16",
+        "torch.float32"
+      ],
+      "parameter_count": 737668096
+    }
+  ],
+  "after_release": {
+    "rss_bytes": 213319680,
+    "peak_rss_bytes": 335233024,
+    "mps_live_bytes": 1877989376,
+    "mps_driver_bytes": 2961653760,
+    "mps_recommended_max_bytes": 12713115648,
+    "host": {
+      "ram_total_bytes": 17179869184,
+      "ram_available_bytes": 5509398528,
+      "memory_pressure_free_percent": 41,
+      "memory_pressure_command": {
+        "exit_code": 0,
+        "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 41%",
+        "stderr": ""
+      },
+      "swap_command": {
+        "exit_code": 0,
+        "stdout": "total = 3072.00M  used = 2268.44M  free = 803.56M  (encrypted)",
+        "stderr": ""
+      },
+      "swap_used_bytes": 2378629120
+    }
+  },
+  "error": "RuntimeError: Model parameter placement or precision differs from the requested values.",
+  "finished_at": "2026-12-08T08:39:39.039+00:00"
+}
