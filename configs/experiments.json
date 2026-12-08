@@ -1,0 +1,7 @@
+{
+  "paper_comparison_split": "test",
+  "paper_comparison_unit": "percentage points for EM, F1 and Acc; raw means for retrieval steps",
+  "scope": "Released strategy replay, historical adaptive replay if routing becomes available",
+  "selection_tuning_split": "dev_500",
+  "test_labels_for_checkpoint_selection": false
+}

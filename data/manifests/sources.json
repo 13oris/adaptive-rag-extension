@@ -1,0 +1,1529 @@
+{
+  "repository": "https://github.com/starsuzi/Adaptive-RAG.git",
+  "commit": "0c88670af8707667eb5c1163151bb5ce61b14acb",
+  "paper": {
+    "url": "https://arxiv.org/pdf/2403.14403v2",
+    "bytes": 577416,
+    "sha256": "12d262c682626c26a98bdafc7ec5dc6af3fae8247d26d4f2c712b1599dafce62"
+  },
+  "archives": {
+    "predictions.tar.gz": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/predictions.tar.gz",
+      "root": "predictions",
+      "unpacked_bytes": 87788242,
+      "bytes": 22596794,
+      "sha256": "56f49ead6689ae85020662592bb1ee24aaf73573fa4cb51a8fec56d2b1d987f8"
+    },
+    "processed_data.tar.gz": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processed_data.tar.gz",
+      "root": "processed_data",
+      "unpacked_bytes": 59628566,
+      "bytes": 19890027,
+      "sha256": "6482d1c567f7a9f169e96f01c1c5c85328026c8c8c88f2116f48482c2a1c7db9"
+    },
+    "data.tar.gz": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/data.tar.gz",
+      "root": "classifier/data",
+      "unpacked_bytes": 132713452,
+      "bytes": 20246445,
+      "sha256": "9c044a3977460040f9cf88128713718f036e551a9571bd4cd7df2861a28c0902"
+    }
+  },
+  "files": {
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/LICENSE",
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    "README.md": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/README.md",
+      "bytes": 10917,
+      "sha256": "1420c1778e1c61a13a5c9f92b19000638b590944bed791881b39e3c4784aa1c9"
+    },
+    "base_configs/ircot_qa_flan_t5_xl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "bytes": 6793,
+      "sha256": "082c4c992c7cf304bc4cef4caeb986e2774532530a70f23b4796d9e3873c50d0"
+    },
+    "base_configs/ircot_qa_flan_t5_xl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xl_hotpotqa.jsonnet",
+      "bytes": 6786,
+      "sha256": "c6c24fbcba2864e26adc8fda57857391df7ab790affd9b6bc266342da6b20af4"
+    },
+    "base_configs/ircot_qa_flan_t5_xl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xl_musique.jsonnet",
+      "bytes": 6785,
+      "sha256": "c6a2fbd2c956fa7b3d33edf0bb70fb215a575bd9601ae39d1495d73f6166f549"
+    },
+    "base_configs/ircot_qa_flan_t5_xl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xl_nq.jsonnet",
+      "bytes": 6773,
+      "sha256": "9dee415fdb5f9140e435a94c285d796e0a12f52ed8d47403664882ae6be79a31"
+    },
+    "base_configs/ircot_qa_flan_t5_xl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xl_squad.jsonnet",
+      "bytes": 6779,
+      "sha256": "07c67270839bee5d049be71e931aadff3c566db482ebac1b972361348fe7abf1"
+    },
+    "base_configs/ircot_qa_flan_t5_xl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xl_trivia.jsonnet",
+      "bytes": 6781,
+      "sha256": "158e3a92bfca3ab5226198c47191790359839252a46a9c51dd555dee94b5617e"
+    },
+    "base_configs/ircot_qa_flan_t5_xxl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "bytes": 6796,
+      "sha256": "df8a6900beb92dfb719bbd15a07d05c94270c1fa53028dd87c93936c85ff997e"
+    },
+    "base_configs/ircot_qa_flan_t5_xxl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xxl_hotpotqa.jsonnet",
+      "bytes": 6789,
+      "sha256": "2e028d763599cc60c67bd287342691f519fac99938929d31cdb6e136c4eef74c"
+    },
+    "base_configs/ircot_qa_flan_t5_xxl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xxl_musique.jsonnet",
+      "bytes": 6788,
+      "sha256": "1e7a7d717cc7922a4334f58f8ff4c5f0f0e97726518f1b8a6650e752747894db"
+    },
+    "base_configs/ircot_qa_flan_t5_xxl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xxl_nq.jsonnet",
+      "bytes": 6776,
+      "sha256": "00215056232ee925e3b366f6b917770007a6d55066b318b3692e02e40a6308bc"
+    },
+    "base_configs/ircot_qa_flan_t5_xxl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xxl_squad.jsonnet",
+      "bytes": 6782,
+      "sha256": "c74215bce69e4a429872abac1a145a8744fac23609e399e3f69bb49888b519b9"
+    },
+    "base_configs/ircot_qa_flan_t5_xxl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_flan_t5_xxl_trivia.jsonnet",
+      "bytes": 6784,
+      "sha256": "8dd31dddc87a33a5f0f0c544df0e579cdfaa9b266a2f16c12c99e5871efb7abb"
+    },
+    "base_configs/ircot_qa_gpt_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_gpt_2wikimultihopqa.jsonnet",
+      "bytes": 6823,
+      "sha256": "4abbb9ea9e175c0d9b9108dcefb26b4bb15ef93ee1aa75ca5d1e734f9a67173b"
+    },
+    "base_configs/ircot_qa_gpt_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_gpt_hotpotqa.jsonnet",
+      "bytes": 6816,
+      "sha256": "dff3e5d2f3eb006e49a8ccd27212e7dee212d75c1da19b17ad035519d2416165"
+    },
+    "base_configs/ircot_qa_gpt_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_gpt_musique.jsonnet",
+      "bytes": 6815,
+      "sha256": "90c546d04850fecb94a001b767efd7aa86837a0573c52aa92da1adfc6f0c671b"
+    },
+    "base_configs/ircot_qa_gpt_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_gpt_nq.jsonnet",
+      "bytes": 6807,
+      "sha256": "5f285859ce9dc361ceeab47f55c3b9d371a491b695b1c257737a0898f96c701f"
+    },
+    "base_configs/ircot_qa_gpt_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_gpt_squad.jsonnet",
+      "bytes": 6813,
+      "sha256": "8dc82687f534de5f4cb1edaea414d9d472b72e92ae240025f7c55b4c41e539c3"
+    },
+    "base_configs/ircot_qa_gpt_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_gpt_trivia.jsonnet",
+      "bytes": 6815,
+      "sha256": "98f40931a42d84a045620669a3d779d90c8706a1f60bb5a3bd84fd6bb5410226"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "bytes": 6793,
+      "sha256": "082c4c992c7cf304bc4cef4caeb986e2774532530a70f23b4796d9e3873c50d0"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xl_hotpotqa.jsonnet",
+      "bytes": 6786,
+      "sha256": "c6c24fbcba2864e26adc8fda57857391df7ab790affd9b6bc266342da6b20af4"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xl_musique.jsonnet",
+      "bytes": 6785,
+      "sha256": "c6a2fbd2c956fa7b3d33edf0bb70fb215a575bd9601ae39d1495d73f6166f549"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xl_nq.jsonnet",
+      "bytes": 7333,
+      "sha256": "6f3df20b732feca5e220b8f4cc207528bdb6867347d1febff13d8eac6c33f580"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xl_squad.jsonnet",
+      "bytes": 7897,
+      "sha256": "50da6decfee440fda26c3a1db3fd2f8f0a1b1f4f61137660f8d962bb4f6e7169"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xl_trivia.jsonnet",
+      "bytes": 7341,
+      "sha256": "ecc38eb29cd927574753b3927cc1e60dfb3a2575c96bbb151ecd6ed40fd9777a"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xxl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "bytes": 6796,
+      "sha256": "df8a6900beb92dfb719bbd15a07d05c94270c1fa53028dd87c93936c85ff997e"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xxl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xxl_hotpotqa.jsonnet",
+      "bytes": 6789,
+      "sha256": "2e028d763599cc60c67bd287342691f519fac99938929d31cdb6e136c4eef74c"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xxl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xxl_musique.jsonnet",
+      "bytes": 6788,
+      "sha256": "1e7a7d717cc7922a4334f58f8ff4c5f0f0e97726518f1b8a6650e752747894db"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xxl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xxl_nq.jsonnet",
+      "bytes": 7336,
+      "sha256": "e570908c91e01348410574c2e32f27d779896fe4b4c105bde79bf3655d1153ba"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xxl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xxl_squad.jsonnet",
+      "bytes": 7900,
+      "sha256": "9548a096c26d382a4a2cade575bc9674ac89ea78ebd23bf1e4a8ee2aacacae4a"
+    },
+    "base_configs/ircot_qa_val_flan_t5_xxl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_flan_t5_xxl_trivia.jsonnet",
+      "bytes": 7344,
+      "sha256": "63707828b97225a2a21dbc2361b60b421857c373e126172b64cd2d9af0bb193d"
+    },
+    "base_configs/ircot_qa_val_gpt_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_gpt_2wikimultihopqa.jsonnet",
+      "bytes": 6823,
+      "sha256": "4abbb9ea9e175c0d9b9108dcefb26b4bb15ef93ee1aa75ca5d1e734f9a67173b"
+    },
+    "base_configs/ircot_qa_val_gpt_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_gpt_hotpotqa.jsonnet",
+      "bytes": 6816,
+      "sha256": "dff3e5d2f3eb006e49a8ccd27212e7dee212d75c1da19b17ad035519d2416165"
+    },
+    "base_configs/ircot_qa_val_gpt_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_gpt_musique.jsonnet",
+      "bytes": 6815,
+      "sha256": "90c546d04850fecb94a001b767efd7aa86837a0573c52aa92da1adfc6f0c671b"
+    },
+    "base_configs/ircot_qa_val_gpt_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_gpt_nq.jsonnet",
+      "bytes": 6807,
+      "sha256": "5f285859ce9dc361ceeab47f55c3b9d371a491b695b1c257737a0898f96c701f"
+    },
+    "base_configs/ircot_qa_val_gpt_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_gpt_squad.jsonnet",
+      "bytes": 6813,
+      "sha256": "8dc82687f534de5f4cb1edaea414d9d472b72e92ae240025f7c55b4c41e539c3"
+    },
+    "base_configs/ircot_qa_val_gpt_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/ircot_qa_val_gpt_trivia.jsonnet",
+      "bytes": 6815,
+      "sha256": "98f40931a42d84a045620669a3d779d90c8706a1f60bb5a3bd84fd6bb5410226"
+    },
+    "base_configs/nor_qa_flan_t5_xl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "bytes": 4613,
+      "sha256": "e1870138093e446d7b0f478aaf9a8b3f3b5253d5895cf1606c7b2ae2c8bc115a"
+    },
+    "base_configs/nor_qa_flan_t5_xl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xl_hotpotqa.jsonnet",
+      "bytes": 4606,
+      "sha256": "74bfb14da78a5f4e790c723c0926eaedf1227d0e844e2a1891a029e58be906c8"
+    },
+    "base_configs/nor_qa_flan_t5_xl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xl_musique.jsonnet",
+      "bytes": 4605,
+      "sha256": "dccff0fbf166fabd90755d2e599f8fef64d2a6918ca9b755eedae236a02b3353"
+    },
+    "base_configs/nor_qa_flan_t5_xl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xl_nq.jsonnet",
+      "bytes": 5153,
+      "sha256": "e53502503cdc35ced7732e2df3f1fbf87440aff7ccf42113b841fb65e6eec3c5"
+    },
+    "base_configs/nor_qa_flan_t5_xl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xl_squad.jsonnet",
+      "bytes": 5159,
+      "sha256": "d3311f930ee8bf1705c50b0ee404e2ebae142de980b3a82e7f3f317cedb47710"
+    },
+    "base_configs/nor_qa_flan_t5_xl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xl_trivia.jsonnet",
+      "bytes": 5161,
+      "sha256": "de84f74aa985f4b42390c4bda0bea428c79847013ff17a73ff014b294fe7d17a"
+    },
+    "base_configs/nor_qa_flan_t5_xl_tydiqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xl_tydiqa.jsonnet",
+      "bytes": 5161,
+      "sha256": "0001a41ceab863ba4846583cf3ae029843ba8dd820b71c2600902e1e8cdc0a95"
+    },
+    "base_configs/nor_qa_flan_t5_xxl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "bytes": 4615,
+      "sha256": "e2cc015a973328b117313223fa5c2e8738499bacaec176c785ad884f0b3dc9d8"
+    },
+    "base_configs/nor_qa_flan_t5_xxl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xxl_hotpotqa.jsonnet",
+      "bytes": 4608,
+      "sha256": "4c23e305a0939b346722f5f5b2695d61d903c76291e4ec928e6d1be7d8bec53d"
+    },
+    "base_configs/nor_qa_flan_t5_xxl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xxl_musique.jsonnet",
+      "bytes": 4607,
+      "sha256": "891b243d30f6ca11cf4e0d78407572ca13aa931be8a8039a00b15c0dbdbb780c"
+    },
+    "base_configs/nor_qa_flan_t5_xxl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xxl_nq.jsonnet",
+      "bytes": 5155,
+      "sha256": "f8e58b4e8bf23aa5adb93b56a4275480ed2944fff0b3d4b65ff38d498e745f8f"
+    },
+    "base_configs/nor_qa_flan_t5_xxl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xxl_squad.jsonnet",
+      "bytes": 5161,
+      "sha256": "c566c3aeb66a53c0b715bf4c4a052db65bc131c1b197c0c64e58cbebb470a3dd"
+    },
+    "base_configs/nor_qa_flan_t5_xxl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_flan_t5_xxl_trivia.jsonnet",
+      "bytes": 5163,
+      "sha256": "6067722ab097c55d5473e7c3c4e4aa500f12574f333637a8b7be89897e826e3c"
+    },
+    "base_configs/nor_qa_gpt_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_gpt_2wikimultihopqa.jsonnet",
+      "bytes": 4215,
+      "sha256": "aec60caebac1ba27fdca67553d7af84394fc911c1ea77f7922d354614280a73b"
+    },
+    "base_configs/nor_qa_gpt_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_gpt_hotpotqa.jsonnet",
+      "bytes": 4208,
+      "sha256": "a54a1117fae8a18e95ec40fa90184675e47df190cb3727df881cbb8b4fd341a6"
+    },
+    "base_configs/nor_qa_gpt_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_gpt_musique.jsonnet",
+      "bytes": 4207,
+      "sha256": "01547fb859ed01c37de287726996d49bb7a96798a5ac8f086a70d6a38a850d67"
+    },
+    "base_configs/nor_qa_gpt_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_gpt_nq.jsonnet",
+      "bytes": 4755,
+      "sha256": "4c9f5d6daaa4fe374adfadf1d97fb9d20dbb9734f0b12f54c23fc5c3aabdd8f6"
+    },
+    "base_configs/nor_qa_gpt_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_gpt_squad.jsonnet",
+      "bytes": 4761,
+      "sha256": "adac98ce2a8952e36a139128d5538770a3156a803e179b90403f0c362765f382"
+    },
+    "base_configs/nor_qa_gpt_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_gpt_trivia.jsonnet",
+      "bytes": 4763,
+      "sha256": "153841e103eb2c7cf993366a0bdc29821b6abbca2d52ccaadf573a312cd09f56"
+    },
+    "base_configs/nor_qa_val_flan_t5_xl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "bytes": 4613,
+      "sha256": "e1870138093e446d7b0f478aaf9a8b3f3b5253d5895cf1606c7b2ae2c8bc115a"
+    },
+    "base_configs/nor_qa_val_flan_t5_xl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xl_hotpotqa.jsonnet",
+      "bytes": 4606,
+      "sha256": "74bfb14da78a5f4e790c723c0926eaedf1227d0e844e2a1891a029e58be906c8"
+    },
+    "base_configs/nor_qa_val_flan_t5_xl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xl_musique.jsonnet",
+      "bytes": 4605,
+      "sha256": "dccff0fbf166fabd90755d2e599f8fef64d2a6918ca9b755eedae236a02b3353"
+    },
+    "base_configs/nor_qa_val_flan_t5_xl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xl_nq.jsonnet",
+      "bytes": 5153,
+      "sha256": "e53502503cdc35ced7732e2df3f1fbf87440aff7ccf42113b841fb65e6eec3c5"
+    },
+    "base_configs/nor_qa_val_flan_t5_xl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xl_squad.jsonnet",
+      "bytes": 5159,
+      "sha256": "d3311f930ee8bf1705c50b0ee404e2ebae142de980b3a82e7f3f317cedb47710"
+    },
+    "base_configs/nor_qa_val_flan_t5_xl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xl_trivia.jsonnet",
+      "bytes": 5161,
+      "sha256": "de84f74aa985f4b42390c4bda0bea428c79847013ff17a73ff014b294fe7d17a"
+    },
+    "base_configs/nor_qa_val_flan_t5_xxl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "bytes": 4615,
+      "sha256": "e2cc015a973328b117313223fa5c2e8738499bacaec176c785ad884f0b3dc9d8"
+    },
+    "base_configs/nor_qa_val_flan_t5_xxl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xxl_hotpotqa.jsonnet",
+      "bytes": 4608,
+      "sha256": "4c23e305a0939b346722f5f5b2695d61d903c76291e4ec928e6d1be7d8bec53d"
+    },
+    "base_configs/nor_qa_val_flan_t5_xxl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xxl_musique.jsonnet",
+      "bytes": 4607,
+      "sha256": "891b243d30f6ca11cf4e0d78407572ca13aa931be8a8039a00b15c0dbdbb780c"
+    },
+    "base_configs/nor_qa_val_flan_t5_xxl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xxl_nq.jsonnet",
+      "bytes": 5155,
+      "sha256": "f8e58b4e8bf23aa5adb93b56a4275480ed2944fff0b3d4b65ff38d498e745f8f"
+    },
+    "base_configs/nor_qa_val_flan_t5_xxl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xxl_squad.jsonnet",
+      "bytes": 5161,
+      "sha256": "c566c3aeb66a53c0b715bf4c4a052db65bc131c1b197c0c64e58cbebb470a3dd"
+    },
+    "base_configs/nor_qa_val_flan_t5_xxl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_flan_t5_xxl_trivia.jsonnet",
+      "bytes": 5163,
+      "sha256": "6067722ab097c55d5473e7c3c4e4aa500f12574f333637a8b7be89897e826e3c"
+    },
+    "base_configs/nor_qa_val_gpt_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_gpt_2wikimultihopqa.jsonnet",
+      "bytes": 4215,
+      "sha256": "aec60caebac1ba27fdca67553d7af84394fc911c1ea77f7922d354614280a73b"
+    },
+    "base_configs/nor_qa_val_gpt_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_gpt_hotpotqa.jsonnet",
+      "bytes": 4208,
+      "sha256": "a54a1117fae8a18e95ec40fa90184675e47df190cb3727df881cbb8b4fd341a6"
+    },
+    "base_configs/nor_qa_val_gpt_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_gpt_musique.jsonnet",
+      "bytes": 4207,
+      "sha256": "01547fb859ed01c37de287726996d49bb7a96798a5ac8f086a70d6a38a850d67"
+    },
+    "base_configs/nor_qa_val_gpt_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_gpt_nq.jsonnet",
+      "bytes": 4755,
+      "sha256": "4c9f5d6daaa4fe374adfadf1d97fb9d20dbb9734f0b12f54c23fc5c3aabdd8f6"
+    },
+    "base_configs/nor_qa_val_gpt_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_gpt_squad.jsonnet",
+      "bytes": 4761,
+      "sha256": "adac98ce2a8952e36a139128d5538770a3156a803e179b90403f0c362765f382"
+    },
+    "base_configs/nor_qa_val_gpt_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/nor_qa_val_gpt_trivia.jsonnet",
+      "bytes": 4763,
+      "sha256": "153841e103eb2c7cf993366a0bdc29821b6abbca2d52ccaadf573a312cd09f56"
+    },
+    "base_configs/oner_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_2wikimultihopqa.jsonnet",
+      "bytes": 3823,
+      "sha256": "ca15671fa02ac75b25b63e099673a9ad5160ed2f92400d20f6ab1c78d7204b2c"
+    },
+    "base_configs/oner_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_hotpotqa.jsonnet",
+      "bytes": 3816,
+      "sha256": "72e1490764cf3e05d13d39b86557da8a938b5618ba986093d93a14e01301b259"
+    },
+    "base_configs/oner_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_musique.jsonnet",
+      "bytes": 3815,
+      "sha256": "13a630f10d7bf6e7a700f469cd1deb93cdab40c6ea0f6fbcb8f1e06b0417aa86"
+    },
+    "base_configs/oner_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_nq.jsonnet",
+      "bytes": 3803,
+      "sha256": "fe8f86dcfe27cfa8f51e7165971209a7b678f120f8c8953caee0c5da74ebb578"
+    },
+    "base_configs/oner_qa_flan_t5_xl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "bytes": 5237,
+      "sha256": "05ba732667449579c1937d607cdb82369100ad177b3b22032a2899047909ff8c"
+    },
+    "base_configs/oner_qa_flan_t5_xl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xl_hotpotqa.jsonnet",
+      "bytes": 5230,
+      "sha256": "db4650f6b2c7cff4fbff738d7bbe8553dd8ecaea4bb30bdb241dc02a25795ab2"
+    },
+    "base_configs/oner_qa_flan_t5_xl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xl_musique.jsonnet",
+      "bytes": 5229,
+      "sha256": "ea6118eeec65d529045df4107a14293dbe31bf33692673cae82f4aa4ac64870f"
+    },
+    "base_configs/oner_qa_flan_t5_xl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xl_nq.jsonnet",
+      "bytes": 5777,
+      "sha256": "b64a79adb726eb7e9d65c684653c7cc663050075fc8ae3c1f5c17cd136f49e46"
+    },
+    "base_configs/oner_qa_flan_t5_xl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xl_squad.jsonnet",
+      "bytes": 5783,
+      "sha256": "07d56cd42dd6e8163049d04cab4a98905c1a360f3db4cf17752218426f1e1eeb"
+    },
+    "base_configs/oner_qa_flan_t5_xl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xl_trivia.jsonnet",
+      "bytes": 5785,
+      "sha256": "a3fb27a25b4a8c82976d3d79d2b57cb8c4a9e5c5a493c1c3040a8d03273a20ad"
+    },
+    "base_configs/oner_qa_flan_t5_xxl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "bytes": 5239,
+      "sha256": "c64a990cd2515165d587743f990f6aa73d143a7a1010e3ced8652186a1f5bb52"
+    },
+    "base_configs/oner_qa_flan_t5_xxl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xxl_hotpotqa.jsonnet",
+      "bytes": 5232,
+      "sha256": "84ee83944d94845cb06b82264d259120104ce0812d1996c2377dbe342818753f"
+    },
+    "base_configs/oner_qa_flan_t5_xxl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xxl_musique.jsonnet",
+      "bytes": 5231,
+      "sha256": "2aa4f98d474452ad07a227ac369a1d93f212eb399a99698647b68c14b55a062f"
+    },
+    "base_configs/oner_qa_flan_t5_xxl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xxl_nq.jsonnet",
+      "bytes": 5779,
+      "sha256": "9b8d9e0ee05954297b66202915cd942486c44ed9df341abdbd0f316970c78b6c"
+    },
+    "base_configs/oner_qa_flan_t5_xxl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xxl_squad.jsonnet",
+      "bytes": 5785,
+      "sha256": "53609637ac431445cc223e9593788342ae0d3b1c741e97af7d6b04caed0371eb"
+    },
+    "base_configs/oner_qa_flan_t5_xxl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_flan_t5_xxl_trivia.jsonnet",
+      "bytes": 5787,
+      "sha256": "fc317ccf688c2c3fc96c766b5bc2bfb3e2a23460eb09417e5f2dad62cdc29ed8"
+    },
+    "base_configs/oner_qa_gpt_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_gpt_2wikimultihopqa.jsonnet",
+      "bytes": 4837,
+      "sha256": "1cbd51f1292044569ac2661115c4c442f0689668151f1fe6745e8adf2c3ab9c9"
+    },
+    "base_configs/oner_qa_gpt_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_gpt_hotpotqa.jsonnet",
+      "bytes": 4830,
+      "sha256": "27b9132e6998c0321b54c51e923e9ea67f2a76c9d9927f1c35856b8a1bc4007d"
+    },
+    "base_configs/oner_qa_gpt_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_gpt_musique.jsonnet",
+      "bytes": 4829,
+      "sha256": "8916d090c00f551bc92a58b5d13e8583c600028468b4f08895fcf68ee8053a55"
+    },
+    "base_configs/oner_qa_gpt_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_gpt_nq.jsonnet",
+      "bytes": 5377,
+      "sha256": "e6934643d720de10933cdf06f51458d81be15e513567a1fb4ea5ba3c002d8def"
+    },
+    "base_configs/oner_qa_gpt_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_gpt_squad.jsonnet",
+      "bytes": 5383,
+      "sha256": "a55b908bdbab05c2a02c651a56cfacfcf46a5a9730e3779ebc27b55ffe7c612c"
+    },
+    "base_configs/oner_qa_gpt_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_gpt_trivia.jsonnet",
+      "bytes": 5385,
+      "sha256": "806e5e36cafae4549f7d354143f6df9327e06578e90da5b69a6995989ab28863"
+    },
+    "base_configs/oner_qa_val_flan_t5_xl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "bytes": 5237,
+      "sha256": "05ba732667449579c1937d607cdb82369100ad177b3b22032a2899047909ff8c"
+    },
+    "base_configs/oner_qa_val_flan_t5_xl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xl_hotpotqa.jsonnet",
+      "bytes": 5230,
+      "sha256": "db4650f6b2c7cff4fbff738d7bbe8553dd8ecaea4bb30bdb241dc02a25795ab2"
+    },
+    "base_configs/oner_qa_val_flan_t5_xl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xl_musique.jsonnet",
+      "bytes": 5229,
+      "sha256": "ea6118eeec65d529045df4107a14293dbe31bf33692673cae82f4aa4ac64870f"
+    },
+    "base_configs/oner_qa_val_flan_t5_xl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xl_nq.jsonnet",
+      "bytes": 5777,
+      "sha256": "b64a79adb726eb7e9d65c684653c7cc663050075fc8ae3c1f5c17cd136f49e46"
+    },
+    "base_configs/oner_qa_val_flan_t5_xl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xl_squad.jsonnet",
+      "bytes": 5783,
+      "sha256": "07d56cd42dd6e8163049d04cab4a98905c1a360f3db4cf17752218426f1e1eeb"
+    },
+    "base_configs/oner_qa_val_flan_t5_xl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xl_trivia.jsonnet",
+      "bytes": 5785,
+      "sha256": "a3fb27a25b4a8c82976d3d79d2b57cb8c4a9e5c5a493c1c3040a8d03273a20ad"
+    },
+    "base_configs/oner_qa_val_flan_t5_xxl_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "bytes": 5239,
+      "sha256": "c64a990cd2515165d587743f990f6aa73d143a7a1010e3ced8652186a1f5bb52"
+    },
+    "base_configs/oner_qa_val_flan_t5_xxl_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xxl_hotpotqa.jsonnet",
+      "bytes": 5232,
+      "sha256": "84ee83944d94845cb06b82264d259120104ce0812d1996c2377dbe342818753f"
+    },
+    "base_configs/oner_qa_val_flan_t5_xxl_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xxl_musique.jsonnet",
+      "bytes": 5231,
+      "sha256": "2aa4f98d474452ad07a227ac369a1d93f212eb399a99698647b68c14b55a062f"
+    },
+    "base_configs/oner_qa_val_flan_t5_xxl_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xxl_nq.jsonnet",
+      "bytes": 5779,
+      "sha256": "9b8d9e0ee05954297b66202915cd942486c44ed9df341abdbd0f316970c78b6c"
+    },
+    "base_configs/oner_qa_val_flan_t5_xxl_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xxl_squad.jsonnet",
+      "bytes": 5785,
+      "sha256": "53609637ac431445cc223e9593788342ae0d3b1c741e97af7d6b04caed0371eb"
+    },
+    "base_configs/oner_qa_val_flan_t5_xxl_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_flan_t5_xxl_trivia.jsonnet",
+      "bytes": 5787,
+      "sha256": "fc317ccf688c2c3fc96c766b5bc2bfb3e2a23460eb09417e5f2dad62cdc29ed8"
+    },
+    "base_configs/oner_qa_val_gpt_2wikimultihopqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_gpt_2wikimultihopqa.jsonnet",
+      "bytes": 4837,
+      "sha256": "1cbd51f1292044569ac2661115c4c442f0689668151f1fe6745e8adf2c3ab9c9"
+    },
+    "base_configs/oner_qa_val_gpt_hotpotqa.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_gpt_hotpotqa.jsonnet",
+      "bytes": 4830,
+      "sha256": "27b9132e6998c0321b54c51e923e9ea67f2a76c9d9927f1c35856b8a1bc4007d"
+    },
+    "base_configs/oner_qa_val_gpt_musique.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_gpt_musique.jsonnet",
+      "bytes": 4829,
+      "sha256": "8916d090c00f551bc92a58b5d13e8583c600028468b4f08895fcf68ee8053a55"
+    },
+    "base_configs/oner_qa_val_gpt_nq.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_gpt_nq.jsonnet",
+      "bytes": 5377,
+      "sha256": "e6934643d720de10933cdf06f51458d81be15e513567a1fb4ea5ba3c002d8def"
+    },
+    "base_configs/oner_qa_val_gpt_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_gpt_squad.jsonnet",
+      "bytes": 5383,
+      "sha256": "a55b908bdbab05c2a02c651a56cfacfcf46a5a9730e3779ebc27b55ffe7c612c"
+    },
+    "base_configs/oner_qa_val_gpt_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_qa_val_gpt_trivia.jsonnet",
+      "bytes": 5385,
+      "sha256": "806e5e36cafae4549f7d354143f6df9327e06578e90da5b69a6995989ab28863"
+    },
+    "base_configs/oner_squad.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_squad.jsonnet",
+      "bytes": 3809,
+      "sha256": "c69634c46a9be51bb0d06e4887ecd3ecb9410a22eb7d9550e2c245c4e455227a"
+    },
+    "base_configs/oner_trivia.jsonnet": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/base_configs/oner_trivia.jsonnet",
+      "bytes": 3811,
+      "sha256": "c412328d25801dc2da08976b09c4cbb5a218f7e140264826e9e49ec3c0191d33"
+    },
+    "classifier/postprocess/postprocess_utils.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/postprocess/postprocess_utils.py",
+      "bytes": 1925,
+      "sha256": "fb7a17399f3b72639135fcc3b2d1cc689c12b158c4c40e02b391664a90d63ee1"
+    },
+    "classifier/postprocess/predict_complexity_on_classification_results.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/postprocess/predict_complexity_on_classification_results.py",
+      "bytes": 5444,
+      "sha256": "679ae105cf4e0f8f0289ebeea2bddf93e422c0976068d85f22b5c30fe76c5bbf"
+    },
+    "classifier/preprocess/concat_binary_silver_train.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/preprocess/concat_binary_silver_train.py",
+      "bytes": 1379,
+      "sha256": "72a6d1a58c1ae2b1afde6625ca63c870921286434f76a90a111b9a4cb81bb9dd"
+    },
+    "classifier/preprocess/preprocess_binary_train.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/preprocess/preprocess_binary_train.py",
+      "bytes": 2569,
+      "sha256": "34bf0e08b13c311902d1ec96a2644ed9bce42ac5b45081ab2190b99466f2f18a"
+    },
+    "classifier/preprocess/preprocess_predict.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/preprocess/preprocess_predict.py",
+      "bytes": 1223,
+      "sha256": "512395d4db39c2ccb4b2e550627f322c6304ba5672f5e9370e60f2b85c327665"
+    },
+    "classifier/preprocess/preprocess_silver_train.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/preprocess/preprocess_silver_train.py",
+      "bytes": 5908,
+      "sha256": "f0f2019fc096053365cab2aa277a75b09210cc5e455d023e78dca07da3cc0af5"
+    },
+    "classifier/preprocess/preprocess_silver_train_gpt.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/preprocess/preprocess_silver_train_gpt.py",
+      "bytes": 5872,
+      "sha256": "24e78e498c42f3afef05f8c0f61f2cf6c1b17c67604b27c9fdf033cea7652b0f"
+    },
+    "classifier/preprocess/preprocess_silver_valid.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/preprocess/preprocess_silver_valid.py",
+      "bytes": 5774,
+      "sha256": "d8fa70520d38fb8a2da0dbcd3b1d2020c3847bcd24303e87d0394375cba7c188"
+    },
+    "classifier/preprocess/preprocess_silver_valid_gpt.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/preprocess/preprocess_silver_valid_gpt.py",
+      "bytes": 5739,
+      "sha256": "2cc81c1f22ce2618f0d5dfdf72f97caa59b85b45aca8ea5c80315b54ae4a4b91"
+    },
+    "classifier/preprocess/preprocess_step_efficiency.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/preprocess/preprocess_step_efficiency.py",
+      "bytes": 2598,
+      "sha256": "3b5e35afbcaeaaabfabbb34b278b2c2cbd1f35b1495f130010b9dddf35e28b2b"
+    },
+    "classifier/preprocess/preprocess_utils.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/preprocess/preprocess_utils.py",
+      "bytes": 7742,
+      "sha256": "943f258812875dcf2ac09c97d347b57599b5381b06cb89a415391575433331cc"
+    },
+    "classifier/run/run_large_train_gpt.sh": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/run/run_large_train_gpt.sh",
+      "bytes": 2173,
+      "sha256": "71b30e65347111efd59e0699d7a83406f19cc8abb553d3116d55881d956a9006"
+    },
+    "classifier/run/run_large_train_xl.sh": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/run/run_large_train_xl.sh",
+      "bytes": 2172,
+      "sha256": "1366cb72b1e4bdf73b8adbbf00bb694180473ece92d0828ae84006d9cad1cf47"
+    },
+    "classifier/run/run_large_train_xxl.sh": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/run/run_large_train_xxl.sh",
+      "bytes": 2173,
+      "sha256": "28b76f63e16d716bb81a3d48e55d41e3c12a7d685e90d98965eaaf456d80519b"
+    },
+    "classifier/run_classifier.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/run_classifier.py",
+      "bytes": 29265,
+      "sha256": "adff6869e862712d34b08ec316980e707bc46722bc333a290c10e0b925532b54"
+    },
+    "classifier/utils.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/classifier/utils.py",
+      "bytes": 10957,
+      "sha256": "42cbb7fd5674762ef89e751be5e3de33409e7dce43c5b7328dcaaa6bb1c561a8"
+    },
+    "commaqa/inference/configurable_inference.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/commaqa/inference/configurable_inference.py",
+      "bytes": 10231,
+      "sha256": "2477d8030dd6ff2d51d9fd18d927896330f8e6026ecb99a12d59654252dd508d"
+    },
+    "commaqa/models/generator.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/commaqa/models/generator.py",
+      "bytes": 2415,
+      "sha256": "424f427fe41f3a1ea058fbea3463ea7eb761f9551f32fefdf65327e9ffdb6397"
+    },
+    "commaqa/models/gpt3generator.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/commaqa/models/gpt3generator.py",
+      "bytes": 6966,
+      "sha256": "0e1988f2b2d483d4a189f09e8957166609902a32d2801201609a878054be51e0"
+    },
+    "commaqa/models/llm_client_generator.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/commaqa/models/llm_client_generator.py",
+      "bytes": 7690,
+      "sha256": "273386bcd7fade199a43fcd567f6388477064e85ad48bab10f718435e32d9655"
+    },
+    "download/official_eval.sh": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/download/official_eval.sh",
+      "bytes": 540,
+      "sha256": "f86ca87d32bae2dc0047b2467454734c2119f30cc8522dfeddb21c200003bd03"
+    },
+    "download/processed_data.sh": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/download/processed_data.sh",
+      "bytes": 1313,
+      "sha256": "9b1d48951b65dca5f510bdb3bb9401e4ea1bb5a3b2ee33a6e0e96667806d8e56"
+    },
+    "download/raw_data.sh": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/download/raw_data.sh",
+      "bytes": 3014,
+      "sha256": "edc8a745767d77b12633e008a36aa88cdebef1b4e709f0b46ad215b7ab4e4638"
+    },
+    "evaluate.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/evaluate.py",
+      "bytes": 28840,
+      "sha256": "233d1f80cb1b79db17addf80d732aee301a2365cec7b681c0f46c55a3da0e34e"
+    },
+    "evaluate_final_acc.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/evaluate_final_acc.py",
+      "bytes": 14696,
+      "sha256": "c9aff894ac2ad9da33f6dc0189a4aff7afe88553fa66ff8e749709ac905c69bd"
+    },
+    "llm_server/__init__.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/llm_server/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "llm_server/client.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/llm_server/client.py",
+      "bytes": 642,
+      "sha256": "c5db00352a18512c7e1137537c74fc48112af64b93205e19c3eb6ed34b8c254b"
+    },
+    "llm_server/constants.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/llm_server/constants.py",
+      "bytes": 58,
+      "sha256": "2cba38157be0d02faae6dc217e3d84caa84a13b13e2a0db8f70889f54c6cd5de"
+    },
+    "llm_server/serve.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/llm_server/serve.py",
+      "bytes": 8454,
+      "sha256": "4eb60a31f2e26a4ee068ad81a6def4a179c61b612611fccfe6eb802bc3598320"
+    },
+    "metrics/__init__.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/metrics/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "metrics/answer_support_recall.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/metrics/answer_support_recall.py",
+      "bytes": 2443,
+      "sha256": "7eda4a09f381e06a8046018f40a9c7bfe6a5b6bf9bfa750f7adaeee3a7c44981"
+    },
+    "metrics/drop_answer_em_f1.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/metrics/drop_answer_em_f1.py",
+      "bytes": 3152,
+      "sha256": "56d5fe81e99779af5fb8ff56e6758f3f53b531bf38c3516b9051be583b92d2d7"
+    },
+    "metrics/drop_eval.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/metrics/drop_eval.py",
+      "bytes": 12176,
+      "sha256": "5f78e9c5a902a4d065794c81b1d57775b61531b593ed6bb34200992b8fc48888"
+    },
+    "metrics/metric.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/metrics/metric.py",
+      "bytes": 653,
+      "sha256": "335866d123ac21416acdd1e5109ba02c1a3edcd1c8a0dd41e05f41427faa5e17"
+    },
+    "metrics/squad_answer_em_f1.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/metrics/squad_answer_em_f1.py",
+      "bytes": 3510,
+      "sha256": "64b714fd3512de8bc0e00b61449106e68544453cc54c39660b79011649a4b92f"
+    },
+    "metrics/support_em_f1.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/metrics/support_em_f1.py",
+      "bytes": 7672,
+      "sha256": "8ef898722b1c474f298ca2b7828a2b394455bfe5cf936d7c163e8d542b19daf6"
+    },
+    "official_evaluation/2wikimultihopqa/2wikimultihop_evaluate_v1.1.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/official_evaluation/2wikimultihopqa/2wikimultihop_evaluate_v1.1.py",
+      "bytes": 9033,
+      "sha256": "47f438a69384c5110891f9fb6aed9f69884dde5f1fe20c96a3dd976816db8cff"
+    },
+    "official_evaluation/hotpotqa/hotpot_evaluate_v1.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/official_evaluation/hotpotqa/hotpot_evaluate_v1.py",
+      "bytes": 4754,
+      "sha256": "04ffa572e24bf220dfd5bcf6f17c86adc9dd42d76d4285b73079a5b4235fe252"
+    },
+    "official_evaluation/musique/evaluate_v1.0.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/official_evaluation/musique/evaluate_v1.0.py",
+      "bytes": 4674,
+      "sha256": "20ab7c1cccc04110d971cc218be14cc73a74065d2a3c735f8832425cdf58205e"
+    },
+    "official_evaluation/musique/metrics/answer.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/official_evaluation/musique/metrics/answer.py",
+      "bytes": 3420,
+      "sha256": "b5bb1c133acf46d38db06175e733724c44d159c23933999a10ceae74d413585f"
+    },
+    "processing_scripts/check_duplicate.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processing_scripts/check_duplicate.py",
+      "bytes": 807,
+      "sha256": "087bb7bb8c776e7100919b3b8fa18efbcfd6566bab262006761b67bbbf4b2c45"
+    },
+    "processing_scripts/lib.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processing_scripts/lib.py",
+      "bytes": 5911,
+      "sha256": "796a812f735e8a3ec027226bd660395c3fc71d11f9ae40b9526655bb11125dda"
+    },
+    "processing_scripts/process_2wikimultihopqa.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processing_scripts/process_2wikimultihopqa.py",
+      "bytes": 2342,
+      "sha256": "3162b4bb6641910ad10d18c3b9567e8d3adfc74ff7a902f2b8a8e504a03e34de"
+    },
+    "processing_scripts/process_hotpotqa.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processing_scripts/process_hotpotqa.py",
+      "bytes": 3289,
+      "sha256": "d2f9c37da41c62ac258d29f72d2ef6451aabf3c0b1ebad5207d360a7db5f0cc7"
+    },
+    "processing_scripts/process_musique.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processing_scripts/process_musique.py",
+      "bytes": 2603,
+      "sha256": "707d96596c753cc31e16a025733736f868c5efae8c281c6504d8664f88eb0548"
+    },
+    "processing_scripts/process_nq.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processing_scripts/process_nq.py",
+      "bytes": 3866,
+      "sha256": "a98376a87b498e77361dc1e5a2d53cc47b4af26c3b9f2782ee03949b4dba45cc"
+    },
+    "processing_scripts/process_squad.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processing_scripts/process_squad.py",
+      "bytes": 3895,
+      "sha256": "01a0a44be08430dbf55ceed8450dfdbc52a8726ae13ffd2dc76ddd89c7321520"
+    },
+    "processing_scripts/process_trivia.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processing_scripts/process_trivia.py",
+      "bytes": 3902,
+      "sha256": "caac227107e90d9e1ff3e15ce29a8301278eb11b0e29707db2c7a06072d84039"
+    },
+    "processing_scripts/subsample_dataset_and_remap_paras.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processing_scripts/subsample_dataset_and_remap_paras.py",
+      "bytes": 2937,
+      "sha256": "ae87f4ebc63d967570ad5f8b6b28489a2e3a6be3b66a7ae3bf779188241e8b9b"
+    },
+    "prompts/2wikimultihopqa/gold_with_1_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "bytes": 44181,
+      "sha256": "b92ce3b5e6268ef32374ce7bd2d3ba27279554700823b963eed43f014e0c441d"
+    },
+    "prompts/2wikimultihopqa/gold_with_1_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 42673,
+      "sha256": "1d40e391ffa8778a3aa6ff421eddf9f83061ab6b46a42901ae764e9b2df7e7d0"
+    },
+    "prompts/2wikimultihopqa/gold_with_1_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "bytes": 36987,
+      "sha256": "0319fdd5e50b8de016ea42e2f919862ea93027d25196405a1a3cea2ad6e38740"
+    },
+    "prompts/2wikimultihopqa/gold_with_1_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 38002,
+      "sha256": "89aaa4c17f46817602f4453dcff56301f4fc639f1a510afb4fc869180ddad6d9"
+    },
+    "prompts/2wikimultihopqa/gold_with_2_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "bytes": 50475,
+      "sha256": "163be019bbe06185390f663ee601fdb8a7e5096095f22f65d50b0ea884627f93"
+    },
+    "prompts/2wikimultihopqa/gold_with_2_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 47404,
+      "sha256": "b169d7e4b21fcc6d78790e185667675b06bb921d72ba6ad473f4c40350876139"
+    },
+    "prompts/2wikimultihopqa/gold_with_2_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "bytes": 43803,
+      "sha256": "d7dab114689949ac022fd3832e1165e51e46135de4f0b5e5c79d89cf117b6723"
+    },
+    "prompts/2wikimultihopqa/gold_with_2_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 44845,
+      "sha256": "9e7bae5b092c2667536f7900fe5c6adc8d59ff2a7071fb9eb65fd47236dce8ce"
+    },
+    "prompts/2wikimultihopqa/gold_with_3_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "bytes": 54548,
+      "sha256": "d41406b8ddda1c701b216fca05e13bc81921e49969f195bc8a2061c56b3a063e"
+    },
+    "prompts/2wikimultihopqa/gold_with_3_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 56101,
+      "sha256": "826d15a8e5fef4d865ac01c4949267a00aade7ce032275cb182d4d4672a9b882"
+    },
+    "prompts/2wikimultihopqa/gold_with_3_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "bytes": 49197,
+      "sha256": "de1a482c34af7fa6fd76d3854d494c97c66b83eaeb72102188bd17997075c25c"
+    },
+    "prompts/2wikimultihopqa/gold_with_3_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 47777,
+      "sha256": "e4f98acaeac2c74027ef45bab0abc239b4d85fd205b894a3f0b71b1e607dc7c2"
+    },
+    "prompts/2wikimultihopqa/no_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/no_context_cot_qa_codex.txt",
+      "bytes": 6706,
+      "sha256": "36fe17bf5ddf4a7b8b5c3fec528bcf6fb4b8096079ee3db1edd012fbdf67740f"
+    },
+    "prompts/2wikimultihopqa/no_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/no_context_cot_qa_flan_t5.txt",
+      "bytes": 7866,
+      "sha256": "85b3a17769edc9c094eed154996f79910d4397a7059da2e050968172cde85592"
+    },
+    "prompts/2wikimultihopqa/no_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/no_context_direct_qa_codex.txt",
+      "bytes": 3107,
+      "sha256": "ce897cebdef7cd40a11750197544042e41443e897efd9829db975495192c7264"
+    },
+    "prompts/2wikimultihopqa/no_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/2wikimultihopqa/no_context_direct_qa_flan_t5.txt",
+      "bytes": 3747,
+      "sha256": "464e80cc42d2aabc45faf133746ca35c34cd91dac785236bc99b72bcbe21d20b"
+    },
+    "prompts/hotpotqa/gold_with_1_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "bytes": 51166,
+      "sha256": "8e1fb865769cb42d5f54e6527590337df4195b95218dec8099b031d825e4b8fb"
+    },
+    "prompts/hotpotqa/gold_with_1_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 51939,
+      "sha256": "04e6382f60c72e985cd0a790b1607a903b9485819e9525c12cfce9c3767f444c"
+    },
+    "prompts/hotpotqa/gold_with_1_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "bytes": 48926,
+      "sha256": "e1798b18bd2cc23de8c1d28c7562567fdb23fe7a18924afbaaafefc8e366540c"
+    },
+    "prompts/hotpotqa/gold_with_1_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 49863,
+      "sha256": "91e6e7bbe08e26aca5c3a442602cca0943f7dcde87d9ece5b167aa455f3f2ecd"
+    },
+    "prompts/hotpotqa/gold_with_2_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "bytes": 70122,
+      "sha256": "742a41797f13a2d1f5efe9bee0293367fe179521aaec19adbaeb69f897303ca6"
+    },
+    "prompts/hotpotqa/gold_with_2_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 70196,
+      "sha256": "fe9a0eb42658f2dec4ba38bfb931e3dde9d583d9015f9d7beb81514a3b3d2def"
+    },
+    "prompts/hotpotqa/gold_with_2_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "bytes": 63492,
+      "sha256": "4e40909b336995ede754e16c4c10fdcd06ecad459354927351666916dfcd1917"
+    },
+    "prompts/hotpotqa/gold_with_2_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 64423,
+      "sha256": "276a2ec1dfa8918d6a4060446c7f36241efb97fd526acb0ee84f39e662d43644"
+    },
+    "prompts/hotpotqa/gold_with_3_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "bytes": 84711,
+      "sha256": "59ccc46b4be89b570be04a63df9c579fd38dab578c9c0d3816c44dd38d809067"
+    },
+    "prompts/hotpotqa/gold_with_3_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 87955,
+      "sha256": "06101e408884b6f0f163e84bc2c6df51f0707806b8f6905bc9a8414dfdf73e6e"
+    },
+    "prompts/hotpotqa/gold_with_3_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "bytes": 82124,
+      "sha256": "cb74e06f6599fd48a3831ee6234a30a4374c16f6c81a47cebe9cdee8d38ad1c3"
+    },
+    "prompts/hotpotqa/gold_with_3_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 85097,
+      "sha256": "db2316cf50eb502cfc18549a72acbe41fa580c3f0ab66bb24cb1b929f6adaaa6"
+    },
+    "prompts/hotpotqa/no_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/no_context_cot_qa_codex.txt",
+      "bytes": 9673,
+      "sha256": "d82cd3953d233f6b5059cbf425d90a3bce7fb4972ce64e7f26814227b240b1b5"
+    },
+    "prompts/hotpotqa/no_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/no_context_cot_qa_flan_t5.txt",
+      "bytes": 11355,
+      "sha256": "108635bf19f442daeff92466f69d449e557d09daed4d950bdc5fb3fc20f09faf"
+    },
+    "prompts/hotpotqa/no_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/no_context_direct_qa_codex.txt",
+      "bytes": 4795,
+      "sha256": "a132d7a49e889f07b33340f3f7c66b12c15157b1daa6b75c9895d625d826dd95"
+    },
+    "prompts/hotpotqa/no_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/hotpotqa/no_context_direct_qa_flan_t5.txt",
+      "bytes": 5723,
+      "sha256": "02e9f2d76069c5ba7c738e682b289e2449cf9cee93927f8dbbd6214f6bbfe89a"
+    },
+    "prompts/iirc/gold_with_1_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "bytes": 54371,
+      "sha256": "3ab59db734d555d954b19464b41e3cb362364dfa19920cef73d428a231aaf084"
+    },
+    "prompts/iirc/gold_with_1_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 52162,
+      "sha256": "4fca7278c77110dec615b463745f30688decd3f17279b5191b20a5d5dcdbf425"
+    },
+    "prompts/iirc/gold_with_1_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "bytes": 50338,
+      "sha256": "a1c75ce93763ab6e9d128304768f28bdcc3f432aea54ed217e98f591e5b715d0"
+    },
+    "prompts/iirc/gold_with_1_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 49749,
+      "sha256": "6eb3e7308c803a72be17e5e00a92aba06326061c90bc9f05c4245d2b308dd227"
+    },
+    "prompts/iirc/gold_with_2_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "bytes": 63371,
+      "sha256": "2fe268e6113d42b934047c5b3123166b95cafe5a11821afd419f3e063ccb76ff"
+    },
+    "prompts/iirc/gold_with_2_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 61487,
+      "sha256": "a989dc844d06201e92eee409f269a1077f835b3e8779bea8b0fa280c893b99cf"
+    },
+    "prompts/iirc/gold_with_2_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "bytes": 55513,
+      "sha256": "c8e6dde055796f4690025beefb16ae06c7a22ddebeecf94d631039e3c6950ae2"
+    },
+    "prompts/iirc/gold_with_2_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 58030,
+      "sha256": "ff31e6840086a68f6f4b5974147019ac5516bc7bc95870ce7c848c91b70f6409"
+    },
+    "prompts/iirc/gold_with_3_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "bytes": 73178,
+      "sha256": "ad5bd33d53765c4003ab1b0d8b6516d820720895fd45bcb8859f718baaf64ad4"
+    },
+    "prompts/iirc/gold_with_3_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 71182,
+      "sha256": "6d78f0b1ce40a9c6d83f3fce7bc3ab34403dbfd04310f1a5e10ae0ecc63315f5"
+    },
+    "prompts/iirc/gold_with_3_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "bytes": 63369,
+      "sha256": "4674d97abbcf711f7b450a740cc7a50b11acafaabec1562686b6031a2b07b39b"
+    },
+    "prompts/iirc/gold_with_3_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 69175,
+      "sha256": "ff48fbb74aba294337042a27965b238d470d7ac3d6803b1fd58e81c038a67b32"
+    },
+    "prompts/iirc/no_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/no_context_cot_qa_codex.txt",
+      "bytes": 29727,
+      "sha256": "be8c82115c7ca7dd92385c5e4ba4b683beefb1a18dd4762f86af4e5fc1fb1b03"
+    },
+    "prompts/iirc/no_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/no_context_cot_qa_flan_t5.txt",
+      "bytes": 30887,
+      "sha256": "af7f68e9ef81d887303c67cdadfd88ac0f2ca8a7c79b1d679b96b0da0d31a06f"
+    },
+    "prompts/iirc/no_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/no_context_direct_qa_codex.txt",
+      "bytes": 25501,
+      "sha256": "8316867b171d21306ab0e8e60acd88b2ee504c3f29d340c2baf7d1caa819d958"
+    },
+    "prompts/iirc/no_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/no_context_direct_qa_flan_t5.txt",
+      "bytes": 26141,
+      "sha256": "21c37b0c1c98ed1de8a9f06c11d18e6884ac5cea18982a2770e6981d30d03fd5"
+    },
+    "prompts/iirc/no_context_open_llm_retrieval_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/no_context_open_llm_retrieval_codex.txt",
+      "bytes": 28200,
+      "sha256": "13f0137a3906c7a98cd925facd4c29bea095d8f800ecd16a72becbed7f21472f"
+    },
+    "prompts/iirc/no_context_open_llm_retrieval_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/iirc/no_context_open_llm_retrieval_flan_t5.txt",
+      "bytes": 28748,
+      "sha256": "59a4e41a5317cdd7959d04554dbf58daf469f810c289d584f37464c07ba22341"
+    },
+    "prompts/musique/gold_with_1_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "bytes": 38909,
+      "sha256": "8bab41ff194f2325823672035da143473527019173a86818c3a081f0cca3dfa9"
+    },
+    "prompts/musique/gold_with_1_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 40020,
+      "sha256": "a682c8ca89749c22af3844467173f1a7e9275620525474485e3891fba2019a93"
+    },
+    "prompts/musique/gold_with_1_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "bytes": 34896,
+      "sha256": "e14abdbe53118a255c8056ee2b0599a66f2ed09aa6fd4477f89ca7aaeaef17e5"
+    },
+    "prompts/musique/gold_with_1_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 37798,
+      "sha256": "3f2718c7d9b8c7bd93e8f475c92b7fe6d8b014cb949de5fcaa995824abdc8a6e"
+    },
+    "prompts/musique/gold_with_2_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "bytes": 47786,
+      "sha256": "97eacf49cc07e1e71fcb5bdb5b89d0d538576e949b3ecbba9f03c398a9273d11"
+    },
+    "prompts/musique/gold_with_2_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 50021,
+      "sha256": "fb760f97fbb3cc6baee26cc5e2498785b82649df74cda5c34cc124e1bade37be"
+    },
+    "prompts/musique/gold_with_2_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "bytes": 46489,
+      "sha256": "ded1a52cde5f03e1178f427e50154513a82ac76fca04c296daea6b4943a60861"
+    },
+    "prompts/musique/gold_with_2_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 48512,
+      "sha256": "e6df95ad3f3c91369d831011bd04666e74e02bcb89632133f83663a32093541c"
+    },
+    "prompts/musique/gold_with_3_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "bytes": 58696,
+      "sha256": "13e76317e9b9177cd63ed1ceee36aeb9411afc81094ca5c3110d93be4bf360f2"
+    },
+    "prompts/musique/gold_with_3_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 61317,
+      "sha256": "2ac7ce9e3605ecad817607c3e9c02b5a6714b4a7ab9a219120b3ad1b336ef996"
+    },
+    "prompts/musique/gold_with_3_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "bytes": 56274,
+      "sha256": "c4234efd0972e23147efab11b78a46687eecd81ff2b9458cf40a494e5ad65bb5"
+    },
+    "prompts/musique/gold_with_3_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 52978,
+      "sha256": "8e0060861e9ce7af1489b98a996d7be2a9182a3e667937032707f36188feb19c"
+    },
+    "prompts/musique/no_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/no_context_cot_qa_codex.txt",
+      "bytes": 6363,
+      "sha256": "d5c284fb055ec934895b587ed66a53fdecd9742c33ad3fb610b010f40c123353"
+    },
+    "prompts/musique/no_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/no_context_cot_qa_flan_t5.txt",
+      "bytes": 7523,
+      "sha256": "7b5f80d9ca0a17d5e01863b155f6368aee9e0b6cc7eabd540db6367f2787da21"
+    },
+    "prompts/musique/no_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/no_context_direct_qa_codex.txt",
+      "bytes": 3234,
+      "sha256": "bc36021b55d0f3ef8086eb88c29670000a579d730896bb8ca03ed961b01b8c69"
+    },
+    "prompts/musique/no_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/musique/no_context_direct_qa_flan_t5.txt",
+      "bytes": 3874,
+      "sha256": "0d61184c5688496ab07eb0f393a1a7bef51b795580b0c76ae072c0a255cf65bf"
+    },
+    "prompts/nq/gold_with_1_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "bytes": 51166,
+      "sha256": "8e1fb865769cb42d5f54e6527590337df4195b95218dec8099b031d825e4b8fb"
+    },
+    "prompts/nq/gold_with_1_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 51939,
+      "sha256": "04e6382f60c72e985cd0a790b1607a903b9485819e9525c12cfce9c3767f444c"
+    },
+    "prompts/nq/gold_with_1_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "bytes": 48926,
+      "sha256": "e1798b18bd2cc23de8c1d28c7562567fdb23fe7a18924afbaaafefc8e366540c"
+    },
+    "prompts/nq/gold_with_1_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 49863,
+      "sha256": "91e6e7bbe08e26aca5c3a442602cca0943f7dcde87d9ece5b167aa455f3f2ecd"
+    },
+    "prompts/nq/gold_with_2_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "bytes": 70122,
+      "sha256": "742a41797f13a2d1f5efe9bee0293367fe179521aaec19adbaeb69f897303ca6"
+    },
+    "prompts/nq/gold_with_2_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 70196,
+      "sha256": "fe9a0eb42658f2dec4ba38bfb931e3dde9d583d9015f9d7beb81514a3b3d2def"
+    },
+    "prompts/nq/gold_with_2_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "bytes": 63492,
+      "sha256": "4e40909b336995ede754e16c4c10fdcd06ecad459354927351666916dfcd1917"
+    },
+    "prompts/nq/gold_with_2_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 64423,
+      "sha256": "276a2ec1dfa8918d6a4060446c7f36241efb97fd526acb0ee84f39e662d43644"
+    },
+    "prompts/nq/gold_with_3_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "bytes": 84711,
+      "sha256": "59ccc46b4be89b570be04a63df9c579fd38dab578c9c0d3816c44dd38d809067"
+    },
+    "prompts/nq/gold_with_3_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 87955,
+      "sha256": "06101e408884b6f0f163e84bc2c6df51f0707806b8f6905bc9a8414dfdf73e6e"
+    },
+    "prompts/nq/gold_with_3_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "bytes": 82124,
+      "sha256": "cb74e06f6599fd48a3831ee6234a30a4374c16f6c81a47cebe9cdee8d38ad1c3"
+    },
+    "prompts/nq/gold_with_3_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 85097,
+      "sha256": "db2316cf50eb502cfc18549a72acbe41fa580c3f0ab66bb24cb1b929f6adaaa6"
+    },
+    "prompts/nq/no_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/no_context_cot_qa_codex.txt",
+      "bytes": 9673,
+      "sha256": "d82cd3953d233f6b5059cbf425d90a3bce7fb4972ce64e7f26814227b240b1b5"
+    },
+    "prompts/nq/no_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/no_context_cot_qa_flan_t5.txt",
+      "bytes": 11355,
+      "sha256": "108635bf19f442daeff92466f69d449e557d09daed4d950bdc5fb3fc20f09faf"
+    },
+    "prompts/nq/no_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/no_context_direct_qa_codex.txt",
+      "bytes": 4795,
+      "sha256": "a132d7a49e889f07b33340f3f7c66b12c15157b1daa6b75c9895d625d826dd95"
+    },
+    "prompts/nq/no_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/nq/no_context_direct_qa_flan_t5.txt",
+      "bytes": 5723,
+      "sha256": "02e9f2d76069c5ba7c738e682b289e2449cf9cee93927f8dbbd6214f6bbfe89a"
+    },
+    "prompts/squad/gold_with_1_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "bytes": 51166,
+      "sha256": "8e1fb865769cb42d5f54e6527590337df4195b95218dec8099b031d825e4b8fb"
+    },
+    "prompts/squad/gold_with_1_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 51939,
+      "sha256": "04e6382f60c72e985cd0a790b1607a903b9485819e9525c12cfce9c3767f444c"
+    },
+    "prompts/squad/gold_with_1_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "bytes": 48926,
+      "sha256": "e1798b18bd2cc23de8c1d28c7562567fdb23fe7a18924afbaaafefc8e366540c"
+    },
+    "prompts/squad/gold_with_1_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 49863,
+      "sha256": "91e6e7bbe08e26aca5c3a442602cca0943f7dcde87d9ece5b167aa455f3f2ecd"
+    },
+    "prompts/squad/gold_with_2_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "bytes": 70122,
+      "sha256": "742a41797f13a2d1f5efe9bee0293367fe179521aaec19adbaeb69f897303ca6"
+    },
+    "prompts/squad/gold_with_2_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 70196,
+      "sha256": "fe9a0eb42658f2dec4ba38bfb931e3dde9d583d9015f9d7beb81514a3b3d2def"
+    },
+    "prompts/squad/gold_with_2_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "bytes": 63492,
+      "sha256": "4e40909b336995ede754e16c4c10fdcd06ecad459354927351666916dfcd1917"
+    },
+    "prompts/squad/gold_with_2_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 64423,
+      "sha256": "276a2ec1dfa8918d6a4060446c7f36241efb97fd526acb0ee84f39e662d43644"
+    },
+    "prompts/squad/gold_with_3_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "bytes": 84711,
+      "sha256": "59ccc46b4be89b570be04a63df9c579fd38dab578c9c0d3816c44dd38d809067"
+    },
+    "prompts/squad/gold_with_3_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 87955,
+      "sha256": "06101e408884b6f0f163e84bc2c6df51f0707806b8f6905bc9a8414dfdf73e6e"
+    },
+    "prompts/squad/gold_with_3_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "bytes": 82124,
+      "sha256": "cb74e06f6599fd48a3831ee6234a30a4374c16f6c81a47cebe9cdee8d38ad1c3"
+    },
+    "prompts/squad/gold_with_3_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 85097,
+      "sha256": "db2316cf50eb502cfc18549a72acbe41fa580c3f0ab66bb24cb1b929f6adaaa6"
+    },
+    "prompts/squad/no_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/no_context_cot_qa_codex.txt",
+      "bytes": 9673,
+      "sha256": "d82cd3953d233f6b5059cbf425d90a3bce7fb4972ce64e7f26814227b240b1b5"
+    },
+    "prompts/squad/no_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/no_context_cot_qa_flan_t5.txt",
+      "bytes": 11355,
+      "sha256": "108635bf19f442daeff92466f69d449e557d09daed4d950bdc5fb3fc20f09faf"
+    },
+    "prompts/squad/no_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/no_context_direct_qa_codex.txt",
+      "bytes": 4795,
+      "sha256": "a132d7a49e889f07b33340f3f7c66b12c15157b1daa6b75c9895d625d826dd95"
+    },
+    "prompts/squad/no_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/squad/no_context_direct_qa_flan_t5.txt",
+      "bytes": 5723,
+      "sha256": "02e9f2d76069c5ba7c738e682b289e2449cf9cee93927f8dbbd6214f6bbfe89a"
+    },
+    "prompts/trivia/gold_with_1_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "bytes": 51166,
+      "sha256": "8e1fb865769cb42d5f54e6527590337df4195b95218dec8099b031d825e4b8fb"
+    },
+    "prompts/trivia/gold_with_1_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 51939,
+      "sha256": "04e6382f60c72e985cd0a790b1607a903b9485819e9525c12cfce9c3767f444c"
+    },
+    "prompts/trivia/gold_with_1_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "bytes": 48926,
+      "sha256": "e1798b18bd2cc23de8c1d28c7562567fdb23fe7a18924afbaaafefc8e366540c"
+    },
+    "prompts/trivia/gold_with_1_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 49863,
+      "sha256": "91e6e7bbe08e26aca5c3a442602cca0943f7dcde87d9ece5b167aa455f3f2ecd"
+    },
+    "prompts/trivia/gold_with_2_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "bytes": 70122,
+      "sha256": "742a41797f13a2d1f5efe9bee0293367fe179521aaec19adbaeb69f897303ca6"
+    },
+    "prompts/trivia/gold_with_2_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 70196,
+      "sha256": "fe9a0eb42658f2dec4ba38bfb931e3dde9d583d9015f9d7beb81514a3b3d2def"
+    },
+    "prompts/trivia/gold_with_2_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "bytes": 63492,
+      "sha256": "4e40909b336995ede754e16c4c10fdcd06ecad459354927351666916dfcd1917"
+    },
+    "prompts/trivia/gold_with_2_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 64423,
+      "sha256": "276a2ec1dfa8918d6a4060446c7f36241efb97fd526acb0ee84f39e662d43644"
+    },
+    "prompts/trivia/gold_with_3_distractors_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "bytes": 84711,
+      "sha256": "59ccc46b4be89b570be04a63df9c579fd38dab578c9c0d3816c44dd38d809067"
+    },
+    "prompts/trivia/gold_with_3_distractors_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "bytes": 87955,
+      "sha256": "06101e408884b6f0f163e84bc2c6df51f0707806b8f6905bc9a8414dfdf73e6e"
+    },
+    "prompts/trivia/gold_with_3_distractors_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "bytes": 82124,
+      "sha256": "cb74e06f6599fd48a3831ee6234a30a4374c16f6c81a47cebe9cdee8d38ad1c3"
+    },
+    "prompts/trivia/gold_with_3_distractors_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "bytes": 85097,
+      "sha256": "db2316cf50eb502cfc18549a72acbe41fa580c3f0ab66bb24cb1b929f6adaaa6"
+    },
+    "prompts/trivia/no_context_cot_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/no_context_cot_qa_codex.txt",
+      "bytes": 9673,
+      "sha256": "d82cd3953d233f6b5059cbf425d90a3bce7fb4972ce64e7f26814227b240b1b5"
+    },
+    "prompts/trivia/no_context_cot_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/no_context_cot_qa_flan_t5.txt",
+      "bytes": 11355,
+      "sha256": "108635bf19f442daeff92466f69d449e557d09daed4d950bdc5fb3fc20f09faf"
+    },
+    "prompts/trivia/no_context_direct_qa_codex.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/no_context_direct_qa_codex.txt",
+      "bytes": 4795,
+      "sha256": "a132d7a49e889f07b33340f3f7c66b12c15157b1daa6b75c9895d625d826dd95"
+    },
+    "prompts/trivia/no_context_direct_qa_flan_t5.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/prompts/trivia/no_context_direct_qa_flan_t5.txt",
+      "bytes": 5723,
+      "sha256": "02e9f2d76069c5ba7c738e682b289e2449cf9cee93927f8dbbd6214f6bbfe89a"
+    },
+    "requirements.txt": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/requirements.txt",
+      "bytes": 475,
+      "sha256": "4937f3b5a0bd5c0d9eda2f2767c1b3bc87fcf7968877d7b25fdcc95ce406f927"
+    },
+    "retriever_server/build_index.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/retriever_server/build_index.py",
+      "bytes": 12650,
+      "sha256": "df1aab4b0f3008431db3c8c050375ae81a76a924b1a403de3dd3b190f764f734"
+    },
+    "retriever_server/elasticsearch_retriever.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/retriever_server/elasticsearch_retriever.py",
+      "bytes": 6788,
+      "sha256": "43d47a65b30e9e784f0acaf3ad85d69e1e8d34770dfb29539009c5bde35746af"
+    },
+    "retriever_server/elasticsearch_server.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/retriever_server/elasticsearch_server.py",
+      "bytes": 1948,
+      "sha256": "a4032346017fbfba765a90196d6a0a23e8347f8f4d77f0a24bd265db28318c59"
+    },
+    "retriever_server/interactive_query.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/retriever_server/interactive_query.py",
+      "bytes": 2036,
+      "sha256": "29e2da545cf31109f3284a4551ee0dad3c0146174753479b7d64b91a93bb9a48"
+    },
+    "retriever_server/serve.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/retriever_server/serve.py",
+      "bytes": 855,
+      "sha256": "bcac56c4c332e17d4ab533bc7ae17de182c51856d347b87e9c918af2b85c6183"
+    },
+    "retriever_server/unified_retriever.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/retriever_server/unified_retriever.py",
+      "bytes": 2448,
+      "sha256": "a8313f556c9bc61423365b5342bada1704320464ed6990d13db41087ed406c1f"
+    },
+    "run_retrieval_dev.sh": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/run_retrieval_dev.sh",
+      "bytes": 1897,
+      "sha256": "85e67e1405f57dcb23846574914bc0cdc8fdae9b6f69a9fcfbfb224ff28e6e20"
+    },
+    "run_retrieval_test.sh": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/run_retrieval_test.sh",
+      "bytes": 1574,
+      "sha256": "573d46c94962e301078740ed083efa38d8d1e2c5c5ff628ef2b1550f4f7f271f"
+    },
+    "runner.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/runner.py",
+      "bytes": 5484,
+      "sha256": "54e96e695b7e43688031f4d140750d7da55c64e3bab19dbcf50e72d595b678d1"
+    },
+    "official_evaluation/musique/.answer_aliases.json": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/official_evaluation/musique/.answer_aliases.json",
+      "bytes": 4883219,
+      "sha256": "4cf3863daf437d7de43e9f8723b3c2c2923ffbef44737c3fd383d26291bb3e1e"
+    },
+    "official_evaluation/musique/raw_data_to_official_format.py": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/official_evaluation/musique/raw_data_to_official_format.py",
+      "bytes": 6466,
+      "sha256": "8c2dbb07efbf2c71a739a29406d5e5cae1c53a6609df5d411140cc82925c66aa"
+    }
+  },
+  "raw_two_wiki": {
+    "url": "https://www.dropbox.com/s/7ep3h8unu2njfxv/data_ids.zip?dl=1",
+    "listed_url": "https://www.dropbox.com/s/7ep3h8unu2njfxv/data_ids.zip?dl=0",
+    "bytes": 259216602,
+    "sha256": "664013d34f169ed5223aedde0c8f013ac6be9568426966319240f722867c5b2d",
+    "used_members": [
+      "data_ids/dev.json",
+      "data_ids/id_aliases.json"
+    ]
+  },
+  "raw_musique": {
+    "url": "https://drive.google.com/file/d/1tGdADlNjWFaHLeZZGShh2IRcpO6Lv24h/view?usp=sharing",
+    "status": "Google Drive quota exceeded"
+  },
+  "raw_hotpotqa": {
+    "url": "http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json",
+    "status": "DNS resolution failed; pinned official evaluator used with released gold spans"
+  },
+  "tokenizer_smoke_test": {
+    "config.json": {
+      "url": "https://huggingface.co/google-t5/t5-large/resolve/main/config.json",
+      "bytes": 1209,
+      "sha256": "3ae9083d31e82430ac5ffaf87af48e4a39758c8911d33837b0d01d423fc50eeb"
+    },
+    "spiece.model": {
+      "url": "https://huggingface.co/google-t5/t5-large/resolve/main/spiece.model",
+      "bytes": 791656,
+      "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+    },
+    "tokenizer.json": {
+      "url": "https://huggingface.co/google-t5/t5-large/resolve/main/tokenizer.json",
+      "bytes": 1389353,
+      "sha256": "d2acde0d8d71dd30a711834b07781b9c89feaac33fd332f60507699282740066"
+    }
+  }
+}

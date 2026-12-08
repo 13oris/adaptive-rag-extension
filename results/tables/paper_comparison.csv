@@ -1,0 +1,421 @@
+model,dataset,split,strategy,metric,paper_table,paper_value,reproduced_value,absolute_difference,matches_paper_precision,explanation
+flan_t5_xl,macro,test,A,exact_match,1,14.87,14.86666667,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,macro,test,A,f1,1,21.12,21.12433333,0.00433333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,macro,test,A,accuracy,1,15.97,15.96666667,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,macro,test,A,retrieval_steps,1,0.0,0.0,0.0,True,
+flan_t5_xl,macro,test,A,relative_time,1,0.11,1.00708395,0.89708395,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,macro,test,B,exact_match,1,34.83,34.83333333,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,macro,test,B,f1,1,44.31,44.31266667,0.00266667,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,macro,test,B,accuracy,1,38.87,38.86666667,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,macro,test,B,retrieval_steps,1,1.0,1.0,0.0,True,
+flan_t5_xl,macro,test,B,relative_time,1,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,macro,test,C,exact_match,1,39.0,39.0,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,macro,test,C,f1,1,48.85,48.8485,0.0015,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,macro,test,C,accuracy,1,43.7,43.7,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,macro,test,C,retrieval_steps,1,4.69,4.69066667,0.00066667,True,
+flan_t5_xl,macro,test,C,relative_time,1,8.81,4.68114885,4.12885115,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,macro,test,adaptive,exact_match,1,37.17,,,,Original classifier routes unavailable
+flan_t5_xl,macro,test,adaptive,f1,1,46.94,,,,Original classifier routes unavailable
+flan_t5_xl,macro,test,adaptive,accuracy,1,42.1,,,,Original classifier routes unavailable
+flan_t5_xl,macro,test,adaptive,retrieval_steps,1,2.17,,,,Original classifier routes unavailable
+flan_t5_xl,macro,test,adaptive,relative_time,1,3.6,,,,Original classifier routes unavailable
+flan_t5_xxl,macro,test,A,exact_match,1,17.83,17.83333333,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,macro,test,A,f1,1,25.14,25.14483333,0.00483333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,macro,test,A,accuracy,1,19.33,19.33333333,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,macro,test,A,retrieval_steps,1,0.0,0.0,0.0,True,
+flan_t5_xxl,macro,test,A,relative_time,1,0.08,0.15057475,0.07057475,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,macro,test,B,exact_match,1,37.87,37.86666667,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,macro,test,B,f1,1,47.63,47.63283333,0.00283333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,macro,test,B,accuracy,1,41.9,41.9,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,macro,test,B,retrieval_steps,1,1.0,1.0,0.0,True,
+flan_t5_xxl,macro,test,B,relative_time,1,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,macro,test,C,exact_match,1,40.13,40.13333333,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,macro,test,C,f1,1,50.09,50.09316667,0.00316667,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,macro,test,C,accuracy,1,45.2,45.2,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,macro,test,C,retrieval_steps,1,2.13,2.133,0.003,True,
+flan_t5_xxl,macro,test,C,relative_time,1,3.8,3.06374512,0.73625488,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,macro,test,adaptive,exact_match,1,38.9,,,,Original classifier routes unavailable
+flan_t5_xxl,macro,test,adaptive,f1,1,48.62,,,,Original classifier routes unavailable
+flan_t5_xxl,macro,test,adaptive,accuracy,1,43.77,,,,Original classifier routes unavailable
+flan_t5_xxl,macro,test,adaptive,retrieval_steps,1,1.35,,,,Original classifier routes unavailable
+flan_t5_xxl,macro,test,adaptive,relative_time,1,2.0,,,,Original classifier routes unavailable
+gpt,macro,test,A,exact_match,1,35.77,35.76666667,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,macro,test,A,f1,1,48.56,48.55683333,0.00316667,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,macro,test,A,accuracy,1,44.27,44.26666667,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,macro,test,A,retrieval_steps,1,0.0,0.0,0.0,True,
+gpt,macro,test,A,relative_time,1,0.71,0.72274129,0.01274129,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,macro,test,B,exact_match,1,34.73,34.73333333,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,macro,test,B,f1,1,46.99,46.98833333,0.00166667,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,macro,test,B,accuracy,1,45.27,45.26666667,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,macro,test,B,retrieval_steps,1,1.0,1.0,0.0,True,
+gpt,macro,test,B,relative_time,1,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+gpt,macro,test,C,exact_match,1,38.13,38.13333333,0.00333333,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,macro,test,C,f1,1,50.87,50.87266667,0.00266667,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,macro,test,C,accuracy,1,49.7,49.7,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,macro,test,C,retrieval_steps,1,2.81,2.81366667,0.00366667,True,
+gpt,macro,test,C,relative_time,1,3.33,3.11074201,0.21925799,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,macro,test,adaptive,exact_match,1,37.97,,,,Original classifier routes unavailable
+gpt,macro,test,adaptive,f1,1,50.91,,,,Original classifier routes unavailable
+gpt,macro,test,adaptive,accuracy,1,48.97,,,,Original classifier routes unavailable
+gpt,macro,test,adaptive,retrieval_steps,1,1.03,,,,Original classifier routes unavailable
+gpt,macro,test,adaptive,relative_time,1,1.46,,,,Original classifier routes unavailable
+flan_t5_xl,squad,test,A,exact_match,2,3.6,3.6,0.0,True,
+flan_t5_xl,squad,test,A,f1,2,10.5,10.5,0.0,True,
+flan_t5_xl,squad,test,A,accuracy,2,5.0,5.0,0.0,True,
+flan_t5_xl,squad,test,A,retrieval_steps,2,0.0,0.0,0.0,True,
+flan_t5_xl,squad,test,A,relative_time,2,0.11,1.00974333,0.89974333,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,nq,test,A,exact_match,2,14.2,14.2,0.0,True,
+flan_t5_xl,nq,test,A,f1,2,19.0,19.0,0.0,True,
+flan_t5_xl,nq,test,A,accuracy,2,15.6,15.6,0.0,True,
+flan_t5_xl,nq,test,A,retrieval_steps,2,0.0,0.0,0.0,True,
+flan_t5_xl,nq,test,A,relative_time,2,0.13,1.00779762,0.87779762,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,trivia,test,A,exact_match,2,25.0,25.0,0.0,True,
+flan_t5_xl,trivia,test,A,f1,2,31.8,31.8,0.0,True,
+flan_t5_xl,trivia,test,A,accuracy,2,27.0,27.0,0.0,True,
+flan_t5_xl,trivia,test,A,retrieval_steps,2,0.0,0.0,0.0,True,
+flan_t5_xl,trivia,test,A,relative_time,2,0.13,1.0075323,0.8775323,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,squad,test,B,exact_match,2,27.8,27.8,0.0,True,
+flan_t5_xl,squad,test,B,f1,2,39.3,39.3,0.0,True,
+flan_t5_xl,squad,test,B,accuracy,2,34.0,34.0,0.0,True,
+flan_t5_xl,squad,test,B,retrieval_steps,2,1.0,1.0,0.0,True,
+flan_t5_xl,squad,test,B,relative_time,2,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,nq,test,B,exact_match,2,37.8,37.8,0.0,True,
+flan_t5_xl,nq,test,B,f1,2,47.3,47.3,0.0,True,
+flan_t5_xl,nq,test,B,accuracy,2,44.6,44.6,0.0,True,
+flan_t5_xl,nq,test,B,retrieval_steps,2,1.0,1.0,0.0,True,
+flan_t5_xl,nq,test,B,relative_time,2,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,trivia,test,B,exact_match,2,53.6,53.6,0.0,True,
+flan_t5_xl,trivia,test,B,f1,2,62.4,62.4,0.0,True,
+flan_t5_xl,trivia,test,B,accuracy,2,60.2,60.2,0.0,True,
+flan_t5_xl,trivia,test,B,retrieval_steps,2,1.0,1.0,0.0,True,
+flan_t5_xl,trivia,test,B,relative_time,2,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,squad,test,C,exact_match,2,24.4,24.4,0.0,True,
+flan_t5_xl,squad,test,C,f1,2,35.6,35.6,0.0,True,
+flan_t5_xl,squad,test,C,accuracy,2,29.6,29.6,0.0,True,
+flan_t5_xl,squad,test,C,retrieval_steps,2,4.52,4.522,0.002,True,
+flan_t5_xl,squad,test,C,relative_time,2,9.03,4.67657817,4.35342183,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,nq,test,C,exact_match,2,38.6,38.6,0.0,True,
+flan_t5_xl,nq,test,C,f1,2,47.8,47.8,0.0,True,
+flan_t5_xl,nq,test,C,accuracy,2,44.2,44.2,0.0,True,
+flan_t5_xl,nq,test,C,retrieval_steps,2,5.04,5.044,0.004,True,
+flan_t5_xl,nq,test,C,relative_time,2,10.18,4.81242568,5.36757432,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,trivia,test,C,exact_match,2,53.8,53.8,0.0,True,
+flan_t5_xl,trivia,test,C,f1,2,62.4,62.4,0.0,True,
+flan_t5_xl,trivia,test,C,accuracy,2,60.2,60.2,0.0,True,
+flan_t5_xl,trivia,test,C,retrieval_steps,2,5.28,5.28,0.0,True,
+flan_t5_xl,trivia,test,C,relative_time,2,9.22,4.84412228,4.37587772,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,squad,test,adaptive,exact_match,2,26.8,,,,Original classifier routes unavailable
+flan_t5_xl,squad,test,adaptive,f1,2,38.3,,,,Original classifier routes unavailable
+flan_t5_xl,squad,test,adaptive,accuracy,2,33.0,,,,Original classifier routes unavailable
+flan_t5_xl,squad,test,adaptive,retrieval_steps,2,1.37,,,,Original classifier routes unavailable
+flan_t5_xl,squad,test,adaptive,relative_time,2,2.02,,,,Original classifier routes unavailable
+flan_t5_xl,nq,test,adaptive,exact_match,2,37.8,,,,Original classifier routes unavailable
+flan_t5_xl,nq,test,adaptive,f1,2,47.3,,,,Original classifier routes unavailable
+flan_t5_xl,nq,test,adaptive,accuracy,2,44.6,,,,Original classifier routes unavailable
+flan_t5_xl,nq,test,adaptive,retrieval_steps,2,1.0,,,,Original classifier routes unavailable
+flan_t5_xl,nq,test,adaptive,relative_time,2,1.0,,,,Original classifier routes unavailable
+flan_t5_xl,trivia,test,adaptive,exact_match,2,52.2,,,,Original classifier routes unavailable
+flan_t5_xl,trivia,test,adaptive,f1,2,60.7,,,,Original classifier routes unavailable
+flan_t5_xl,trivia,test,adaptive,accuracy,2,58.2,,,,Original classifier routes unavailable
+flan_t5_xl,trivia,test,adaptive,retrieval_steps,2,1.23,,,,Original classifier routes unavailable
+flan_t5_xl,trivia,test,adaptive,relative_time,2,1.54,,,,Original classifier routes unavailable
+flan_t5_xl,musique,test,A,exact_match,2,2.4,2.4,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,musique,test,A,f1,2,10.7,10.7,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,musique,test,A,accuracy,2,3.2,3.2,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,musique,test,A,retrieval_steps,2,0.0,0.0,0.0,True,
+flan_t5_xl,musique,test,A,relative_time,2,0.11,1.00272008,0.89272008,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,hotpotqa,test,A,exact_match,2,16.6,16.6,0.0,True,
+flan_t5_xl,hotpotqa,test,A,f1,2,22.71,22.709,0.001,True,
+flan_t5_xl,hotpotqa,test,A,accuracy,2,17.2,17.2,0.0,True,
+flan_t5_xl,hotpotqa,test,A,retrieval_steps,2,0.0,0.0,0.0,True,
+flan_t5_xl,hotpotqa,test,A,relative_time,2,0.11,1.00478792,0.89478792,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,2wikimultihopqa,test,A,exact_match,2,27.4,27.4,0.0,True,
+flan_t5_xl,2wikimultihopqa,test,A,f1,2,32.04,32.037,0.003,True,
+flan_t5_xl,2wikimultihopqa,test,A,accuracy,2,27.8,27.8,0.0,True,
+flan_t5_xl,2wikimultihopqa,test,A,retrieval_steps,2,0.0,0.0,0.0,True,
+flan_t5_xl,2wikimultihopqa,test,A,relative_time,2,0.1,1.00992244,0.90992244,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,musique,test,B,exact_match,2,13.8,13.8,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,musique,test,B,f1,2,22.8,22.8,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,musique,test,B,accuracy,2,15.2,15.2,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,musique,test,B,retrieval_steps,2,1.0,1.0,0.0,True,
+flan_t5_xl,musique,test,B,relative_time,2,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,hotpotqa,test,B,exact_match,2,34.4,34.4,0.0,True,
+flan_t5_xl,hotpotqa,test,B,f1,2,46.15,46.151,0.001,True,
+flan_t5_xl,hotpotqa,test,B,accuracy,2,36.4,36.4,0.0,True,
+flan_t5_xl,hotpotqa,test,B,retrieval_steps,2,1.0,1.0,0.0,True,
+flan_t5_xl,hotpotqa,test,B,relative_time,2,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,2wikimultihopqa,test,B,exact_match,2,41.6,41.6,0.0,True,
+flan_t5_xl,2wikimultihopqa,test,B,f1,2,47.9,47.925,0.025,False,Archived evaluator rounds F1 to three decimals before conversion to percent
+flan_t5_xl,2wikimultihopqa,test,B,accuracy,2,42.8,42.8,0.0,True,
+flan_t5_xl,2wikimultihopqa,test,B,retrieval_steps,2,1.0,1.0,0.0,True,
+flan_t5_xl,2wikimultihopqa,test,B,relative_time,2,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,musique,test,C,exact_match,2,23.0,23.0,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,musique,test,C,f1,2,31.9,31.9,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,musique,test,C,accuracy,2,25.8,25.8,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xl,musique,test,C,retrieval_steps,2,3.6,3.6,0.0,True,
+flan_t5_xl,musique,test,C,relative_time,2,7.58,4.30439642,3.27560358,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,hotpotqa,test,C,exact_match,2,44.6,44.6,0.0,True,
+flan_t5_xl,hotpotqa,test,C,f1,2,56.54,56.543,0.003,True,
+flan_t5_xl,hotpotqa,test,C,accuracy,2,47.0,47.0,0.0,True,
+flan_t5_xl,hotpotqa,test,C,retrieval_steps,2,5.53,5.532,0.002,True,
+flan_t5_xl,hotpotqa,test,C,relative_time,2,9.38,4.88970914,4.49029086,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,2wikimultihopqa,test,C,exact_match,2,49.6,49.6,0.0,True,
+flan_t5_xl,2wikimultihopqa,test,C,f1,2,58.85,58.848,0.002,True,
+flan_t5_xl,2wikimultihopqa,test,C,accuracy,2,55.4,55.4,0.0,True,
+flan_t5_xl,2wikimultihopqa,test,C,retrieval_steps,2,4.17,4.166,0.004,True,
+flan_t5_xl,2wikimultihopqa,test,C,relative_time,2,7.37,4.55966143,2.81033857,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xl,musique,test,adaptive,exact_match,2,23.6,,,,Original classifier routes unavailable
+flan_t5_xl,musique,test,adaptive,f1,2,31.8,,,,Original classifier routes unavailable
+flan_t5_xl,musique,test,adaptive,accuracy,2,26.0,,,,Original classifier routes unavailable
+flan_t5_xl,musique,test,adaptive,retrieval_steps,2,3.22,,,,Original classifier routes unavailable
+flan_t5_xl,musique,test,adaptive,relative_time,2,6.61,,,,Original classifier routes unavailable
+flan_t5_xl,hotpotqa,test,adaptive,exact_match,2,42.0,,,,Original classifier routes unavailable
+flan_t5_xl,hotpotqa,test,adaptive,f1,2,53.82,,,,Original classifier routes unavailable
+flan_t5_xl,hotpotqa,test,adaptive,accuracy,2,44.4,,,,Original classifier routes unavailable
+flan_t5_xl,hotpotqa,test,adaptive,retrieval_steps,2,3.55,,,,Original classifier routes unavailable
+flan_t5_xl,hotpotqa,test,adaptive,relative_time,2,5.99,,,,Original classifier routes unavailable
+flan_t5_xl,2wikimultihopqa,test,adaptive,exact_match,2,40.6,,,,Original classifier routes unavailable
+flan_t5_xl,2wikimultihopqa,test,adaptive,f1,2,49.75,,,,Original classifier routes unavailable
+flan_t5_xl,2wikimultihopqa,test,adaptive,accuracy,2,46.4,,,,Original classifier routes unavailable
+flan_t5_xl,2wikimultihopqa,test,adaptive,retrieval_steps,2,2.63,,,,Original classifier routes unavailable
+flan_t5_xl,2wikimultihopqa,test,adaptive,relative_time,2,4.68,,,,Original classifier routes unavailable
+flan_t5_xxl,squad,test,A,exact_match,7,7.0,7.0,0.0,True,
+flan_t5_xxl,squad,test,A,f1,7,14.4,14.4,0.0,True,
+flan_t5_xxl,squad,test,A,accuracy,7,8.4,8.4,0.0,True,
+flan_t5_xxl,squad,test,A,retrieval_steps,7,0.0,0.0,0.0,True,
+flan_t5_xxl,squad,test,A,relative_time,7,0.08,0.21089023,0.13089023,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,nq,test,A,exact_match,7,18.8,18.8,0.0,True,
+flan_t5_xxl,nq,test,A,f1,7,25.5,25.5,0.0,True,
+flan_t5_xxl,nq,test,A,accuracy,7,20.4,20.4,0.0,True,
+flan_t5_xxl,nq,test,A,retrieval_steps,7,0.0,0.0,0.0,True,
+flan_t5_xxl,nq,test,A,relative_time,7,0.08,0.12256194,0.04256194,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,trivia,test,A,exact_match,7,32.8,32.8,0.0,True,
+flan_t5_xxl,trivia,test,A,f1,7,39.2,39.2,0.0,True,
+flan_t5_xxl,trivia,test,A,accuracy,7,35.4,35.4,0.0,True,
+flan_t5_xxl,trivia,test,A,retrieval_steps,7,0.0,0.0,0.0,True,
+flan_t5_xxl,trivia,test,A,relative_time,7,0.08,0.12792297,0.04792297,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,squad,test,B,exact_match,7,28.8,28.8,0.0,True,
+flan_t5_xxl,squad,test,B,f1,7,40.8,40.8,0.0,True,
+flan_t5_xxl,squad,test,B,accuracy,7,35.0,35.0,0.0,True,
+flan_t5_xxl,squad,test,B,retrieval_steps,7,1.0,1.0,0.0,True,
+flan_t5_xxl,squad,test,B,relative_time,7,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,nq,test,B,exact_match,7,41.4,41.4,0.0,True,
+flan_t5_xxl,nq,test,B,f1,7,51.2,51.2,0.0,True,
+flan_t5_xxl,nq,test,B,accuracy,7,47.6,47.6,0.0,True,
+flan_t5_xxl,nq,test,B,retrieval_steps,7,1.0,1.0,0.0,True,
+flan_t5_xxl,nq,test,B,relative_time,7,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,trivia,test,B,exact_match,7,56.0,56.0,0.0,True,
+flan_t5_xxl,trivia,test,B,f1,7,64.7,64.7,0.0,True,
+flan_t5_xxl,trivia,test,B,accuracy,7,61.8,61.8,0.0,True,
+flan_t5_xxl,trivia,test,B,retrieval_steps,7,1.0,1.0,0.0,True,
+flan_t5_xxl,trivia,test,B,relative_time,7,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,squad,test,C,exact_match,7,24.6,24.6,0.0,True,
+flan_t5_xxl,squad,test,C,f1,7,36.9,36.9,0.0,True,
+flan_t5_xxl,squad,test,C,accuracy,7,30.2,30.2,0.0,True,
+flan_t5_xxl,squad,test,C,retrieval_steps,7,2.13,2.126,0.004,True,
+flan_t5_xxl,squad,test,C,relative_time,7,3.83,5.58167675,1.75167675,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,nq,test,C,exact_match,7,39.6,39.6,0.0,True,
+flan_t5_xxl,nq,test,C,f1,7,49.6,49.6,0.0,True,
+flan_t5_xxl,nq,test,C,accuracy,7,46.4,46.4,0.0,True,
+flan_t5_xxl,nq,test,C,retrieval_steps,7,2.16,2.164,0.004,True,
+flan_t5_xxl,nq,test,C,relative_time,7,3.94,2.471534,1.468466,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,trivia,test,C,exact_match,7,52.6,52.6,0.0,True,
+flan_t5_xxl,trivia,test,C,f1,7,61.1,61.1,0.0,True,
+flan_t5_xxl,trivia,test,C,accuracy,7,59.4,59.4,0.0,True,
+flan_t5_xxl,trivia,test,C,retrieval_steps,7,2.17,2.174,0.004,True,
+flan_t5_xxl,trivia,test,C,relative_time,7,4.03,1.60137552,2.42862448,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,squad,test,adaptive,exact_match,7,27.8,,,,Original classifier routes unavailable
+flan_t5_xxl,squad,test,adaptive,f1,7,39.8,,,,Original classifier routes unavailable
+flan_t5_xxl,squad,test,adaptive,accuracy,7,34.0,,,,Original classifier routes unavailable
+flan_t5_xxl,squad,test,adaptive,retrieval_steps,7,1.17,,,,Original classifier routes unavailable
+flan_t5_xxl,squad,test,adaptive,relative_time,7,1.5,,,,Original classifier routes unavailable
+flan_t5_xxl,nq,test,adaptive,exact_match,7,41.2,,,,Original classifier routes unavailable
+flan_t5_xxl,nq,test,adaptive,f1,7,51.0,,,,Original classifier routes unavailable
+flan_t5_xxl,nq,test,adaptive,accuracy,7,47.4,,,,Original classifier routes unavailable
+flan_t5_xxl,nq,test,adaptive,retrieval_steps,7,1.0,,,,Original classifier routes unavailable
+flan_t5_xxl,nq,test,adaptive,relative_time,7,1.0,,,,Original classifier routes unavailable
+flan_t5_xxl,trivia,test,adaptive,exact_match,7,52.0,,,,Original classifier routes unavailable
+flan_t5_xxl,trivia,test,adaptive,f1,7,60.3,,,,Original classifier routes unavailable
+flan_t5_xxl,trivia,test,adaptive,accuracy,7,57.2,,,,Original classifier routes unavailable
+flan_t5_xxl,trivia,test,adaptive,retrieval_steps,7,1.03,,,,Original classifier routes unavailable
+flan_t5_xxl,trivia,test,adaptive,relative_time,7,1.33,,,,Original classifier routes unavailable
+flan_t5_xxl,musique,test,A,exact_match,7,4.2,4.2,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,musique,test,A,f1,7,13.4,13.4,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,musique,test,A,accuracy,7,5.4,5.4,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,musique,test,A,retrieval_steps,7,0.0,0.0,0.0,True,
+flan_t5_xxl,musique,test,A,relative_time,7,0.08,0.12707483,0.04707483,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,hotpotqa,test,A,exact_match,7,17.4,17.4,0.0,True,
+flan_t5_xxl,hotpotqa,test,A,f1,7,25.44,25.436,0.004,True,
+flan_t5_xxl,hotpotqa,test,A,accuracy,7,18.4,18.4,0.0,True,
+flan_t5_xxl,hotpotqa,test,A,retrieval_steps,7,0.0,0.0,0.0,True,
+flan_t5_xxl,hotpotqa,test,A,relative_time,7,0.09,0.17967543,0.08967543,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,2wikimultihopqa,test,A,exact_match,7,26.8,26.8,0.0,True,
+flan_t5_xxl,2wikimultihopqa,test,A,f1,7,32.93,32.933,0.003,True,
+flan_t5_xxl,2wikimultihopqa,test,A,accuracy,7,28.0,28.0,0.0,True,
+flan_t5_xxl,2wikimultihopqa,test,A,retrieval_steps,7,0.0,0.0,0.0,True,
+flan_t5_xxl,2wikimultihopqa,test,A,relative_time,7,0.08,0.13532309,0.05532309,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,musique,test,B,exact_match,7,16.8,16.8,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,musique,test,B,f1,7,25.7,25.7,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,musique,test,B,accuracy,7,19.2,19.2,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,musique,test,B,retrieval_steps,7,1.0,1.0,0.0,True,
+flan_t5_xxl,musique,test,B,relative_time,7,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,hotpotqa,test,B,exact_match,7,37.6,37.6,0.0,True,
+flan_t5_xxl,hotpotqa,test,B,f1,7,49.27,49.268,0.002,True,
+flan_t5_xxl,hotpotqa,test,B,accuracy,7,39.6,39.6,0.0,True,
+flan_t5_xxl,hotpotqa,test,B,retrieval_steps,7,1.0,1.0,0.0,True,
+flan_t5_xxl,hotpotqa,test,B,relative_time,7,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,2wikimultihopqa,test,B,exact_match,7,46.6,46.6,0.0,True,
+flan_t5_xxl,2wikimultihopqa,test,B,f1,7,54.13,54.129,0.001,True,
+flan_t5_xxl,2wikimultihopqa,test,B,accuracy,7,48.2,48.2,0.0,True,
+flan_t5_xxl,2wikimultihopqa,test,B,retrieval_steps,7,1.0,1.0,0.0,True,
+flan_t5_xxl,2wikimultihopqa,test,B,relative_time,7,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,musique,test,C,exact_match,7,19.4,19.4,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,musique,test,C,f1,7,27.5,27.5,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,musique,test,C,accuracy,7,21.8,21.8,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+flan_t5_xxl,musique,test,C,retrieval_steps,7,2.09,2.09,0.0,True,
+flan_t5_xxl,musique,test,C,relative_time,7,3.66,2.61306122,1.04693878,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,hotpotqa,test,C,exact_match,7,47.0,47.0,0.0,True,
+flan_t5_xxl,hotpotqa,test,C,f1,7,57.81,57.81,0.0,True,
+flan_t5_xxl,hotpotqa,test,C,accuracy,7,49.4,49.4,0.0,True,
+flan_t5_xxl,hotpotqa,test,C,retrieval_steps,7,2.08,2.078,0.002,True,
+flan_t5_xxl,hotpotqa,test,C,relative_time,7,3.73,4.76506955,1.03506955,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,2wikimultihopqa,test,C,exact_match,7,57.6,57.6,0.0,True,
+flan_t5_xxl,2wikimultihopqa,test,C,f1,7,67.65,67.649,0.001,True,
+flan_t5_xxl,2wikimultihopqa,test,C,accuracy,7,64.0,64.0,0.0,True,
+flan_t5_xxl,2wikimultihopqa,test,C,retrieval_steps,7,2.17,2.166,0.004,True,
+flan_t5_xxl,2wikimultihopqa,test,C,relative_time,7,3.63,1.34975369,2.28024631,False,Ratio of archived whole-run seconds to the matched single-step run
+flan_t5_xxl,musique,test,adaptive,exact_match,7,20.6,,,,Original classifier routes unavailable
+flan_t5_xxl,musique,test,adaptive,f1,7,28.5,,,,Original classifier routes unavailable
+flan_t5_xxl,musique,test,adaptive,accuracy,7,23.2,,,,Original classifier routes unavailable
+flan_t5_xxl,musique,test,adaptive,retrieval_steps,7,1.89,,,,Original classifier routes unavailable
+flan_t5_xxl,musique,test,adaptive,relative_time,7,3.12,,,,Original classifier routes unavailable
+flan_t5_xxl,hotpotqa,test,adaptive,exact_match,7,44.2,,,,Original classifier routes unavailable
+flan_t5_xxl,hotpotqa,test,adaptive,f1,7,54.78,,,,Original classifier routes unavailable
+flan_t5_xxl,hotpotqa,test,adaptive,accuracy,7,46.8,,,,Original classifier routes unavailable
+flan_t5_xxl,hotpotqa,test,adaptive,retrieval_steps,7,1.58,,,,Original classifier routes unavailable
+flan_t5_xxl,hotpotqa,test,adaptive,relative_time,7,2.53,,,,Original classifier routes unavailable
+flan_t5_xxl,2wikimultihopqa,test,adaptive,exact_match,7,47.6,,,,Original classifier routes unavailable
+flan_t5_xxl,2wikimultihopqa,test,adaptive,f1,7,57.36,,,,Original classifier routes unavailable
+flan_t5_xxl,2wikimultihopqa,test,adaptive,accuracy,7,54.0,,,,Original classifier routes unavailable
+flan_t5_xxl,2wikimultihopqa,test,adaptive,retrieval_steps,7,1.46,,,,Original classifier routes unavailable
+flan_t5_xxl,2wikimultihopqa,test,adaptive,relative_time,7,2.55,,,,Original classifier routes unavailable
+gpt,squad,test,A,exact_match,8,16.0,16.0,0.0,True,
+gpt,squad,test,A,f1,8,29.2,29.2,0.0,True,
+gpt,squad,test,A,accuracy,8,23.8,23.8,0.0,True,
+gpt,squad,test,A,retrieval_steps,8,0.0,0.0,0.0,True,
+gpt,squad,test,A,relative_time,8,0.62,0.64117647,0.02117647,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,nq,test,A,exact_match,8,39.8,39.8,0.0,True,
+gpt,nq,test,A,f1,8,55.7,55.7,0.0,True,
+gpt,nq,test,A,accuracy,8,55.0,55.0,0.0,True,
+gpt,nq,test,A,retrieval_steps,8,0.0,0.0,0.0,True,
+gpt,nq,test,A,relative_time,8,0.56,0.64634146,0.08634146,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,trivia,test,A,exact_match,8,64.0,64.0,0.0,True,
+gpt,trivia,test,A,f1,8,75.6,75.6,0.0,True,
+gpt,trivia,test,A,accuracy,8,75.8,75.8,0.0,True,
+gpt,trivia,test,A,retrieval_steps,8,0.0,0.0,0.0,True,
+gpt,trivia,test,A,relative_time,8,0.68,0.6322314,0.0477686,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,squad,test,B,exact_match,8,18.0,18.0,0.0,True,
+gpt,squad,test,B,f1,8,33.8,33.8,0.0,True,
+gpt,squad,test,B,accuracy,8,29.2,29.2,0.0,True,
+gpt,squad,test,B,retrieval_steps,8,1.0,1.0,0.0,True,
+gpt,squad,test,B,relative_time,8,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+gpt,nq,test,B,exact_match,8,32.4,32.4,0.0,True,
+gpt,nq,test,B,f1,8,46.8,46.8,0.0,True,
+gpt,nq,test,B,accuracy,8,54.8,54.8,0.0,True,
+gpt,nq,test,B,retrieval_steps,8,1.0,1.0,0.0,True,
+gpt,nq,test,B,relative_time,8,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+gpt,trivia,test,B,exact_match,8,55.2,55.2,0.0,True,
+gpt,trivia,test,B,f1,8,66.5,66.5,0.0,True,
+gpt,trivia,test,B,accuracy,8,65.8,65.8,0.0,True,
+gpt,trivia,test,B,retrieval_steps,8,1.0,1.0,0.0,True,
+gpt,trivia,test,B,relative_time,8,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+gpt,squad,test,C,exact_match,8,17.4,17.4,0.0,True,
+gpt,squad,test,C,f1,8,31.5,31.5,0.0,True,
+gpt,squad,test,C,accuracy,8,26.2,26.2,0.0,True,
+gpt,squad,test,C,retrieval_steps,8,2.5,2.498,0.002,True,
+gpt,squad,test,C,relative_time,8,3.24,3.01372549,0.22627451,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,nq,test,C,exact_match,8,35.6,35.6,0.0,True,
+gpt,nq,test,C,f1,8,49.7,49.7,0.0,True,
+gpt,nq,test,C,accuracy,8,57.8,57.8,0.0,True,
+gpt,nq,test,C,retrieval_steps,8,2.58,2.582,0.002,True,
+gpt,nq,test,C,relative_time,8,3.79,3.01219512,0.77780488,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,trivia,test,C,exact_match,8,54.8,54.8,0.0,True,
+gpt,trivia,test,C,f1,8,67.1,67.1,0.0,True,
+gpt,trivia,test,C,accuracy,8,68.0,68.0,0.0,True,
+gpt,trivia,test,C,retrieval_steps,8,2.3,2.304,0.004,True,
+gpt,trivia,test,C,relative_time,8,2.65,2.68801653,0.03801653,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,squad,test,adaptive,exact_match,8,19.8,,,,Original classifier routes unavailable
+gpt,squad,test,adaptive,f1,8,34.4,,,,Original classifier routes unavailable
+gpt,squad,test,adaptive,accuracy,8,30.0,,,,Original classifier routes unavailable
+gpt,squad,test,adaptive,retrieval_steps,8,0.87,,,,Original classifier routes unavailable
+gpt,squad,test,adaptive,relative_time,8,1.21,,,,Original classifier routes unavailable
+gpt,nq,test,adaptive,exact_match,8,36.8,,,,Original classifier routes unavailable
+gpt,nq,test,adaptive,f1,8,52.0,,,,Original classifier routes unavailable
+gpt,nq,test,adaptive,accuracy,8,56.6,,,,Original classifier routes unavailable
+gpt,nq,test,adaptive,retrieval_steps,8,0.68,,,,Original classifier routes unavailable
+gpt,nq,test,adaptive,relative_time,8,0.86,,,,Original classifier routes unavailable
+gpt,trivia,test,adaptive,exact_match,8,62.4,,,,Original classifier routes unavailable
+gpt,trivia,test,adaptive,f1,8,73.8,,,,Original classifier routes unavailable
+gpt,trivia,test,adaptive,accuracy,8,73.8,,,,Original classifier routes unavailable
+gpt,trivia,test,adaptive,retrieval_steps,8,0.22,,,,Original classifier routes unavailable
+gpt,trivia,test,adaptive,relative_time,8,0.79,,,,Original classifier routes unavailable
+gpt,musique,test,A,exact_match,8,20.4,20.4,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,musique,test,A,f1,8,31.3,31.3,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,musique,test,A,accuracy,8,24.4,24.4,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,musique,test,A,retrieval_steps,8,0.0,0.0,0.0,True,
+gpt,musique,test,A,relative_time,8,0.81,0.80167015,0.00832985,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,hotpotqa,test,A,exact_match,8,37.4,37.4,0.0,True,
+gpt,hotpotqa,test,A,f1,8,51.04,51.038,0.002,True,
+gpt,hotpotqa,test,A,accuracy,8,43.2,43.2,0.0,True,
+gpt,hotpotqa,test,A,retrieval_steps,8,0.0,0.0,0.0,True,
+gpt,hotpotqa,test,A,relative_time,8,0.74,0.76239669,0.02239669,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,2wikimultihopqa,test,A,exact_match,8,37.0,37.0,0.0,True,
+gpt,2wikimultihopqa,test,A,f1,8,48.5,48.503,0.003,True,
+gpt,2wikimultihopqa,test,A,accuracy,8,43.4,43.4,0.0,True,
+gpt,2wikimultihopqa,test,A,retrieval_steps,8,0.0,0.0,0.0,True,
+gpt,2wikimultihopqa,test,A,relative_time,8,0.9,0.85263158,0.04736842,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,musique,test,B,exact_match,8,16.4,16.4,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,musique,test,B,f1,8,26.7,26.7,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,musique,test,B,accuracy,8,23.6,23.6,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,musique,test,B,retrieval_steps,8,1.0,1.0,0.0,True,
+gpt,musique,test,B,relative_time,8,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+gpt,hotpotqa,test,B,exact_match,8,39.6,39.6,0.0,True,
+gpt,hotpotqa,test,B,f1,8,50.44,50.444,0.004,True,
+gpt,hotpotqa,test,B,accuracy,8,45.6,45.6,0.0,True,
+gpt,hotpotqa,test,B,retrieval_steps,8,1.0,1.0,0.0,True,
+gpt,hotpotqa,test,B,relative_time,8,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+gpt,2wikimultihopqa,test,B,exact_match,8,46.8,46.8,0.0,True,
+gpt,2wikimultihopqa,test,B,f1,8,57.69,57.686,0.004,True,
+gpt,2wikimultihopqa,test,B,accuracy,8,52.6,52.6,0.0,True,
+gpt,2wikimultihopqa,test,B,retrieval_steps,8,1.0,1.0,0.0,True,
+gpt,2wikimultihopqa,test,B,relative_time,8,1.0,1.0,0.0,True,Ratio of archived whole-run seconds to the matched single-step run
+gpt,musique,test,C,exact_match,8,23.0,23.0,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,musique,test,C,f1,8,32.5,32.5,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,musique,test,C,accuracy,8,31.6,31.6,0.0,True,MuSiQue aliases reconstructed from pinned alias map and released contexts
+gpt,musique,test,C,retrieval_steps,8,3.41,3.41,0.0,True,
+gpt,musique,test,C,relative_time,8,3.61,3.78079332,0.17079332,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,hotpotqa,test,C,exact_match,8,45.8,45.8,0.0,True,
+gpt,hotpotqa,test,C,f1,8,58.36,58.355,0.005,True,
+gpt,hotpotqa,test,C,accuracy,8,52.2,52.2,0.0,True,
+gpt,hotpotqa,test,C,retrieval_steps,8,2.73,2.728,0.002,True,
+gpt,hotpotqa,test,C,relative_time,8,3.18,2.82024793,0.35975207,False,Ratio of archived whole-run seconds to the matched single-step run
+gpt,2wikimultihopqa,test,C,exact_match,8,52.2,52.2,0.0,True,
+gpt,2wikimultihopqa,test,C,f1,8,66.08,66.081,0.001,True,
+gpt,2wikimultihopqa,test,C,accuracy,8,62.4,62.4,0.0,True,
+gpt,2wikimultihopqa,test,C,retrieval_steps,8,3.36,3.36,0.0,True,
+gpt,2wikimultihopqa,test,C,relative_time,8,3.35,3.34947368,0.00052632,True,Ratio of archived whole-run seconds to the matched single-step run
+gpt,musique,test,adaptive,exact_match,8,21.8,,,,Original classifier routes unavailable
+gpt,musique,test,adaptive,f1,8,32.6,,,,Original classifier routes unavailable
+gpt,musique,test,adaptive,accuracy,8,29.6,,,,Original classifier routes unavailable
+gpt,musique,test,adaptive,retrieval_steps,8,1.9,,,,Original classifier routes unavailable
+gpt,musique,test,adaptive,relative_time,8,2.29,,,,Original classifier routes unavailable
+gpt,hotpotqa,test,adaptive,exact_match,8,40.4,,,,Original classifier routes unavailable
+gpt,hotpotqa,test,adaptive,f1,8,52.56,,,,Original classifier routes unavailable
+gpt,hotpotqa,test,adaptive,accuracy,8,47.0,,,,Original classifier routes unavailable
+gpt,hotpotqa,test,adaptive,retrieval_steps,8,0.93,,,,Original classifier routes unavailable
+gpt,hotpotqa,test,adaptive,relative_time,8,1.48,,,,Original classifier routes unavailable
+gpt,2wikimultihopqa,test,adaptive,exact_match,8,46.6,,,,Original classifier routes unavailable
+gpt,2wikimultihopqa,test,adaptive,f1,8,60.09,,,,Original classifier routes unavailable
+gpt,2wikimultihopqa,test,adaptive,accuracy,8,56.8,,,,Original classifier routes unavailable
+gpt,2wikimultihopqa,test,adaptive,retrieval_steps,8,1.59,,,,Original classifier routes unavailable
+gpt,2wikimultihopqa,test,adaptive,relative_time,8,2.23,,,,Original classifier routes unavailable

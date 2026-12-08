@@ -1,0 +1,8 @@
+{
+  "datasets": ["squad", "nq", "trivia", "musique", "hotpotqa", "2wikimultihopqa"],
+  "splits": {
+    "dev_500": "dev_500_subsampled",
+    "test": "test_subsampled"
+  },
+  "expected_questions_per_dataset_split": 500
+}

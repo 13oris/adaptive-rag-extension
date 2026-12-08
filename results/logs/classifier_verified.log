@@ -1,0 +1,12 @@
+2.8.0 4.55.4
+Public T5 tokenizer A/B/C token IDs and EOS: ([71, 272, 205], 1)
+Synthetic CPU scores finite. A/B/C probabilities sum to one. Generation and raw first-token scores agree.
+first
+Verified A/B/C token IDs [71, 272, 205], EOS 1
+Scored 2/3
+Scored 3/3
+Exported 3 classifier records. Probabilities are conditional on A/B/C and uncalibrated.
+a5146a6601fbd0b872200c47b618c998774af6aa271f1eb49f686ba97a0c814e  work/classifier-smoke/validated/routes.jsonl.gz
+resume
+Exported 3 classifier records. Probabilities are conditional on A/B/C and uncalibrated.
+a5146a6601fbd0b872200c47b618c998774af6aa271f1eb49f686ba97a0c814e  work/classifier-smoke/validated/routes.jsonl.gz

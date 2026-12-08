@@ -1,0 +1,5 @@
+{
+  "flan_t5_xl": {"identifier": "google/flan-t5-xl", "server_revision": "main"},
+  "flan_t5_xxl": {"identifier": "google/flan-t5-xxl", "server_revision": "main"},
+  "gpt": {"identifier": "gpt-3.5-turbo-instruct", "server_revision": null}
+}

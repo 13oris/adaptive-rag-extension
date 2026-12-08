@@ -1,0 +1,6 @@
+{
+  "A": "nor_qa",
+  "B": "oner_qa",
+  "C": "ircot_qa",
+  "adaptive": "original classifier A/B/C routing"
+}

@@ -1,0 +1,4 @@
+-r base.txt
+# Use the runtime's provisioned torch build to preserve its CUDA compatibility.
+transformers==4.55.4
+sentencepiece==0.2.1

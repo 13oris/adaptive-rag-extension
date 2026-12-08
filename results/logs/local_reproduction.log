@@ -1,0 +1,27 @@
+predictions.tar.gz: 22596794 bytes, 1212 entries; verified SHA-256
+processed_data.tar.gz: 19890027 bytes, 19 entries; verified SHA-256
+data.tar.gz: 20246445 bytes, 29 entries; verified SHA-256
+Wrote artifact inventory to /Users/hjpark/Documents/Codex/2026-12-08/x20/outputs/adaptive-rag-extension/results/tables/artifact_inventory.json
+2Wiki test answer aliases aligned for 500 questions
+Wrote 54000 replay rows, 54000 aligned and scored
+Deterministic replay SHA-256 327e5c8cbab528029663f98f07db63dd42f33ba4c853ced534e6a29091f4df86  data/processed/replay.jsonl.gz
+Evaluated 108 split/model/dataset/strategy groups
+Paper comparison: 315 available of 420 cells
+test_adaptive_uses_composite_identity (test_replay.ReplayTests.test_adaptive_uses_composite_identity) ... ok
+test_archive_rejects_traversal_links_and_duplicates (test_replay.ReplayTests.test_archive_rejects_traversal_links_and_duplicates) ... ok
+test_deterministic_compressed_jsonl (test_replay.ReplayTests.test_deterministic_compressed_jsonl) ... ok
+test_duplicate_json_and_rows_are_rejected (test_replay.ReplayTests.test_duplicate_json_and_rows_are_rejected) ... ok
+test_id_alignment_tracks_both_missing_and_extra (test_replay.ReplayTests.test_id_alignment_tracks_both_missing_and_extra) ... ok
+test_leakage_is_dataset_scoped (test_replay.ReplayTests.test_leakage_is_dataset_scoped) ... ok
+test_missing_metrics_maintain_explicit_denominators (test_replay.ReplayTests.test_missing_metrics_maintain_explicit_denominators) ... ok
+test_missing_prediction_remains_json_null (test_replay.ReplayTests.test_missing_prediction_remains_json_null) ... ok
+test_musique_gold_uses_final_subquestion_and_context (test_replay.ReplayTests.test_musique_gold_uses_final_subquestion_and_context) ... ok
+test_steps_count_continuations_and_validate_ids (test_replay.ReplayTests.test_steps_count_continuations_and_validate_ids) ... ok
+test_upstream_prediction_cleanup (test_replay.ReplayTests.test_upstream_prediction_cleanup) ... ok
+test_label_tokenizer_contract (test_upstream_metrics.UpstreamMetricTests.test_label_tokenizer_contract) ... ok
+test_qa_metrics (test_upstream_metrics.UpstreamMetricTests.test_qa_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.014s
+
+OK

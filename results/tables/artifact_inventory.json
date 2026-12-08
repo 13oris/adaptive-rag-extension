@@ -1,0 +1,424 @@
+{
+  "archives": {
+    "predictions.tar.gz": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/predictions.tar.gz",
+      "bytes": 22596794,
+      "sha256": "56f49ead6689ae85020662592bb1ee24aaf73573fa4cb51a8fec56d2b1d987f8",
+      "members": 1212,
+      "unpacked_bytes": 87788242
+    },
+    "processed_data.tar.gz": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processed_data.tar.gz",
+      "bytes": 19890027,
+      "sha256": "6482d1c567f7a9f169e96f01c1c5c85328026c8c8c88f2116f48482c2a1c7db9",
+      "members": 19,
+      "unpacked_bytes": 59628566
+    },
+    "data.tar.gz": {
+      "url": "https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/data.tar.gz",
+      "bytes": 20246445,
+      "sha256": "9c044a3977460040f9cf88128713718f036e551a9571bd4cd7df2861a28c0902",
+      "members": 29,
+      "unpacked_bytes": 132713452
+    }
+  },
+  "qa_splits": {
+    "processed_data/2wikimultihopqa/dev_500_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "question_id",
+        "question_text",
+        "reasoning_steps"
+      ],
+      "sample_id": "164376040bde11eba7f7acde48001122"
+    },
+    "processed_data/2wikimultihopqa/test_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "question_id",
+        "question_text",
+        "reasoning_steps"
+      ],
+      "sample_id": "8974f9a00bb011ebab90acde48001122"
+    },
+    "processed_data/hotpotqa/dev_500_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "dataset",
+        "level",
+        "question_id",
+        "question_text",
+        "type"
+      ],
+      "sample_id": "5ac07327554299012d1db5f2"
+    },
+    "processed_data/hotpotqa/test_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "dataset",
+        "level",
+        "question_id",
+        "question_text",
+        "type"
+      ],
+      "sample_id": "5a77666555429966f1a36d1f"
+    },
+    "processed_data/musique/dev_500_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "question_id",
+        "question_text",
+        "reasoning_steps"
+      ],
+      "sample_id": "4hop2__161602_474028_88460_21063"
+    },
+    "processed_data/musique/test_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "question_id",
+        "question_text",
+        "reasoning_steps"
+      ],
+      "sample_id": "2hop__511176_22458"
+    },
+    "processed_data/nq/dev_500_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "dataset",
+        "question_id",
+        "question_text"
+      ],
+      "sample_id": "single_nq_dev_2389"
+    },
+    "processed_data/nq/test_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "dataset",
+        "question_id",
+        "question_text"
+      ],
+      "sample_id": "single_nq_dev_6396"
+    },
+    "processed_data/squad/dev_500_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "dataset",
+        "question_id",
+        "question_text"
+      ],
+      "sample_id": "single_squad_dev_4681"
+    },
+    "processed_data/squad/test_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "dataset",
+        "question_id",
+        "question_text"
+      ],
+      "sample_id": "single_squad_dev_4465"
+    },
+    "processed_data/trivia/dev_500_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "dataset",
+        "question_id",
+        "question_text"
+      ],
+      "sample_id": "single_trivia_dev_4684"
+    },
+    "processed_data/trivia/test_subsampled.jsonl": {
+      "rows": 500,
+      "fields": [
+        "answers_objects",
+        "contexts",
+        "dataset",
+        "question_id",
+        "question_text"
+      ],
+      "sample_id": "single_trivia_dev_4465"
+    }
+  },
+  "classifier_files": {
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/binary/2wikimultihopqa_train.json": {
+      "rows": 167454,
+      "fields": [
+        "answer",
+        "answer_description",
+        "dataset_name",
+        "id",
+        "question"
+      ],
+      "label_counts": {
+        "C": 167454
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/binary/hotpotqa_train.json": {
+      "rows": 90447,
+      "fields": [
+        "answer",
+        "answer_description",
+        "dataset_name",
+        "id",
+        "question"
+      ],
+      "label_counts": {
+        "C": 90447
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/binary/musique_train.json": {
+      "rows": 19938,
+      "fields": [
+        "answer",
+        "answer_description",
+        "dataset_name",
+        "id",
+        "question"
+      ],
+      "label_counts": {
+        "C": 19938
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/binary/nq_train.json": {
+      "rows": 58110,
+      "fields": [
+        "answer",
+        "answer_description",
+        "dataset_name",
+        "id",
+        "question"
+      ],
+      "label_counts": {
+        "B": 58110
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/binary/squad_train.json": {
+      "rows": 78713,
+      "fields": [
+        "answer",
+        "answer_description",
+        "dataset_name",
+        "id",
+        "question"
+      ],
+      "label_counts": {
+        "B": 78713
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/binary/total_data_train.json": {
+      "rows": 2400,
+      "fields": [
+        "answer",
+        "answer_description",
+        "dataset_name",
+        "id",
+        "question"
+      ],
+      "label_counts": {
+        "C": 1200,
+        "B": 1200
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/binary/trivia_train.json": {
+      "rows": 78785,
+      "fields": [
+        "answer",
+        "answer_description",
+        "dataset_name",
+        "id",
+        "question"
+      ],
+      "label_counts": {
+        "B": 78785
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/flan_t5_xl/binary_silver/train.json": {
+      "rows": 3692,
+      "fields": [
+        "answer",
+        "answer_description",
+        "dataset_name",
+        "id",
+        "question"
+      ],
+      "label_counts": {
+        "C": 1397,
+        "B": 1871,
+        "A": 424
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/flan_t5_xl/silver/train.json": {
+      "rows": 1292,
+      "fields": [
+        "answer",
+        "dataset_name",
+        "id",
+        "question",
+        "total_answer"
+      ],
+      "label_counts": {
+        "B": 671,
+        "C": 197,
+        "A": 424
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/flan_t5_xl/silver/valid.json": {
+      "rows": 1350,
+      "fields": [
+        "answer",
+        "dataset_name",
+        "id",
+        "question",
+        "total_answer"
+      ],
+      "label_counts": {
+        "C": 220,
+        "B": 691,
+        "A": 439
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/flan_t5_xxl/binary_silver/train.json": {
+      "rows": 3809,
+      "fields": [
+        "answer",
+        "answer_description",
+        "dataset_name",
+        "id",
+        "question"
+      ],
+      "label_counts": {
+        "C": 1395,
+        "B": 1903,
+        "A": 511
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/flan_t5_xxl/silver/train.json": {
+      "rows": 1409,
+      "fields": [
+        "answer",
+        "dataset_name",
+        "id",
+        "question",
+        "total_answer"
+      ],
+      "label_counts": {
+        "B": 703,
+        "A": 511,
+        "C": 195
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/flan_t5_xxl/silver/valid.json": {
+      "rows": 1415,
+      "fields": [
+        "answer",
+        "dataset_name",
+        "id",
+        "question",
+        "total_answer"
+      ],
+      "label_counts": {
+        "B": 701,
+        "C": 195,
+        "A": 519
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/gpt/binary_silver/train.json": {
+      "rows": 3817,
+      "fields": [
+        "answer",
+        "answer_description",
+        "dataset_name",
+        "id",
+        "question"
+      ],
+      "label_counts": {
+        "C": 1329,
+        "B": 1475,
+        "A": 1013
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/gpt/silver/train.json": {
+      "rows": 1417,
+      "fields": [
+        "answer",
+        "dataset_name",
+        "id",
+        "question",
+        "total_answer"
+      ],
+      "label_counts": {
+        "A": 1013,
+        "B": 275,
+        "C": 129
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/gpt/silver/valid.json": {
+      "rows": 1431,
+      "fields": [
+        "answer",
+        "dataset_name",
+        "id",
+        "question",
+        "total_answer"
+      ],
+      "label_counts": {
+        "C": 121,
+        "A": 1038,
+        "B": 272
+      }
+    },
+    "classifier/data/musique_hotpot_wiki2_nq_tqa_sqd/predict.json": {
+      "rows": 3000,
+      "fields": [
+        "answer",
+        "dataset_name",
+        "id",
+        "question",
+        "total_answer"
+      ],
+      "label_counts": {
+        "": 3000
+      }
+    }
+  },
+  "prediction_file_types": {
+    "dev_500": {
+      "ground_truth": 54,
+      "prediction": 270,
+      "config": 54,
+      "zero_single_multi_classification": 54,
+      "evaluation_metrics": 54,
+      "official_evaluation_metrics": 54
+    },
+    "test": {
+      "evaluation_metrics": 54,
+      "zero_single_multi_classification": 54,
+      "prediction": 270,
+      "stepNum.json": 19,
+      "official_evaluation_metrics": 54,
+      "config": 54,
+      "ground_truth": 54
+    }
+  }
+}

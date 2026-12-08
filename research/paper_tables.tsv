@@ -1,0 +1,37 @@
+model	table	strategy	datasets	em_f1_acc_step_time_in_dataset_order
+flan_t5_xl	1	A	macro	14.87 21.12 15.97 0.00 0.11
+flan_t5_xl	1	B	macro	34.83 44.31 38.87 1.00 1.00
+flan_t5_xl	1	C	macro	39.00 48.85 43.70 4.69 8.81
+flan_t5_xl	1	adaptive	macro	37.17 46.94 42.10 2.17 3.60
+flan_t5_xxl	1	A	macro	17.83 25.14 19.33 0.00 0.08
+flan_t5_xxl	1	B	macro	37.87 47.63 41.90 1.00 1.00
+flan_t5_xxl	1	C	macro	40.13 50.09 45.20 2.13 3.80
+flan_t5_xxl	1	adaptive	macro	38.90 48.62 43.77 1.35 2.00
+gpt	1	A	macro	35.77 48.56 44.27 0.00 0.71
+gpt	1	B	macro	34.73 46.99 45.27 1.00 1.00
+gpt	1	C	macro	38.13 50.87 49.70 2.81 3.33
+gpt	1	adaptive	macro	37.97 50.91 48.97 1.03 1.46
+flan_t5_xl	2	A	squad nq trivia	3.60 10.50 5.00 0.00 0.11 14.20 19.00 15.60 0.00 0.13 25.00 31.80 27.00 0.00 0.13
+flan_t5_xl	2	B	squad nq trivia	27.80 39.30 34.00 1.00 1.00 37.80 47.30 44.60 1.00 1.00 53.60 62.40 60.20 1.00 1.00
+flan_t5_xl	2	C	squad nq trivia	24.40 35.60 29.60 4.52 9.03 38.60 47.80 44.20 5.04 10.18 53.80 62.40 60.20 5.28 9.22
+flan_t5_xl	2	adaptive	squad nq trivia	26.80 38.30 33.00 1.37 2.02 37.80 47.30 44.60 1.00 1.00 52.20 60.70 58.20 1.23 1.54
+flan_t5_xl	2	A	musique hotpotqa 2wikimultihopqa	2.40 10.70 3.20 0.00 0.11 16.60 22.71 17.20 0.00 0.11 27.40 32.04 27.80 0.00 0.10
+flan_t5_xl	2	B	musique hotpotqa 2wikimultihopqa	13.80 22.80 15.20 1.00 1.00 34.40 46.15 36.40 1.00 1.00 41.60 47.90 42.80 1.00 1.00
+flan_t5_xl	2	C	musique hotpotqa 2wikimultihopqa	23.00 31.90 25.80 3.60 7.58 44.60 56.54 47.00 5.53 9.38 49.60 58.85 55.40 4.17 7.37
+flan_t5_xl	2	adaptive	musique hotpotqa 2wikimultihopqa	23.60 31.80 26.00 3.22 6.61 42.00 53.82 44.40 3.55 5.99 40.60 49.75 46.40 2.63 4.68
+flan_t5_xxl	7	A	squad nq trivia	7.00 14.40 8.40 0.00 0.08 18.80 25.50 20.40 0.00 0.08 32.80 39.20 35.40 0.00 0.08
+flan_t5_xxl	7	B	squad nq trivia	28.80 40.80 35.00 1.00 1.00 41.40 51.20 47.60 1.00 1.00 56.00 64.70 61.80 1.00 1.00
+flan_t5_xxl	7	C	squad nq trivia	24.60 36.90 30.20 2.13 3.83 39.60 49.60 46.40 2.16 3.94 52.60 61.10 59.40 2.17 4.03
+flan_t5_xxl	7	adaptive	squad nq trivia	27.80 39.80 34.00 1.17 1.50 41.20 51.00 47.40 1.00 1.00 52.00 60.30 57.20 1.03 1.33
+flan_t5_xxl	7	A	musique hotpotqa 2wikimultihopqa	4.20 13.40 5.40 0.00 0.08 17.40 25.44 18.40 0.00 0.09 26.80 32.93 28.00 0.00 0.08
+flan_t5_xxl	7	B	musique hotpotqa 2wikimultihopqa	16.80 25.70 19.20 1.00 1.00 37.60 49.27 39.60 1.00 1.00 46.60 54.13 48.20 1.00 1.00
+flan_t5_xxl	7	C	musique hotpotqa 2wikimultihopqa	19.40 27.50 21.80 2.09 3.66 47.00 57.81 49.40 2.08 3.73 57.60 67.65 64.00 2.17 3.63
+flan_t5_xxl	7	adaptive	musique hotpotqa 2wikimultihopqa	20.60 28.50 23.20 1.89 3.12 44.20 54.78 46.80 1.58 2.53 47.60 57.36 54.00 1.46 2.55
+gpt	8	A	squad nq trivia	16.00 29.20 23.80 0.00 0.62 39.80 55.70 55.00 0.00 0.56 64.00 75.60 75.80 0.00 0.68
+gpt	8	B	squad nq trivia	18.00 33.80 29.20 1.00 1.00 32.40 46.80 54.80 1.00 1.00 55.20 66.50 65.80 1.00 1.00
+gpt	8	C	squad nq trivia	17.40 31.50 26.20 2.50 3.24 35.60 49.70 57.80 2.58 3.79 54.80 67.10 68.00 2.30 2.65
+gpt	8	adaptive	squad nq trivia	19.80 34.40 30.00 0.87 1.21 36.80 52.00 56.60 0.68 0.86 62.40 73.80 73.80 0.22 0.79
+gpt	8	A	musique hotpotqa 2wikimultihopqa	20.40 31.30 24.40 0.00 0.81 37.40 51.04 43.20 0.00 0.74 37.00 48.50 43.40 0.00 0.90
+gpt	8	B	musique hotpotqa 2wikimultihopqa	16.40 26.70 23.60 1.00 1.00 39.60 50.44 45.60 1.00 1.00 46.80 57.69 52.60 1.00 1.00
+gpt	8	C	musique hotpotqa 2wikimultihopqa	23.00 32.50 31.60 3.41 3.61 45.80 58.36 52.20 2.73 3.18 52.20 66.08 62.40 3.36 3.35
+gpt	8	adaptive	musique hotpotqa 2wikimultihopqa	21.80 32.60 29.60 1.90 2.29 40.40 52.56 47.00 0.93 1.48 46.60 60.09 56.80 1.59 2.23

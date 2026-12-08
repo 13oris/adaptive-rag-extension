@@ -1,0 +1,18 @@
+test_adaptive_uses_composite_identity (test_replay.ReplayTests.test_adaptive_uses_composite_identity) ... ok
+test_archive_rejects_traversal_links_and_duplicates (test_replay.ReplayTests.test_archive_rejects_traversal_links_and_duplicates) ... ok
+test_deterministic_compressed_jsonl (test_replay.ReplayTests.test_deterministic_compressed_jsonl) ... ok
+test_duplicate_json_and_rows_are_rejected (test_replay.ReplayTests.test_duplicate_json_and_rows_are_rejected) ... ok
+test_id_alignment_tracks_both_missing_and_extra (test_replay.ReplayTests.test_id_alignment_tracks_both_missing_and_extra) ... ok
+test_leakage_is_dataset_scoped (test_replay.ReplayTests.test_leakage_is_dataset_scoped) ... ok
+test_missing_metrics_maintain_explicit_denominators (test_replay.ReplayTests.test_missing_metrics_maintain_explicit_denominators) ... ok
+test_missing_prediction_remains_json_null (test_replay.ReplayTests.test_missing_prediction_remains_json_null) ... ok
+test_musique_gold_uses_final_subquestion_and_context (test_replay.ReplayTests.test_musique_gold_uses_final_subquestion_and_context) ... ok
+test_steps_count_continuations_and_validate_ids (test_replay.ReplayTests.test_steps_count_continuations_and_validate_ids) ... ok
+test_upstream_prediction_cleanup (test_replay.ReplayTests.test_upstream_prediction_cleanup) ... ok
+test_label_tokenizer_contract (test_upstream_metrics.UpstreamMetricTests.test_label_tokenizer_contract) ... ok
+test_qa_metrics (test_upstream_metrics.UpstreamMetricTests.test_qa_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.018s
+
+OK

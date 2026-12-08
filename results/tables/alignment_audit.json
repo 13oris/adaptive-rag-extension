@@ -1,0 +1,3460 @@
+{
+  "coverage": [
+    {
+      "model": "flan_t5_xl",
+      "dataset": "squad",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "squad",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "squad",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "squad",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "squad",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "squad",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "nq",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "nq",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "nq",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "nq",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "nq",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "nq",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "trivia",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "trivia",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "trivia",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "musique",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "musique",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "musique",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "musique",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "musique",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "musique",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    },
+    {
+      "model": "gpt",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "questions": 500,
+      "all_three_valid": 500,
+      "incomplete": 0
+    }
+  ],
+  "runs": [
+    {
+      "model": "flan_t5_xl",
+      "dataset": "squad",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xl_squad____prompt_set_1/prediction__squad_to_squad__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xl_squad____prompt_set_1/config__squad_to_squad__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "d7fcff93dde1b78933343af1fc6e6f6480f20d2d1d81a78e088884bcc62d3b12",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 199,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "squad",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xl_squad____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__squad_to_squad__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xl_squad____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__squad_to_squad__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "c281367210cdf7032826266b652eaf1562213c04a6c2fe42316b9bb3f5cc675e",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 2243,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "squad",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xl_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__squad_to_squad__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xl_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__squad_to_squad__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "a45df8f09277381fc96fbf3806659e81d71aac1d72c6599296d653136a8b1302",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 37747,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "squad",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xxl_squad____prompt_set_1/prediction__squad_to_squad__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xxl_squad____prompt_set_1/config__squad_to_squad__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "58f54d8ea7926a084b0932537d76179dda305106fb93dcd92885ba4198bff28d",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 513,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "squad",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xxl_squad____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__squad_to_squad__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xxl_squad____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__squad_to_squad__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "10f5f731a60375ee3ecb6bbf35ae0e8d6e90faf33616df960841e4ea45e971e5",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 3519,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "squad",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xxl_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__squad_to_squad__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xxl_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__squad_to_squad__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "e46310055ce8331a05d6a61edb7ffe2dc1d51da71ab15a4e63285fd295be6da8",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 14205,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "squad",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_gpt_squad____prompt_set_1/prediction__squad_to_squad__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_gpt_squad____prompt_set_1/config__squad_to_squad__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "229c263a0ceef0f6954f09983a46c3c6ff88876c1966063ffe8bde323cdf3526",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 342,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "squad",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_gpt_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__squad_to_squad__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_gpt_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__squad_to_squad__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "b9c7a6bb1191ebebbc20ea061aa69c88c18c0309a3bb7c1b08ad0a0e0115708a",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 494,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "squad",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_gpt_squad____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__squad_to_squad__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_gpt_squad____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__squad_to_squad__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "6594129254cef731b4781c941f9302845675fc91e47221bebd63cce17089926d",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1605,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "squad",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xl_squad____prompt_set_1/prediction__squad_to_squad__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xl_squad____prompt_set_1/config__squad_to_squad__test_subsampled.jsonnet",
+      "source_configuration_sha256": "d7fcff93dde1b78933343af1fc6e6f6480f20d2d1d81a78e088884bcc62d3b12",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 96069,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "squad",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xl_squad____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__squad_to_squad__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xl_squad____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__squad_to_squad__test_subsampled.jsonnet",
+      "source_configuration_sha256": "c281367210cdf7032826266b652eaf1562213c04a6c2fe42316b9bb3f5cc675e",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 95142,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "squad",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xl_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__squad_to_squad__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xl_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__squad_to_squad__test_subsampled.jsonnet",
+      "source_configuration_sha256": "a45df8f09277381fc96fbf3806659e81d71aac1d72c6599296d653136a8b1302",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 444939,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "squad",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xxl_squad____prompt_set_1/prediction__squad_to_squad__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xxl_squad____prompt_set_1/config__squad_to_squad__test_subsampled.jsonnet",
+      "source_configuration_sha256": "58f54d8ea7926a084b0932537d76179dda305106fb93dcd92885ba4198bff28d",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 488,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "squad",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xxl_squad____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__squad_to_squad__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xxl_squad____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__squad_to_squad__test_subsampled.jsonnet",
+      "source_configuration_sha256": "10f5f731a60375ee3ecb6bbf35ae0e8d6e90faf33616df960841e4ea45e971e5",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 2314,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "squad",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xxl_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__squad_to_squad__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xxl_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__squad_to_squad__test_subsampled.jsonnet",
+      "source_configuration_sha256": "e46310055ce8331a05d6a61edb7ffe2dc1d51da71ab15a4e63285fd295be6da8",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 12916,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "squad",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_gpt_squad____prompt_set_1/prediction__squad_to_squad__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_gpt_squad____prompt_set_1/config__squad_to_squad__test_subsampled.jsonnet",
+      "source_configuration_sha256": "229c263a0ceef0f6954f09983a46c3c6ff88876c1966063ffe8bde323cdf3526",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 327,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "squad",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_gpt_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__squad_to_squad__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_gpt_squad____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__squad_to_squad__test_subsampled.jsonnet",
+      "source_configuration_sha256": "b9c7a6bb1191ebebbc20ea061aa69c88c18c0309a3bb7c1b08ad0a0e0115708a",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 510,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "squad",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_gpt_squad____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__squad_to_squad__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_gpt_squad____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__squad_to_squad__test_subsampled.jsonnet",
+      "source_configuration_sha256": "6594129254cef731b4781c941f9302845675fc91e47221bebd63cce17089926d",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1537,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "nq",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xl_nq____prompt_set_1/prediction__nq_to_nq__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xl_nq____prompt_set_1/config__nq_to_nq__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "38bf4e4e766556ebcea12d84379d548aa7a20b13773be2df7dabf40e7aeb5535",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 179,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "nq",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xl_nq____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__nq_to_nq__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xl_nq____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__nq_to_nq__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "8e183fccaf6fde3282256d690cfff8fc7fee06df5fe8ed955fbcde744f4f7e08",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 2196,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "nq",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xl_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__nq_to_nq__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xl_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__nq_to_nq__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "551dbc65ec890201d48822333524890d0d4eba50bbfcdaba812731e2d6a47344",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 32379,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "nq",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xxl_nq____prompt_set_1/prediction__nq_to_nq__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xxl_nq____prompt_set_1/config__nq_to_nq__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "1fab959224873ea91aca4449a3b6d953bd27fce7629ff18efc1f0de27ee23046",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 473,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "nq",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xxl_nq____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__nq_to_nq__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xxl_nq____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__nq_to_nq__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "403bcdab778d38ea36de351d3438485712836e729d926b02d73acc054ab31ddb",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 3700,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "nq",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xxl_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__nq_to_nq__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xxl_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__nq_to_nq__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "1525ef0d38da2fe5ae40b5626d92d3f6e8f6e430febf0417e0b397490d9ee040",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 14461,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "nq",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_gpt_nq____prompt_set_1/prediction__nq_to_nq__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_gpt_nq____prompt_set_1/config__nq_to_nq__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "f7fe6a6ba1a542c897a25edc51483b470530d4889cc1df8619594daee731109c",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 332,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "nq",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_gpt_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__nq_to_nq__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_gpt_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__nq_to_nq__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "67691d6c2801eed041ddcdf3f6b26f15b5e9f58955c531ae86ca1bdbf640bef6",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 489,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "nq",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_gpt_nq____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__nq_to_nq__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_gpt_nq____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__nq_to_nq__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "a529932eaa585b8d96bdeffb29cfe17b9bfef7533fc6a4edb13587622c776094",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1662,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "nq",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xl_nq____prompt_set_1/prediction__nq_to_nq__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xl_nq____prompt_set_1/config__nq_to_nq__test_subsampled.jsonnet",
+      "source_configuration_sha256": "38bf4e4e766556ebcea12d84379d548aa7a20b13773be2df7dabf40e7aeb5535",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 95770,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "nq",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xl_nq____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__nq_to_nq__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xl_nq____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__nq_to_nq__test_subsampled.jsonnet",
+      "source_configuration_sha256": "8e183fccaf6fde3282256d690cfff8fc7fee06df5fe8ed955fbcde744f4f7e08",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 95029,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "nq",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xl_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__nq_to_nq__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xl_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__nq_to_nq__test_subsampled.jsonnet",
+      "source_configuration_sha256": "551dbc65ec890201d48822333524890d0d4eba50bbfcdaba812731e2d6a47344",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 457320,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "nq",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xxl_nq____prompt_set_1/prediction__nq_to_nq__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xxl_nq____prompt_set_1/config__nq_to_nq__test_subsampled.jsonnet",
+      "source_configuration_sha256": "1fab959224873ea91aca4449a3b6d953bd27fce7629ff18efc1f0de27ee23046",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 465,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "nq",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xxl_nq____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__nq_to_nq__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xxl_nq____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__nq_to_nq__test_subsampled.jsonnet",
+      "source_configuration_sha256": "403bcdab778d38ea36de351d3438485712836e729d926b02d73acc054ab31ddb",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 3794,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "nq",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xxl_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__nq_to_nq__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xxl_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__nq_to_nq__test_subsampled.jsonnet",
+      "source_configuration_sha256": "1525ef0d38da2fe5ae40b5626d92d3f6e8f6e430febf0417e0b397490d9ee040",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 9377,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "nq",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_gpt_nq____prompt_set_1/prediction__nq_to_nq__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_gpt_nq____prompt_set_1/config__nq_to_nq__test_subsampled.jsonnet",
+      "source_configuration_sha256": "f7fe6a6ba1a542c897a25edc51483b470530d4889cc1df8619594daee731109c",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 318,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "nq",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_gpt_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__nq_to_nq__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_gpt_nq____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__nq_to_nq__test_subsampled.jsonnet",
+      "source_configuration_sha256": "67691d6c2801eed041ddcdf3f6b26f15b5e9f58955c531ae86ca1bdbf640bef6",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 492,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "nq",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_gpt_nq____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__nq_to_nq__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_gpt_nq____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__nq_to_nq__test_subsampled.jsonnet",
+      "source_configuration_sha256": "a529932eaa585b8d96bdeffb29cfe17b9bfef7533fc6a4edb13587622c776094",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1482,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xl_trivia____prompt_set_1/prediction__trivia_to_trivia__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xl_trivia____prompt_set_1/config__trivia_to_trivia__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "de63f87ddada5f65b0f2926d9569a86674a87ff11e256c46c81ab16b73c62b69",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 181,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xl_trivia____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__trivia_to_trivia__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xl_trivia____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__trivia_to_trivia__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "960c6cc2876c34b7472ac3923af0414b3a979a71d0d83c49bc2e2ec136c101c2",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 2119,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xl_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__trivia_to_trivia__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xl_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__trivia_to_trivia__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "250337f11de3d5a818a4654ddecdbcfabde2534287e648bbc5052d52f12fed28",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 31391,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xxl_trivia____prompt_set_1/prediction__trivia_to_trivia__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xxl_trivia____prompt_set_1/config__trivia_to_trivia__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "39d00b965ec863830d0b87958b37742cef0351ee4c623218bbf838eb2e6d2014",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 518,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xxl_trivia____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__trivia_to_trivia__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xxl_trivia____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__trivia_to_trivia__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "f602e63102a4c520605d6c0b824a9df42bf3e46a18e3b8d9291498ef45112d99",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 3648,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xxl_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__trivia_to_trivia__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xxl_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__trivia_to_trivia__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "0b3cc016c7a883540f4e8788b734a16322100c714633351c467bbdae1b832ae2",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 6178,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_gpt_trivia____prompt_set_1/prediction__trivia_to_trivia__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_gpt_trivia____prompt_set_1/config__trivia_to_trivia__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "e0fcfc065dc36e6f2dbc7f5820754cfd1aacd1accee9c64c71bdc5400d28466d",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 330,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_gpt_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__trivia_to_trivia__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_gpt_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__trivia_to_trivia__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "4b252fae6bfa1e8dda374b223a27701daef012b474ce2c3f6236a07d7b465680",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 482,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "trivia",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_gpt_trivia____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__trivia_to_trivia__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_gpt_trivia____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__trivia_to_trivia__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "1ac2b31ca91e1b36ee5020c3176110c44ba3bec5880800126b4ef2e07e78637e",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1331,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "trivia",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xl_trivia____prompt_set_1/prediction__trivia_to_trivia__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xl_trivia____prompt_set_1/config__trivia_to_trivia__test_subsampled.jsonnet",
+      "source_configuration_sha256": "de63f87ddada5f65b0f2926d9569a86674a87ff11e256c46c81ab16b73c62b69",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 95907,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "trivia",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xl_trivia____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__trivia_to_trivia__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xl_trivia____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__trivia_to_trivia__test_subsampled.jsonnet",
+      "source_configuration_sha256": "960c6cc2876c34b7472ac3923af0414b3a979a71d0d83c49bc2e2ec136c101c2",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 95190,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "trivia",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xl_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__trivia_to_trivia__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xl_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__trivia_to_trivia__test_subsampled.jsonnet",
+      "source_configuration_sha256": "250337f11de3d5a818a4654ddecdbcfabde2534287e648bbc5052d52f12fed28",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 461112,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "trivia",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xxl_trivia____prompt_set_1/prediction__trivia_to_trivia__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xxl_trivia____prompt_set_1/config__trivia_to_trivia__test_subsampled.jsonnet",
+      "source_configuration_sha256": "39d00b965ec863830d0b87958b37742cef0351ee4c623218bbf838eb2e6d2014",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 465,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "trivia",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xxl_trivia____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__trivia_to_trivia__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xxl_trivia____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__trivia_to_trivia__test_subsampled.jsonnet",
+      "source_configuration_sha256": "f602e63102a4c520605d6c0b824a9df42bf3e46a18e3b8d9291498ef45112d99",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 3635,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "trivia",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xxl_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__trivia_to_trivia__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xxl_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__trivia_to_trivia__test_subsampled.jsonnet",
+      "source_configuration_sha256": "0b3cc016c7a883540f4e8788b734a16322100c714633351c467bbdae1b832ae2",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 5821,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "trivia",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_gpt_trivia____prompt_set_1/prediction__trivia_to_trivia__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_gpt_trivia____prompt_set_1/config__trivia_to_trivia__test_subsampled.jsonnet",
+      "source_configuration_sha256": "e0fcfc065dc36e6f2dbc7f5820754cfd1aacd1accee9c64c71bdc5400d28466d",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 306,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "trivia",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_gpt_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__trivia_to_trivia__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_gpt_trivia____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__trivia_to_trivia__test_subsampled.jsonnet",
+      "source_configuration_sha256": "4b252fae6bfa1e8dda374b223a27701daef012b474ce2c3f6236a07d7b465680",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 484,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "trivia",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_gpt_trivia____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__trivia_to_trivia__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_gpt_trivia____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__trivia_to_trivia__test_subsampled.jsonnet",
+      "source_configuration_sha256": "1ac2b31ca91e1b36ee5020c3176110c44ba3bec5880800126b4ef2e07e78637e",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1301,
+      "archive_official_qa_metrics": null,
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "musique",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xl_musique____prompt_set_1/prediction__musique_to_musique__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xl_musique____prompt_set_1/config__musique_to_musique__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "a31b0e352504413f79b201ac5ec6d040fff3a47541f20fccbb2e355727d3f106",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 179,
+      "archive_official_qa_metrics": {
+        "f1": 0.091,
+        "em": 0.012,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "musique",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xl_musique____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__musique_to_musique__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xl_musique____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__musique_to_musique__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "ae5debaf70449c8bac64798337154895b3d28f2018e70dfbeedc0871016f8ed9",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 2817,
+      "archive_official_qa_metrics": {
+        "f1": 0.254,
+        "em": 0.164,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "musique",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xl_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__musique_to_musique__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xl_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__musique_to_musique__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "e0f6c16a9614e48fdc95d5e00498ce667a30a3ca36832ea2d7f0b9d2082aec6d",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 22984,
+      "archive_official_qa_metrics": {
+        "f1": 0.326,
+        "em": 0.23,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "musique",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xxl_musique____prompt_set_1/prediction__musique_to_musique__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xxl_musique____prompt_set_1/config__musique_to_musique__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "bd3927f6e0620d8861ae1aceae0ceb95f0d27ce89b531f5f2d5959bd2ee22c30",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 457,
+      "archive_official_qa_metrics": {
+        "f1": 0.145,
+        "em": 0.052,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "musique",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xxl_musique____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__musique_to_musique__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xxl_musique____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__musique_to_musique__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "a01d08c7bd38e55c9d702440dbfd50ee2614bb4a76a5486030655852e65d9c65",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 3548,
+      "archive_official_qa_metrics": {
+        "f1": 0.27,
+        "em": 0.18,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "musique",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xxl_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__musique_to_musique__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xxl_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__musique_to_musique__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "09473f518e7ea1bc45134d87d83b398abede925380b95965a27d5a660efcf4f1",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 14488,
+      "archive_official_qa_metrics": {
+        "f1": 0.293,
+        "em": 0.206,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "musique",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_gpt_musique____prompt_set_1/prediction__musique_to_musique__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_gpt_musique____prompt_set_1/config__musique_to_musique__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "6ad560152701eb86c2c22c8a34f8919727ff826e8e9d5f65cd2f4c63d6ad9109",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 374,
+      "archive_official_qa_metrics": {
+        "f1": 0.27,
+        "em": 0.184,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "musique",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_gpt_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__musique_to_musique__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_gpt_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__musique_to_musique__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "4a953d4fd55f62d3c825af7cd50183c080dd56f9566daeb838483ddc682929e1",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 490,
+      "archive_official_qa_metrics": {
+        "f1": 0.294,
+        "em": 0.19,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "musique",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_gpt_musique____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__musique_to_musique__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_gpt_musique____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__musique_to_musique__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "e0a40081cae6ac1efce5905b9f193bfbf0de5e494a68d3418d188ab6aeff122e",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1795,
+      "archive_official_qa_metrics": {
+        "f1": 0.322,
+        "em": 0.212,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "musique",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xl_musique____prompt_set_1/prediction__musique_to_musique__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xl_musique____prompt_set_1/config__musique_to_musique__test_subsampled.jsonnet",
+      "source_configuration_sha256": "a31b0e352504413f79b201ac5ec6d040fff3a47541f20fccbb2e355727d3f106",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 95108,
+      "archive_official_qa_metrics": {
+        "f1": 0.107,
+        "em": 0.024,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "musique",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xl_musique____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__musique_to_musique__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xl_musique____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__musique_to_musique__test_subsampled.jsonnet",
+      "source_configuration_sha256": "ae5debaf70449c8bac64798337154895b3d28f2018e70dfbeedc0871016f8ed9",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 94850,
+      "archive_official_qa_metrics": {
+        "f1": 0.228,
+        "em": 0.138,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "musique",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xl_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__musique_to_musique__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xl_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__musique_to_musique__test_subsampled.jsonnet",
+      "source_configuration_sha256": "e0f6c16a9614e48fdc95d5e00498ce667a30a3ca36832ea2d7f0b9d2082aec6d",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 408272,
+      "archive_official_qa_metrics": {
+        "f1": 0.319,
+        "em": 0.23,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "musique",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xxl_musique____prompt_set_1/prediction__musique_to_musique__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xxl_musique____prompt_set_1/config__musique_to_musique__test_subsampled.jsonnet",
+      "source_configuration_sha256": "bd3927f6e0620d8861ae1aceae0ceb95f0d27ce89b531f5f2d5959bd2ee22c30",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 467,
+      "archive_official_qa_metrics": {
+        "f1": 0.134,
+        "em": 0.042,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "musique",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xxl_musique____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__musique_to_musique__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xxl_musique____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__musique_to_musique__test_subsampled.jsonnet",
+      "source_configuration_sha256": "a01d08c7bd38e55c9d702440dbfd50ee2614bb4a76a5486030655852e65d9c65",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 3675,
+      "archive_official_qa_metrics": {
+        "f1": 0.257,
+        "em": 0.168,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "musique",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xxl_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__musique_to_musique__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xxl_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__musique_to_musique__test_subsampled.jsonnet",
+      "source_configuration_sha256": "09473f518e7ea1bc45134d87d83b398abede925380b95965a27d5a660efcf4f1",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 9603,
+      "archive_official_qa_metrics": {
+        "f1": 0.275,
+        "em": 0.194,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "musique",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_gpt_musique____prompt_set_1/prediction__musique_to_musique__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_gpt_musique____prompt_set_1/config__musique_to_musique__test_subsampled.jsonnet",
+      "source_configuration_sha256": "6ad560152701eb86c2c22c8a34f8919727ff826e8e9d5f65cd2f4c63d6ad9109",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 384,
+      "archive_official_qa_metrics": {
+        "f1": 0.313,
+        "em": 0.204,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "musique",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_gpt_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__musique_to_musique__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_gpt_musique____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__musique_to_musique__test_subsampled.jsonnet",
+      "source_configuration_sha256": "4a953d4fd55f62d3c825af7cd50183c080dd56f9566daeb838483ddc682929e1",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 479,
+      "archive_official_qa_metrics": {
+        "f1": 0.267,
+        "em": 0.164,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "musique",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_gpt_musique____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__musique_to_musique__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_gpt_musique____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__musique_to_musique__test_subsampled.jsonnet",
+      "source_configuration_sha256": "e0a40081cae6ac1efce5905b9f193bfbf0de5e494a68d3418d188ab6aeff122e",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1811,
+      "archive_official_qa_metrics": {
+        "f1": 0.325,
+        "em": 0.23,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xl_hotpotqa____prompt_set_1/prediction__hotpotqa_to_hotpotqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xl_hotpotqa____prompt_set_1/config__hotpotqa_to_hotpotqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "88d2d0cf072793e3f369fe8cbc4875f0e2feb9f87aa28fd598d13c99607fe062",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 191,
+      "archive_official_qa_metrics": {
+        "f1": 0.24101,
+        "em": 0.16,
+        "precision": 0.25645,
+        "recall": 0.24022,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xl_hotpotqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__hotpotqa_to_hotpotqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xl_hotpotqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__hotpotqa_to_hotpotqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "34cfbbe259479afe8ab866c0f193ad6f63348d58ed090ed8ae97700225afadb6",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 2026,
+      "archive_official_qa_metrics": {
+        "f1": 0.47616,
+        "em": 0.36,
+        "precision": 0.50197,
+        "recall": 0.47489,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xl_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__hotpotqa_to_hotpotqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xl_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__hotpotqa_to_hotpotqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "06385b933982b4554680a091903a48dbb6128d407ddb00b86f51c1968807270e",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 32974,
+      "archive_official_qa_metrics": {
+        "f1": 0.56697,
+        "em": 0.434,
+        "precision": 0.59874,
+        "recall": 0.56877,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xxl_hotpotqa____prompt_set_1/prediction__hotpotqa_to_hotpotqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xxl_hotpotqa____prompt_set_1/config__hotpotqa_to_hotpotqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "680d3be70b180701ef0e7814fe2cfbcd936c2315e5794234fa283ccdcaa0e9f1",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 479,
+      "archive_official_qa_metrics": {
+        "f1": 0.24617,
+        "em": 0.164,
+        "precision": 0.26567,
+        "recall": 0.24203,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xxl_hotpotqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__hotpotqa_to_hotpotqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xxl_hotpotqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__hotpotqa_to_hotpotqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "a2d059c01d86aa937d700b33ad0a442bdf86908c06938870cbe06659f115d186",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 3638,
+      "archive_official_qa_metrics": {
+        "f1": 0.50031,
+        "em": 0.388,
+        "precision": 0.52788,
+        "recall": 0.50094,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xxl_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__hotpotqa_to_hotpotqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xxl_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__hotpotqa_to_hotpotqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "9f371f1e6c1e786a30b12aa93c6d70847f0297853712e9a6a209582e6e6e1d75",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 12408,
+      "archive_official_qa_metrics": {
+        "f1": 0.57013,
+        "em": 0.456,
+        "precision": 0.59812,
+        "recall": 0.57197,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_gpt_hotpotqa____prompt_set_1/prediction__hotpotqa_to_hotpotqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_gpt_hotpotqa____prompt_set_1/config__hotpotqa_to_hotpotqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "06aa2e9a743806aea2f46c9f2ce9750c9e60aede30c51e946845495c1f386e66",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 363,
+      "archive_official_qa_metrics": {
+        "f1": 0.48371,
+        "em": 0.334,
+        "precision": 0.49704,
+        "recall": 0.50485,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_gpt_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__hotpotqa_to_hotpotqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_gpt_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__hotpotqa_to_hotpotqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "cd4f9466b5e2eee6ba616cce45bd38f76c276113e8c0c2c2655550a7cab30af1",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 469,
+      "archive_official_qa_metrics": {
+        "f1": 0.50647,
+        "em": 0.364,
+        "precision": 0.52571,
+        "recall": 0.52001,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "hotpotqa",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_gpt_hotpotqa____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__hotpotqa_to_hotpotqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_gpt_hotpotqa____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__hotpotqa_to_hotpotqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "ce8427a6d042fcb04bb75d8892e1c7b5405a30c86078e5aa0a7f36095774d87e",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1420,
+      "archive_official_qa_metrics": {
+        "f1": 0.56696,
+        "em": 0.426,
+        "precision": 0.5845,
+        "recall": 0.58357,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xl_hotpotqa____prompt_set_1/prediction__hotpotqa_to_hotpotqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xl_hotpotqa____prompt_set_1/config__hotpotqa_to_hotpotqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "88d2d0cf072793e3f369fe8cbc4875f0e2feb9f87aa28fd598d13c99607fe062",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 95276,
+      "archive_official_qa_metrics": {
+        "f1": 0.22709,
+        "em": 0.166,
+        "precision": 0.23713,
+        "recall": 0.22445,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xl_hotpotqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__hotpotqa_to_hotpotqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xl_hotpotqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__hotpotqa_to_hotpotqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "34cfbbe259479afe8ab866c0f193ad6f63348d58ed090ed8ae97700225afadb6",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 94822,
+      "archive_official_qa_metrics": {
+        "f1": 0.46151,
+        "em": 0.344,
+        "precision": 0.49571,
+        "recall": 0.45239,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xl_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__hotpotqa_to_hotpotqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xl_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__hotpotqa_to_hotpotqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "06385b933982b4554680a091903a48dbb6128d407ddb00b86f51c1968807270e",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 463652,
+      "archive_official_qa_metrics": {
+        "f1": 0.56543,
+        "em": 0.446,
+        "precision": 0.59449,
+        "recall": 0.55722,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xxl_hotpotqa____prompt_set_1/prediction__hotpotqa_to_hotpotqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xxl_hotpotqa____prompt_set_1/config__hotpotqa_to_hotpotqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "680d3be70b180701ef0e7814fe2cfbcd936c2315e5794234fa283ccdcaa0e9f1",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 465,
+      "archive_official_qa_metrics": {
+        "f1": 0.25436,
+        "em": 0.174,
+        "precision": 0.27277,
+        "recall": 0.24992,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xxl_hotpotqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__hotpotqa_to_hotpotqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xxl_hotpotqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__hotpotqa_to_hotpotqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "a2d059c01d86aa937d700b33ad0a442bdf86908c06938870cbe06659f115d186",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 2588,
+      "archive_official_qa_metrics": {
+        "f1": 0.49268,
+        "em": 0.376,
+        "precision": 0.52319,
+        "recall": 0.48411,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xxl_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__hotpotqa_to_hotpotqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xxl_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__hotpotqa_to_hotpotqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "9f371f1e6c1e786a30b12aa93c6d70847f0297853712e9a6a209582e6e6e1d75",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 12332,
+      "archive_official_qa_metrics": {
+        "f1": 0.5781,
+        "em": 0.47,
+        "precision": 0.60636,
+        "recall": 0.56982,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_gpt_hotpotqa____prompt_set_1/prediction__hotpotqa_to_hotpotqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_gpt_hotpotqa____prompt_set_1/config__hotpotqa_to_hotpotqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "06aa2e9a743806aea2f46c9f2ce9750c9e60aede30c51e946845495c1f386e66",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 369,
+      "archive_official_qa_metrics": {
+        "f1": 0.51038,
+        "em": 0.374,
+        "precision": 0.5275,
+        "recall": 0.51853,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_gpt_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__hotpotqa_to_hotpotqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_gpt_hotpotqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__hotpotqa_to_hotpotqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "cd4f9466b5e2eee6ba616cce45bd38f76c276113e8c0c2c2655550a7cab30af1",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 484,
+      "archive_official_qa_metrics": {
+        "f1": 0.50444,
+        "em": 0.396,
+        "precision": 0.5197,
+        "recall": 0.51146,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "hotpotqa",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_gpt_hotpotqa____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__hotpotqa_to_hotpotqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_gpt_hotpotqa____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__hotpotqa_to_hotpotqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "ce8427a6d042fcb04bb75d8892e1c7b5405a30c86078e5aa0a7f36095774d87e",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1365,
+      "archive_official_qa_metrics": {
+        "f1": 0.58355,
+        "em": 0.458,
+        "precision": 0.60192,
+        "recall": 0.58816,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1/prediction__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1/config__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "4380ac43dce2c0bf86b84d4456aa50674b16818d32cc050986f80b7a8b9142f6",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 176,
+      "archive_official_qa_metrics": {
+        "f1": 0.2866,
+        "em": 0.242,
+        "precision": 0.2871,
+        "recall": 0.2887,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "ad72f266e3ed2cd0e51c6e8fe3eafa07e746ef88b85758fde482dd87dad7e389",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1985,
+      "archive_official_qa_metrics": {
+        "f1": 0.415,
+        "em": 0.348,
+        "precision": 0.4209,
+        "recall": 0.4153,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "40134967de6aec16ea8f7df403609fb60f5053c019646d2433fb154e8cb042b1",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 23671,
+      "archive_official_qa_metrics": {
+        "f1": 0.517,
+        "em": 0.428,
+        "precision": 0.5148,
+        "recall": 0.5388,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1/prediction__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1/config__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "24758b488ebcb7db2a56f6c69aa6c23eddeda8857ca374b1e305e520a487ccb8",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 473,
+      "archive_official_qa_metrics": {
+        "f1": 0.2982,
+        "em": 0.236,
+        "precision": 0.2993,
+        "recall": 0.2995,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "b686344eb80a346b25be96c807dbecf825856eac3991d4c5e2c0ce4a2f918b0d",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 3377,
+      "archive_official_qa_metrics": {
+        "f1": 0.4873,
+        "em": 0.418,
+        "precision": 0.4936,
+        "recall": 0.4875,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "7544b5e21b3dc5765c9857a0edafe38b1ffb934701b4342c2d8b9526bf7d8ca3",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 3773,
+      "archive_official_qa_metrics": {
+        "f1": 0.592,
+        "em": 0.512,
+        "precision": 0.5882,
+        "recall": 0.6161,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/dev_500/nor_qa_gpt_2wikimultihopqa____prompt_set_1/prediction__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/nor_qa_gpt_2wikimultihopqa____prompt_set_1/config__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "ab4619354441e972f2c636c133e3ac5d437286daafba7d253c4e02c5726e276c",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 405,
+      "archive_official_qa_metrics": {
+        "f1": 0.4623,
+        "em": 0.362,
+        "precision": 0.4568,
+        "recall": 0.4848,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/dev_500/oner_qa_gpt_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/oner_qa_gpt_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "f3c54da8b8e2f3a00fbc031e3d33bf8f00aab0212b9ce6d6d4572e8a57cb001d",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 464,
+      "archive_official_qa_metrics": {
+        "f1": 0.523,
+        "em": 0.414,
+        "precision": 0.5196,
+        "recall": 0.5418,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "2wikimultihopqa",
+      "split": "dev_500",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/dev_500/ircot_qa_gpt_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/dev_500/ircot_qa_gpt_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__dev_500_subsampled.jsonnet",
+      "source_configuration_sha256": "428c1a6e6c5539d74019a39046e4de6c119caf439b7e4bdb6ed5f2c8cf9873b1",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1723,
+      "archive_official_qa_metrics": {
+        "f1": 0.6231,
+        "em": 0.49,
+        "precision": 0.6108,
+        "recall": 0.6593,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1/prediction__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1/config__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "4380ac43dce2c0bf86b84d4456aa50674b16818d32cc050986f80b7a8b9142f6",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 95573,
+      "archive_official_qa_metrics": {
+        "f1": 0.3204,
+        "em": 0.274,
+        "precision": 0.3258,
+        "recall": 0.3199,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "ad72f266e3ed2cd0e51c6e8fe3eafa07e746ef88b85758fde482dd87dad7e389",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 94634,
+      "archive_official_qa_metrics": {
+        "f1": 0.479,
+        "em": 0.416,
+        "precision": 0.485,
+        "recall": 0.482,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xl",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "40134967de6aec16ea8f7df403609fb60f5053c019646d2433fb154e8cb042b1",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 431499,
+      "archive_official_qa_metrics": {
+        "f1": 0.5885,
+        "em": 0.496,
+        "precision": 0.5894,
+        "recall": 0.6082,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1/prediction__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1/config__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "24758b488ebcb7db2a56f6c69aa6c23eddeda8857ca374b1e305e520a487ccb8",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 467,
+      "archive_official_qa_metrics": {
+        "f1": 0.3293,
+        "em": 0.268,
+        "precision": 0.3383,
+        "recall": 0.3285,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__15___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "b686344eb80a346b25be96c807dbecf825856eac3991d4c5e2c0ce4a2f918b0d",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 3451,
+      "archive_official_qa_metrics": {
+        "f1": 0.5413,
+        "em": 0.466,
+        "precision": 0.5493,
+        "recall": 0.5421,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "flan_t5_xxl",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_flan_t5_xxl_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "7544b5e21b3dc5765c9857a0edafe38b1ffb934701b4342c2d8b9526bf7d8ca3",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 4658,
+      "archive_official_qa_metrics": {
+        "f1": 0.6765,
+        "em": 0.576,
+        "precision": 0.675,
+        "recall": 0.6997,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "strategy": "A",
+      "expected": 500,
+      "source_file": "predictions/test/nor_qa_gpt_2wikimultihopqa____prompt_set_1/prediction__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/nor_qa_gpt_2wikimultihopqa____prompt_set_1/config__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "ab4619354441e972f2c636c133e3ac5d437286daafba7d253c4e02c5726e276c",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 405,
+      "archive_official_qa_metrics": {
+        "f1": 0.485,
+        "em": 0.37,
+        "precision": 0.4791,
+        "recall": 0.507,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "strategy": "B",
+      "expected": 500,
+      "source_file": "predictions/test/oner_qa_gpt_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/oner_qa_gpt_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__6___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "f3c54da8b8e2f3a00fbc031e3d33bf8f00aab0212b9ce6d6d4572e8a57cb001d",
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 475,
+      "archive_official_qa_metrics": {
+        "f1": 0.5769,
+        "em": 0.468,
+        "precision": 0.5763,
+        "recall": 0.5943,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    },
+    {
+      "model": "gpt",
+      "dataset": "2wikimultihopqa",
+      "split": "test",
+      "strategy": "C",
+      "expected": 500,
+      "source_file": "predictions/test/ircot_qa_gpt_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/prediction__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.json",
+      "id_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "source_configuration": "predictions/test/ircot_qa_gpt_2wikimultihopqa____prompt_set_1___bm25_retrieval_count__3___distractor_count__1/config__2wikimultihopqa_to_2wikimultihopqa__test_subsampled.jsonnet",
+      "source_configuration_sha256": "428c1a6e6c5539d74019a39046e4de6c119caf439b7e4bdb6ed5f2c8cf9873b1",
+      "archived_step_disagreements": 0,
+      "archive_prediction_count": 500,
+      "archive_run_seconds": 1591,
+      "archive_official_qa_metrics": {
+        "f1": 0.6608,
+        "em": 0.522,
+        "precision": 0.6511,
+        "recall": 0.6971,
+        "count": 500
+      },
+      "gold_alignment": {
+        "missing": [],
+        "extra": []
+      },
+      "gold_mismatches": [],
+      "missing_steps": [],
+      "unexpected_prediction_ids": [],
+      "unexpected_prediction_count": 0,
+      "aligned_scored_count": 500
+    }
+  ],
+  "data_issues": [],
+  "null_counts": {
+    "retrieval_steps": 0,
+    "latency_seconds": 54000,
+    "input_tokens": 54000,
+    "output_tokens": 54000,
+    "classifier_prediction": 54000,
+    "classifier_probability_a": 54000,
+    "classifier_probability_b": 54000,
+    "classifier_probability_c": 54000
+  },
+  "classifier_leakage_audit": {
+    "flan_t5_xl": {
+      "train_rows": 3692,
+      "train_duplicate_ids": 0,
+      "train_test_shared_ids": 0,
+      "train_test_shared_normalized_questions": 0,
+      "silver_validation_rows": 1350,
+      "silver_validation_test_shared_ids": 1350,
+      "train_label_counts": {
+        "C": 1397,
+        "B": 1871,
+        "A": 424
+      }
+    },
+    "flan_t5_xxl": {
+      "train_rows": 3809,
+      "train_duplicate_ids": 0,
+      "train_test_shared_ids": 0,
+      "train_test_shared_normalized_questions": 0,
+      "silver_validation_rows": 1415,
+      "silver_validation_test_shared_ids": 1415,
+      "train_label_counts": {
+        "C": 1395,
+        "B": 1903,
+        "A": 511
+      }
+    },
+    "gpt": {
+      "train_rows": 3817,
+      "train_duplicate_ids": 0,
+      "train_test_shared_ids": 0,
+      "train_test_shared_normalized_questions": 0,
+      "silver_validation_rows": 1431,
+      "silver_validation_test_shared_ids": 1431,
+      "train_label_counts": {
+        "C": 1329,
+        "B": 1475,
+        "A": 1013
+      }
+    }
+  }
+}

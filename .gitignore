@@ -1,0 +1,17 @@
+__pycache__/
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+.env*
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+*.tar.gz
+*.zip
+/upstream/Adaptive-RAG/
+/data/raw/
+/data/processed/
+/data/cache/
+/results/raw/
