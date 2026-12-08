@@ -8,6 +8,6 @@
 | Historical timing | Partially verified | Archive timing ratios computed and compared |
 | Historical adaptive baseline | Blocked | Original fitted classifiers or authentic routing decisions required |
 | Classifier inference and resume | Partially verified | Synthetic CPU fixture and actual public tokenizer verified; historical inference pending |
-| Colab notebooks | Implemented | Four runnable notebooks; managed Colab runtime pending |
+| Colab notebooks | Partially verified | All four notebooks and the ZIP bootstrap passed local execution; managed Colab runtime and Drive auth pending |
 | Automated tests | Verified | 13 unit tests, deterministic real replay, separate synthetic T5 CPU run and resume |
 | New selector | Deferred | Experiment design preserved pending historical baseline verification |

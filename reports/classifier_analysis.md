@@ -25,4 +25,7 @@ above one and was fixed. [Smoke and resume log](../results/logs/classifier_verif
 
 The released silver validation rows carry outcomes derived from QA test samples. Use disjoint
 training/development data for checkpoint selection or probability calibration in the extension.
+All 3,000 released classifier inference questions joined exactly to the QA test cohort by
+(dataset, question ID), including the stripped question text. The longest had 89 tokens with
+the public tokenizer, below the upstream 384-token maximum.
 Historical score extraction awaits a fitted task checkpoint. [Audit](../results/tables/alignment_audit.json).

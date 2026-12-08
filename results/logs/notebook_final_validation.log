@@ -1,0 +1,186 @@
+2.8.0 4.55.4
+Public T5 tokenizer A/B/C token IDs and EOS: ([71, 272, 205], 1)
+Synthetic CPU scores finite. A/B/C probabilities sum to one. Generation and raw first-token scores agree.
+Executing 00_environment_check.ipynb with local paths, Drive disabled and dependencies pre-installed.
+{
+  "python": "3.12.6 (v3.12.6:a4a2d2b0d85, Sep  6 2024, 16:08:03) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "system": "macOS-27.2.1-arm64-arm-64bit",
+  "packages": {
+    "torch": "2.8.0",
+    "transformers": "4.55.4",
+    "sentencepiece": "0.2.1",
+    "numpy": "2.5.5",
+    "matplotlib": "3.10.9",
+    "ftfy": "6.3.1",
+    "ujson": "5.11.0"
+  },
+  "nvidia_gpu_name_total_free": [],
+  "storage_free_bytes": 68812800000,
+  "cuda_available": false,
+  "mps_available": false
+}
+Passed 00_environment_check.ipynb
+Executing 01_download_and_inspect.ipynb with local paths, Drive disabled and dependencies pre-installed.
+predictions.tar.gz: 22596794 bytes, 1212 entries; verified SHA-256
+processed_data.tar.gz: 19890027 bytes, 19 entries; verified SHA-256
+data.tar.gz: 20246445 bytes, 29 entries; verified SHA-256
+Wrote artifact inventory to /Users/hjpark/Documents/Codex/2026-12-08/x20/work/notebook-validation-final/store/tables/artifact_inventory.json
+2Wiki test answer aliases aligned for 500 questions
+Wrote 54000 replay rows, 54000 aligned and scored
+# Colab data availability
+
+## Verified archives
+
+- [predictions.tar.gz](https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/predictions.tar.gz) · 22,596,794 bytes, 1212 entries, SHA-256 56f49ead6689ae85020662592bb1ee24aaf73573fa4cb51a8fec56d2b1d987f8.
+- [processed_data.tar.gz](https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processed_data.tar.gz) · 19,890,027 bytes, 19 entries, SHA-256 6482d1c567f7a9f169e96f01c1c5c85328026c8c8c88f2116f48482c2a1c7db9.
+- [data.tar.gz](https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/data.tar.gz) · 20,246,445 bytes, 29 entries, SHA-256 9c044a3977460040f9cf88128713718f036e551a9571bd4cd7df2861a28c0902.
+
+## Aligned questions
+
+- flan_t5_xl / squad / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / squad / dev_500 · 500 of 500 with all three scores.
+- gpt / squad / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / squad / test · 500 of 500 with all three scores.
+- flan_t5_xxl / squad / test · 500 of 500 with all three scores.
+- gpt / squad / test · 500 of 500 with all three scores.
+- flan_t5_xl / nq / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / nq / dev_500 · 500 of 500 with all three scores.
+- gpt / nq / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / nq / test · 500 of 500 with all three scores.
+- flan_t5_xxl / nq / test · 500 of 500 with all three scores.
+- gpt / nq / test · 500 of 500 with all three scores.
+- flan_t5_xl / trivia / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / trivia / dev_500 · 500 of 500 with all three scores.
+- gpt / trivia / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / trivia / test · 500 of 500 with all three scores.
+- flan_t5_xxl / trivia / test · 500 of 500 with all three scores.
+- gpt / trivia / test · 500 of 500 with all three scores.
+- flan_t5_xl / musique / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / musique / dev_500 · 500 of 500 with all three scores.
+- gpt / musique / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / musique / test · 500 of 500 with all three scores.
+- flan_t5_xxl / musique / test · 500 of 500 with all three scores.
+- gpt / musique / test · 500 of 500 with all three scores.
+- flan_t5_xl / hotpotqa / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / hotpotqa / dev_500 · 500 of 500 with all three scores.
+- gpt / hotpotqa / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / hotpotqa / test · 500 of 500 with all three scores.
+- flan_t5_xxl / hotpotqa / test · 500 of 500 with all three scores.
+- gpt / hotpotqa / test · 500 of 500 with all three scores.
+- flan_t5_xl / 2wikimultihopqa / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / 2wikimultihopqa / dev_500 · 500 of 500 with all three scores.
+- gpt / 2wikimultihopqa / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / 2wikimultihopqa / test · 500 of 500 with all three scores.
+- flan_t5_xxl / 2wikimultihopqa / test · 500 of 500 with all three scores.
+- gpt / 2wikimultihopqa / test · 500 of 500 with all three scores.
+
+The release includes answers, gold spans and aggregate run durations. Per-query timing, tokens and trained classifier predictions or weights are unavailable.
+
+See artifact_inventory.json and alignment_audit.json for the full inventory.
+
+Passed 01_download_and_inspect.ipynb
+Executing 02_baseline_reproduction.ipynb with local paths, Drive disabled and dependencies pre-installed.
+Evaluated 108 split/model/dataset/strategy groups
+Paper comparison: 315 available of 420 cells
+<IPython.core.display.Image object>
+/Users/hjpark/Documents/Codex/2026-12-08/x20/work/notebook-validation-final/store/tables/baseline_metrics.csv
+/Users/hjpark/Documents/Codex/2026-12-08/x20/work/notebook-validation-final/store/tables/paper_comparison.csv
+Passed 02_baseline_reproduction.ipynb
+Executing 03_classifier_inference.ipynb with local paths, Drive disabled and dependencies pre-installed.
+Verified A/B/C token IDs [71, 272, 205], EOS 1
+Scored 3/3
+Exported 3 classifier records. Probabilities are conditional on A/B/C and uncalibrated.
+/Users/hjpark/Documents/Codex/2026-12-08/x20/work/notebook-validation-final/store/classifier/flan_t5_xl-test-cpu-8/routes.jsonl.gz
+/Users/hjpark/Documents/Codex/2026-12-08/x20/work/notebook-validation-final/store/classifier/flan_t5_xl-test-cpu-8/class_scores.jsonl.gz
+Passed 03_classifier_inference.ipynb
+All notebook schema checks and local CPU runs passed. Notebook 03 used a synthetic model and data.
+Executing 00_environment_check.ipynb with local paths, Drive disabled and dependencies pre-installed.
+{
+  "python": "3.12.6 (v3.12.6:a4a2d2b0d85, Sep  6 2024, 16:08:03) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "system": "macOS-27.2.1-arm64-arm-64bit",
+  "packages": {
+    "torch": "2.8.0",
+    "transformers": "4.55.4",
+    "sentencepiece": "0.2.1",
+    "numpy": "2.5.5",
+    "matplotlib": "3.10.9",
+    "ftfy": "6.3.1",
+    "ujson": "5.11.0"
+  },
+  "nvidia_gpu_name_total_free": [],
+  "storage_free_bytes": 67993600000,
+  "cuda_available": false,
+  "mps_available": false
+}
+Passed 00_environment_check.ipynb
+Executing 01_download_and_inspect.ipynb with local paths, Drive disabled and dependencies pre-installed.
+predictions.tar.gz: 22596794 bytes, 1212 entries; verified SHA-256
+processed_data.tar.gz: 19890027 bytes, 19 entries; verified SHA-256
+data.tar.gz: 20246445 bytes, 29 entries; verified SHA-256
+Wrote artifact inventory to /Users/hjpark/Documents/Codex/2026-12-08/x20/work/notebook-validation-final/store/tables/artifact_inventory.json
+Wrote 54000 replay rows, 54000 aligned and scored
+# Colab data availability
+
+## Verified archives
+
+- [predictions.tar.gz](https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/predictions.tar.gz) · 22,596,794 bytes, 1212 entries, SHA-256 56f49ead6689ae85020662592bb1ee24aaf73573fa4cb51a8fec56d2b1d987f8.
+- [processed_data.tar.gz](https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/processed_data.tar.gz) · 19,890,027 bytes, 19 entries, SHA-256 6482d1c567f7a9f169e96f01c1c5c85328026c8c8c88f2116f48482c2a1c7db9.
+- [data.tar.gz](https://raw.githubusercontent.com/starsuzi/Adaptive-RAG/0c88670af8707667eb5c1163151bb5ce61b14acb/data.tar.gz) · 20,246,445 bytes, 29 entries, SHA-256 9c044a3977460040f9cf88128713718f036e551a9571bd4cd7df2861a28c0902.
+
+## Aligned questions
+
+- flan_t5_xl / squad / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / squad / dev_500 · 500 of 500 with all three scores.
+- gpt / squad / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / squad / test · 500 of 500 with all three scores.
+- flan_t5_xxl / squad / test · 500 of 500 with all three scores.
+- gpt / squad / test · 500 of 500 with all three scores.
+- flan_t5_xl / nq / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / nq / dev_500 · 500 of 500 with all three scores.
+- gpt / nq / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / nq / test · 500 of 500 with all three scores.
+- flan_t5_xxl / nq / test · 500 of 500 with all three scores.
+- gpt / nq / test · 500 of 500 with all three scores.
+- flan_t5_xl / trivia / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / trivia / dev_500 · 500 of 500 with all three scores.
+- gpt / trivia / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / trivia / test · 500 of 500 with all three scores.
+- flan_t5_xxl / trivia / test · 500 of 500 with all three scores.
+- gpt / trivia / test · 500 of 500 with all three scores.
+- flan_t5_xl / musique / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / musique / dev_500 · 500 of 500 with all three scores.
+- gpt / musique / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / musique / test · 500 of 500 with all three scores.
+- flan_t5_xxl / musique / test · 500 of 500 with all three scores.
+- gpt / musique / test · 500 of 500 with all three scores.
+- flan_t5_xl / hotpotqa / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / hotpotqa / dev_500 · 500 of 500 with all three scores.
+- gpt / hotpotqa / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / hotpotqa / test · 500 of 500 with all three scores.
+- flan_t5_xxl / hotpotqa / test · 500 of 500 with all three scores.
+- gpt / hotpotqa / test · 500 of 500 with all three scores.
+- flan_t5_xl / 2wikimultihopqa / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xxl / 2wikimultihopqa / dev_500 · 500 of 500 with all three scores.
+- gpt / 2wikimultihopqa / dev_500 · 500 of 500 with all three scores.
+- flan_t5_xl / 2wikimultihopqa / test · 500 of 500 with all three scores.
+- flan_t5_xxl / 2wikimultihopqa / test · 500 of 500 with all three scores.
+- gpt / 2wikimultihopqa / test · 500 of 500 with all three scores.
+
+The release includes answers, gold spans and aggregate run durations. Per-query timing, tokens and trained classifier predictions or weights are unavailable.
+
+See artifact_inventory.json and alignment_audit.json for the full inventory.
+
+Passed 01_download_and_inspect.ipynb
+Executing 02_baseline_reproduction.ipynb with local paths, Drive disabled and dependencies pre-installed.
+Evaluated 108 split/model/dataset/strategy groups
+Paper comparison: 315 available of 420 cells
+<IPython.core.display.Image object>
+/Users/hjpark/Documents/Codex/2026-12-08/x20/work/notebook-validation-final/store/tables/baseline_metrics.csv
+/Users/hjpark/Documents/Codex/2026-12-08/x20/work/notebook-validation-final/store/tables/paper_comparison.csv
+Passed 02_baseline_reproduction.ipynb
+Executing 03_classifier_inference.ipynb with local paths, Drive disabled and dependencies pre-installed.
+Exported 3 classifier records. Probabilities are conditional on A/B/C and uncalibrated.
+/Users/hjpark/Documents/Codex/2026-12-08/x20/work/notebook-validation-final/store/classifier/flan_t5_xl-test-cpu-8/routes.jsonl.gz
+/Users/hjpark/Documents/Codex/2026-12-08/x20/work/notebook-validation-final/store/classifier/flan_t5_xl-test-cpu-8/class_scores.jsonl.gz
+Passed 03_classifier_inference.ipynb
+All notebook schema checks and local CPU runs passed. Notebook 03 used a synthetic model and data.

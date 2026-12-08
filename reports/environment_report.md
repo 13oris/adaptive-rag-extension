@@ -58,3 +58,12 @@ OpenAI generation calls, paid API setup, Colab managed GPU or paid compute were 
 A Google AI Plus membership does not establish this account’s available Colab compute
 units or GPU availability in South Korea. This work used neither an account balance nor an
 assumption about one. [Google Colab FAQ](https://research.google.com/colaboratory/faq.html?hl=ko).
+
+## Notebook checks
+
+All four notebook documents passed nbformat validation and their code cells ran locally
+twice with the ZIP payload. The local harness redirected Colab paths, disabled Drive, supplied
+the pinned checkout and pre-installed the documented dependencies. Notebooks 01–02 replayed
+official predictions. Notebook 03 scored synthetic inputs on its first pass and resumed
+without re-scoring on its second pass. Managed Colab and Google Drive authorization
+remain untested. [Notebook validation log](../results/logs/notebook_final_validation.log).
