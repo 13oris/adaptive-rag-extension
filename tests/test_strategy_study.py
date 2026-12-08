@@ -7,9 +7,12 @@ from pathlib import Path
 from _fixtures import extension_imports  # noqa: F401
 
 import numpy as np
+from scipy.sparse import csr_matrix
+from sklearn.linear_model import Ridge
 
 from adaptive_rag_extension.io import write_rows
 from adaptive_rag_extension.study_data import load_outcomes, locked_split
+from adaptive_rag_extension.study_models import fit_reward_grid
 from adaptive_rag_extension.study_policy import best_arm, choose_mixture, oracle, realized
 from adaptive_rag_extension.study_statistics import holm, paired_bootstrap
 
@@ -37,6 +40,17 @@ class StudyTests(unittest.TestCase):
         weights = oracle(em, steps, .5, fractional=True)
         np.testing.assert_allclose(weights.sum(axis=1), 1)
         self.assertAlmostEqual(realized(weights, em).sum(), 2.5)
+
+    def test_reward_grid_is_direct_ridge_regression(self):
+        rng = np.random.default_rng(2)
+        x = csr_matrix(rng.normal(size=(12, 19)))
+        test = csr_matrix(rng.normal(size=(7, 19)))
+        em, steps = rng.normal(size=(2, 12, 3))
+        weights = [0.0, .22, 10.]
+        grid = fit_reward_grid(x, em, steps, weights)
+        for weight in weights:
+            direct = Ridge(alpha=1.0, tol=1e-12, solver="lsqr").fit(x, em - weight * steps).predict(test)
+            np.testing.assert_allclose(grid[weight].predict(test), direct, atol=1e-9)
 
     def test_cross_dataset_alias_and_raw_id_overlap(self):
         source = [{"dataset": "a", "question_id": f"x{i}", "question": f"Unique dev text {i}", "split": "dev_500"}

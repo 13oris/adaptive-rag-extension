@@ -2,6 +2,7 @@
 from dataclasses import dataclass
 
 import numpy as np
+from scipy.linalg import cho_factor, cho_solve
 from scipy.optimize import minimize_scalar
 from scipy.special import softmax
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -49,6 +50,36 @@ def binary_prob(head, x):
 
 def ridge(x, values, alpha):
     return Ridge(alpha=alpha, solver="lsqr", tol=1e-7).fit(x, values)
+
+
+@dataclass
+class RewardAtWeight:
+    coefficients: np.ndarray
+    intercepts: np.ndarray
+    weight: float
+
+    def predict(self, x):
+        predicted = np.asarray(x @ self.coefficients) + self.intercepts
+        return predicted[:, :3] - self.weight * predicted[:, 3:]
+
+
+def fit_reward_grid(x, em, steps, weights):
+    # Ridge with a fixed design, alpha=1 and intercept is linear in its targets.
+    # Solve the centered dual system once for all six columns, then evaluate
+    # the exact solution for each target EM - lambda * steps.
+    target = np.column_stack((em, steps))
+    means = np.asarray(x.mean(axis=0)).ravel()
+    kernel = (x @ x.T).toarray()
+    rows = kernel.mean(axis=1)
+    kernel -= rows[:, None]
+    kernel -= rows
+    kernel += rows.mean()
+    kernel.flat[::len(kernel) + 1] += 1.0
+    target_mean = target.mean(axis=0)
+    dual = cho_solve(cho_factor(kernel, overwrite_a=True), target - target_mean)
+    coefficients = np.asarray(x.T @ dual) - means[:, None] * dual.sum(axis=0)
+    intercepts = target_mean - means @ coefficients
+    return {float(weight): RewardAtWeight(coefficients, intercepts, float(weight)) for weight in weights}
 
 
 @dataclass
@@ -126,7 +157,7 @@ def fit_heads(train, validation, yt, yv, config):
 
     grid_spec = config["lambda_log_grid"]
     weights = [0.0, *np.logspace(grid_spec["start"], grid_spec["stop"], grid_spec["count"])]
-    rewards = {float(weight): ridge(x, em - weight * steps, 1.0) for weight in weights}
+    rewards = fit_reward_grid(x, em, steps, weights)
     metadata = {
         "classifier_C": grid[cls_index], "em_C": grid[em_index], "cost_alpha": grid[c_index],
         "f1_alpha": grid[f1_index], "temperature": temperature,
