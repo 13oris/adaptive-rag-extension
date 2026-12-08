@@ -22,3 +22,6 @@ __pycache__/
 /.venv-local-m3/
 /.cache-local-m3/
 /results/local_m3/reproduced/
+
+# Phase 2 reruns stay separate from the recorded live smoke evidence.
+/results/phase2/reproduced/

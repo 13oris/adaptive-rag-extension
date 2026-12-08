@@ -1,0 +1,409 @@
+{
+  "checked_at": "2026-12-08T12:12:56.295+00:00",
+  "index_count_each": 139416,
+  "versions": [
+    "7.10.2",
+    "8.19.9"
+  ],
+  "lucene_versions": [
+    "8.7.0",
+    "9.12.2"
+  ],
+  "english_analyzer_tokens": [
+    [
+      "runner",
+      "were",
+      "run",
+      "through",
+      "england",
+      "forest"
+    ],
+    [
+      "runner",
+      "were",
+      "run",
+      "through",
+      "england",
+      "forest"
+    ]
+  ],
+  "same_ordered_results": 11,
+  "comparisons": [
+    {
+      "query": "the acronym of the organization Danish Football Union part of stand for?",
+      "top_k": 15,
+      "same_ordered_ids": false,
+      "common_ids": 15,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "46hCWR7UpiKEgviZfhyamCXB4fWkHeyn",
+        "4D3QRLB9ygCziheiN4sppipwdMRGYLdU",
+        "TtVToL1DWrGasb4FDDX5yhfpF62XVojN",
+        "5otWdm2bRJ7gAyZZpr3EFR9wRHsdpuDr",
+        "4rmMkfeQR4H4bN8wuis3ceEV4UnXcUXd",
+        "481pjVRyH5ctaW9fDvCf6Uofuxk1x137",
+        "2NakJzqoLa1gxSitFFBA2SgC93UHsgH3",
+        "2SyDdMhW4aaynQDNJmP77BngBnpkPX4D",
+        "3ZQGY9xrZD1gWWJxJp5eikqR5bbam7M2",
+        "22c3AVErfbvm4ZAkuZpBFuAnfLhJuroy",
+        "335gNiTuTApEKoc7qfWU1AUes31DbdKN",
+        "2unNCLuwuKTQNeji3Nc3Ye5tPQ3NBwjX",
+        "3dgkSrii2jg2zbQeMXg4T7pocqpaVby4",
+        "3rQYx1WDjLJzxRQGYU82Z6S2sg36hxmA",
+        "5g2rzYJcgZA4vLSqUaBGVBVEMnWiq3YM"
+      ],
+      "ids_8": [
+        "TtVToL1DWrGasb4FDDX5yhfpF62XVojN",
+        "4D3QRLB9ygCziheiN4sppipwdMRGYLdU",
+        "46hCWR7UpiKEgviZfhyamCXB4fWkHeyn",
+        "5otWdm2bRJ7gAyZZpr3EFR9wRHsdpuDr",
+        "4rmMkfeQR4H4bN8wuis3ceEV4UnXcUXd",
+        "481pjVRyH5ctaW9fDvCf6Uofuxk1x137",
+        "2NakJzqoLa1gxSitFFBA2SgC93UHsgH3",
+        "2SyDdMhW4aaynQDNJmP77BngBnpkPX4D",
+        "3ZQGY9xrZD1gWWJxJp5eikqR5bbam7M2",
+        "22c3AVErfbvm4ZAkuZpBFuAnfLhJuroy",
+        "335gNiTuTApEKoc7qfWU1AUes31DbdKN",
+        "2unNCLuwuKTQNeji3Nc3Ye5tPQ3NBwjX",
+        "3dgkSrii2jg2zbQeMXg4T7pocqpaVby4",
+        "3rQYx1WDjLJzxRQGYU82Z6S2sg36hxmA",
+        "5g2rzYJcgZA4vLSqUaBGVBVEMnWiq3YM"
+      ]
+    },
+    {
+      "query": "the birthplace of the man the voice of Stan on the series that includes the episode The Hobbit?",
+      "top_k": 15,
+      "same_ordered_ids": true,
+      "common_ids": 15,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "FJREL4Ub6CUSSAy8cBkwHK8AAn1NNH9f",
+        "5yJPdp6Azbu7FrkZBuvtZNooPZ4XB55e",
+        "2ZGdwWQjhdeCvYr5tgkeYydjjpCCLccx",
+        "48K3ymgzSYyUQJiTcXsiynjFGn4ajCAi",
+        "5u3rtTqia1RGooTGKawbitHCAc8XfMCo",
+        "ob6PCw7Kf9mzMnX3bsaYmFCmwYtepTNs",
+        "3H5Rhfq1jUE3rY1cEtZGt4s4X2waDgRz",
+        "nSvrHprGXNwnMsoSxCEZ9N3RhnGpP2kD",
+        "2Gi8EShemGaxYZhcgPJi4GpMMP18Sfh1",
+        "8C4GYKxRxW151xiFwWEq1V1ZJ5HGrazT",
+        "Zo4dfJqPiXPxzDD3U8Fd22bvpbhrtzJy",
+        "4HRv34uenvSPMu5G3iNRAEQKqnnRfskz",
+        "2r2CkjUABMWMYSknwP9jpZTrDZawvHEC",
+        "4EAegFZRYnyiNpFXakXkPTk7LSHQYkns",
+        "5hBdkzmMWUbPCgXGY8neydiW3fp9881q"
+      ],
+      "ids_8": [
+        "FJREL4Ub6CUSSAy8cBkwHK8AAn1NNH9f",
+        "5yJPdp6Azbu7FrkZBuvtZNooPZ4XB55e",
+        "2ZGdwWQjhdeCvYr5tgkeYydjjpCCLccx",
+        "48K3ymgzSYyUQJiTcXsiynjFGn4ajCAi",
+        "5u3rtTqia1RGooTGKawbitHCAc8XfMCo",
+        "ob6PCw7Kf9mzMnX3bsaYmFCmwYtepTNs",
+        "3H5Rhfq1jUE3rY1cEtZGt4s4X2waDgRz",
+        "nSvrHprGXNwnMsoSxCEZ9N3RhnGpP2kD",
+        "2Gi8EShemGaxYZhcgPJi4GpMMP18Sfh1",
+        "8C4GYKxRxW151xiFwWEq1V1ZJ5HGrazT",
+        "Zo4dfJqPiXPxzDD3U8Fd22bvpbhrtzJy",
+        "4HRv34uenvSPMu5G3iNRAEQKqnnRfskz",
+        "2r2CkjUABMWMYSknwP9jpZTrDZawvHEC",
+        "4EAegFZRYnyiNpFXakXkPTk7LSHQYkns",
+        "5hBdkzmMWUbPCgXGY8neydiW3fp9881q"
+      ]
+    },
+    {
+      "query": "the seat of the county sharing a border with the county Don Werner was born?",
+      "top_k": 15,
+      "same_ordered_ids": true,
+      "common_ids": 15,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "3F3zSunDvi8nvnRFpJuEGGsULBdhdHws",
+        "4LePvURfwcdDUrdMHhGPA3nhGK4cFv7F",
+        "CyHAkXSqBbSQMQQPfEVWTBJh545KUVoK",
+        "pSDM9YZNTVLe6VJqQav7SEEHfddJA1fc",
+        "366jgsN6Ywd1iHmDYH4NQXvF5Q8Tcsnz",
+        "4CUe4qRVHQvsupFdDzhvyXHuoETouokH",
+        "35YrhweL3n9Af7DFFyVgAuGhwPepcrXb",
+        "2qRLBmVBzPeer24jw1q9CHM5iLdq2W3y",
+        "ZfGUNSJ8hesQtaZJY4Z2eq3Yhd4Eu3Jy",
+        "2Dt5GiLZbUmZqGUcvWS2wtskh93SEBMr",
+        "3eowbzHTs4LTDovx34xemDMBxfcj7a2e",
+        "2LvDccAyVFWBkYG9A35RWPbfsoe4UnmQ",
+        "4t7JWRViTdwxc6STUiEBFyKB2mkraUxM",
+        "3pqaEr4RC8hSx1sLL7A6eGuZMAQMndtK",
+        "253P3jbjPG6PzzHtx3Xaepfrf59zHRvk"
+      ],
+      "ids_8": [
+        "3F3zSunDvi8nvnRFpJuEGGsULBdhdHws",
+        "4LePvURfwcdDUrdMHhGPA3nhGK4cFv7F",
+        "CyHAkXSqBbSQMQQPfEVWTBJh545KUVoK",
+        "pSDM9YZNTVLe6VJqQav7SEEHfddJA1fc",
+        "366jgsN6Ywd1iHmDYH4NQXvF5Q8Tcsnz",
+        "4CUe4qRVHQvsupFdDzhvyXHuoETouokH",
+        "35YrhweL3n9Af7DFFyVgAuGhwPepcrXb",
+        "2qRLBmVBzPeer24jw1q9CHM5iLdq2W3y",
+        "ZfGUNSJ8hesQtaZJY4Z2eq3Yhd4Eu3Jy",
+        "2Dt5GiLZbUmZqGUcvWS2wtskh93SEBMr",
+        "3eowbzHTs4LTDovx34xemDMBxfcj7a2e",
+        "2LvDccAyVFWBkYG9A35RWPbfsoe4UnmQ",
+        "4t7JWRViTdwxc6STUiEBFyKB2mkraUxM",
+        "3pqaEr4RC8hSx1sLL7A6eGuZMAQMndtK",
+        "253P3jbjPG6PzzHtx3Xaepfrf59zHRvk"
+      ]
+    },
+    {
+      "query": "the acronym of the organization Danish Football Union part of stand for?",
+      "top_k": 6,
+      "same_ordered_ids": false,
+      "common_ids": 6,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "46hCWR7UpiKEgviZfhyamCXB4fWkHeyn",
+        "4D3QRLB9ygCziheiN4sppipwdMRGYLdU",
+        "TtVToL1DWrGasb4FDDX5yhfpF62XVojN",
+        "5otWdm2bRJ7gAyZZpr3EFR9wRHsdpuDr",
+        "4rmMkfeQR4H4bN8wuis3ceEV4UnXcUXd",
+        "481pjVRyH5ctaW9fDvCf6Uofuxk1x137"
+      ],
+      "ids_8": [
+        "TtVToL1DWrGasb4FDDX5yhfpF62XVojN",
+        "4D3QRLB9ygCziheiN4sppipwdMRGYLdU",
+        "46hCWR7UpiKEgviZfhyamCXB4fWkHeyn",
+        "5otWdm2bRJ7gAyZZpr3EFR9wRHsdpuDr",
+        "4rmMkfeQR4H4bN8wuis3ceEV4UnXcUXd",
+        "481pjVRyH5ctaW9fDvCf6Uofuxk1x137"
+      ]
+    },
+    {
+      "query": "The Danish Football Association an association of football clubs in Denmark.",
+      "top_k": 6,
+      "same_ordered_ids": true,
+      "common_ids": 6,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "3F7F1b83th9NEP7cZSCiB3Fvghw8HzGk",
+        "4ysrpo9vTiNyezeJJH9qfwDqiCcdtyth",
+        "3DhKVZE1pr74c35RTXVKSSiEGsqsuj5D",
+        "44uqefD82R9XxKi7uAZph54qUHmZPnz6",
+        "2TZrSUReQauZx9uA5ssH9PPxKNHHMWT1",
+        "4GGCErRGwRQoL6hqYiAdR1Utshzs6mqw"
+      ],
+      "ids_8": [
+        "3F7F1b83th9NEP7cZSCiB3Fvghw8HzGk",
+        "4ysrpo9vTiNyezeJJH9qfwDqiCcdtyth",
+        "3DhKVZE1pr74c35RTXVKSSiEGsqsuj5D",
+        "44uqefD82R9XxKi7uAZph54qUHmZPnz6",
+        "2TZrSUReQauZx9uA5ssH9PPxKNHHMWT1",
+        "4GGCErRGwRQoL6hqYiAdR1Utshzs6mqw"
+      ]
+    },
+    {
+      "query": "The Danish Football Association part of the Danish Football Union.",
+      "top_k": 6,
+      "same_ordered_ids": false,
+      "common_ids": 6,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "46hCWR7UpiKEgviZfhyamCXB4fWkHeyn",
+        "4D3QRLB9ygCziheiN4sppipwdMRGYLdU",
+        "TtVToL1DWrGasb4FDDX5yhfpF62XVojN",
+        "3F7F1b83th9NEP7cZSCiB3Fvghw8HzGk",
+        "4GGCErRGwRQoL6hqYiAdR1Utshzs6mqw",
+        "2NakJzqoLa1gxSitFFBA2SgC93UHsgH3"
+      ],
+      "ids_8": [
+        "TtVToL1DWrGasb4FDDX5yhfpF62XVojN",
+        "4D3QRLB9ygCziheiN4sppipwdMRGYLdU",
+        "46hCWR7UpiKEgviZfhyamCXB4fWkHeyn",
+        "3F7F1b83th9NEP7cZSCiB3Fvghw8HzGk",
+        "4GGCErRGwRQoL6hqYiAdR1Utshzs6mqw",
+        "2NakJzqoLa1gxSitFFBA2SgC93UHsgH3"
+      ]
+    },
+    {
+      "query": "The Danish Football Union an association of football clubs in Denmark.",
+      "top_k": 6,
+      "same_ordered_ids": true,
+      "common_ids": 6,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "5NVJEXHH6oLbzFUUxYJgWXuyENTg6jrL",
+        "3F7F1b83th9NEP7cZSCiB3Fvghw8HzGk",
+        "4GGCErRGwRQoL6hqYiAdR1Utshzs6mqw",
+        "6GkKwsiXCz78j3yP6dneQ1UNUepZPmit",
+        "4ysrpo9vTiNyezeJJH9qfwDqiCcdtyth",
+        "2RbXg7F7avhkJpw73HSGve7W4w9MRW2X"
+      ],
+      "ids_8": [
+        "5NVJEXHH6oLbzFUUxYJgWXuyENTg6jrL",
+        "3F7F1b83th9NEP7cZSCiB3Fvghw8HzGk",
+        "4GGCErRGwRQoL6hqYiAdR1Utshzs6mqw",
+        "6GkKwsiXCz78j3yP6dneQ1UNUepZPmit",
+        "4ysrpo9vTiNyezeJJH9qfwDqiCcdtyth",
+        "2RbXg7F7avhkJpw73HSGve7W4w9MRW2X"
+      ]
+    },
+    {
+      "query": "the birthplace of the man the voice of Stan on the series that includes the episode The Hobbit?",
+      "top_k": 6,
+      "same_ordered_ids": true,
+      "common_ids": 6,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "FJREL4Ub6CUSSAy8cBkwHK8AAn1NNH9f",
+        "5yJPdp6Azbu7FrkZBuvtZNooPZ4XB55e",
+        "2ZGdwWQjhdeCvYr5tgkeYydjjpCCLccx",
+        "48K3ymgzSYyUQJiTcXsiynjFGn4ajCAi",
+        "5u3rtTqia1RGooTGKawbitHCAc8XfMCo",
+        "ob6PCw7Kf9mzMnX3bsaYmFCmwYtepTNs"
+      ],
+      "ids_8": [
+        "FJREL4Ub6CUSSAy8cBkwHK8AAn1NNH9f",
+        "5yJPdp6Azbu7FrkZBuvtZNooPZ4XB55e",
+        "2ZGdwWQjhdeCvYr5tgkeYydjjpCCLccx",
+        "48K3ymgzSYyUQJiTcXsiynjFGn4ajCAi",
+        "5u3rtTqia1RGooTGKawbitHCAc8XfMCo",
+        "ob6PCw7Kf9mzMnX3bsaYmFCmwYtepTNs"
+      ]
+    },
+    {
+      "query": "Noah Emmerich the voice of Stan Beeman.",
+      "top_k": 6,
+      "same_ordered_ids": true,
+      "common_ids": 6,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "5u3rtTqia1RGooTGKawbitHCAc8XfMCo",
+        "iLYreywCkGevCJMyutEJt8xD25a2iEaQ",
+        "4NXDF5dJM2BDv91EsNUXekJyrYFUvdqS",
+        "5k3GX7Pktte8GzSRRpiV2VU3MkutQNrd",
+        "2BkSNRvrz9AK2fFA7f3PfN8ysd5aywHs",
+        "3muWkuqaFFb8yaBQJtgjfEEcQwt4DtDh"
+      ],
+      "ids_8": [
+        "5u3rtTqia1RGooTGKawbitHCAc8XfMCo",
+        "iLYreywCkGevCJMyutEJt8xD25a2iEaQ",
+        "4NXDF5dJM2BDv91EsNUXekJyrYFUvdqS",
+        "5k3GX7Pktte8GzSRRpiV2VU3MkutQNrd",
+        "2BkSNRvrz9AK2fFA7f3PfN8ysd5aywHs",
+        "3muWkuqaFFb8yaBQJtgjfEEcQwt4DtDh"
+      ]
+    },
+    {
+      "query": "Noah Emmerich was born in Sedan, in the north of France.",
+      "top_k": 6,
+      "same_ordered_ids": true,
+      "common_ids": 6,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "2BkSNRvrz9AK2fFA7f3PfN8ysd5aywHs",
+        "4GE4o4uoeErN5y52uWpAJpNT49kjQLPz",
+        "5k3GX7Pktte8GzSRRpiV2VU3MkutQNrd",
+        "2v8gywCmMxfHu3WTtB7jEvcBkQxvzc5v",
+        "iLYreywCkGevCJMyutEJt8xD25a2iEaQ",
+        "3muWkuqaFFb8yaBQJtgjfEEcQwt4DtDh"
+      ],
+      "ids_8": [
+        "2BkSNRvrz9AK2fFA7f3PfN8ysd5aywHs",
+        "4GE4o4uoeErN5y52uWpAJpNT49kjQLPz",
+        "5k3GX7Pktte8GzSRRpiV2VU3MkutQNrd",
+        "2v8gywCmMxfHu3WTtB7jEvcBkQxvzc5v",
+        "iLYreywCkGevCJMyutEJt8xD25a2iEaQ",
+        "3muWkuqaFFb8yaBQJtgjfEEcQwt4DtDh"
+      ]
+    },
+    {
+      "query": "Sedan in the north of France.",
+      "top_k": 6,
+      "same_ordered_ids": true,
+      "common_ids": 6,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "4GE4o4uoeErN5y52uWpAJpNT49kjQLPz",
+        "3bdWqtLjZe2zZksvEegQTxvrh1usSwDG",
+        "5rVJZrNtgLnwudBW2qwz5cPYj9zd1PhQ",
+        "4v15gAxFUwEysmHnyvK65xeazkNQWCdS",
+        "64BEPKXAyCB7kT1agLT59v7YFcnaJn63",
+        "4vcwXqdJGBdMMXqy2eHwdGBZuYysJZ5W"
+      ],
+      "ids_8": [
+        "4GE4o4uoeErN5y52uWpAJpNT49kjQLPz",
+        "3bdWqtLjZe2zZksvEegQTxvrh1usSwDG",
+        "5rVJZrNtgLnwudBW2qwz5cPYj9zd1PhQ",
+        "4v15gAxFUwEysmHnyvK65xeazkNQWCdS",
+        "64BEPKXAyCB7kT1agLT59v7YFcnaJn63",
+        "4vcwXqdJGBdMMXqy2eHwdGBZuYysJZ5W"
+      ]
+    },
+    {
+      "query": "the seat of the county sharing a border with the county Don Werner was born?",
+      "top_k": 6,
+      "same_ordered_ids": true,
+      "common_ids": 6,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "3F3zSunDvi8nvnRFpJuEGGsULBdhdHws",
+        "4LePvURfwcdDUrdMHhGPA3nhGK4cFv7F",
+        "CyHAkXSqBbSQMQQPfEVWTBJh545KUVoK",
+        "pSDM9YZNTVLe6VJqQav7SEEHfddJA1fc",
+        "366jgsN6Ywd1iHmDYH4NQXvF5Q8Tcsnz",
+        "4CUe4qRVHQvsupFdDzhvyXHuoETouokH"
+      ],
+      "ids_8": [
+        "3F3zSunDvi8nvnRFpJuEGGsULBdhdHws",
+        "4LePvURfwcdDUrdMHhGPA3nhGK4cFv7F",
+        "CyHAkXSqBbSQMQQPfEVWTBJh545KUVoK",
+        "pSDM9YZNTVLe6VJqQav7SEEHfddJA1fc",
+        "366jgsN6Ywd1iHmDYH4NQXvF5Q8Tcsnz",
+        "4CUe4qRVHQvsupFdDzhvyXHuoETouokH"
+      ]
+    },
+    {
+      "query": "Appleton the county seat of the county sharing a border with the county Don Werner was born.",
+      "top_k": 6,
+      "same_ordered_ids": true,
+      "common_ids": 6,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "3F3zSunDvi8nvnRFpJuEGGsULBdhdHws",
+        "CyHAkXSqBbSQMQQPfEVWTBJh545KUVoK",
+        "4LePvURfwcdDUrdMHhGPA3nhGK4cFv7F",
+        "pSDM9YZNTVLe6VJqQav7SEEHfddJA1fc",
+        "366jgsN6Ywd1iHmDYH4NQXvF5Q8Tcsnz",
+        "4CUe4qRVHQvsupFdDzhvyXHuoETouokH"
+      ],
+      "ids_8": [
+        "3F3zSunDvi8nvnRFpJuEGGsULBdhdHws",
+        "CyHAkXSqBbSQMQQPfEVWTBJh545KUVoK",
+        "4LePvURfwcdDUrdMHhGPA3nhGK4cFv7F",
+        "pSDM9YZNTVLe6VJqQav7SEEHfddJA1fc",
+        "366jgsN6Ywd1iHmDYH4NQXvF5Q8Tcsnz",
+        "4CUe4qRVHQvsupFdDzhvyXHuoETouokH"
+      ]
+    },
+    {
+      "query": "Don Werner was born in Appleton, Wisconsin.",
+      "top_k": 6,
+      "same_ordered_ids": true,
+      "common_ids": 6,
+      "max_common_score_delta": 0.0,
+      "ids_7": [
+        "4LePvURfwcdDUrdMHhGPA3nhGK4cFv7F",
+        "54Yc9oc8SBesZBioRbe5CCTc1dKGfe3J",
+        "5dLvq5v4Xr3CCqWLU9gdiaGFGn9uQcDZ",
+        "4bk5jDTacWU4htL6XpxdPNsPh86fz37m",
+        "BJYFm6XRfmy9fX3wi6WAm7PkjKgVPjSA",
+        "36t775usvg7LTrakYkk754ouKwMTCFio"
+      ],
+      "ids_8": [
+        "4LePvURfwcdDUrdMHhGPA3nhGK4cFv7F",
+        "54Yc9oc8SBesZBioRbe5CCTc1dKGfe3J",
+        "5dLvq5v4Xr3CCqWLU9gdiaGFGn9uQcDZ",
+        "4bk5jDTacWU4htL6XpxdPNsPh86fz37m",
+        "BJYFm6XRfmy9fX3wi6WAm7PkjKgVPjSA",
+        "36t775usvg7LTrakYkk754ouKwMTCFio"
+      ]
+    }
+  ]
+}

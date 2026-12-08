@@ -1,0 +1,315 @@
+{
+  "started_at": "2026-12-08T11:50:35.116+00:00",
+  "upstream": "0c88670af8707667eb5c1163151bb5ce61b14acb",
+  "generator": [
+    "google/flan-t5-xl",
+    "7d6315df2c2fb742f0f5b556879d730926ca9001"
+  ],
+  "dataset_provenance": {
+    "checked_at": "2026-12-08T11:49:02.745+00:00",
+    "upstream": "0c88670af8707667eb5c1163151bb5ce61b14acb",
+    "source": "https://drive.usercontent.google.com/download?id=1tGdADlNjWFaHLeZZGShh2IRcpO6Lv24h&export=download&confirm=t",
+    "archive_sha256": "98f839bf2fd5319f5c688aed77901a6d5c30b3b9f9f691ab9a8ecafb045ee0cd",
+    "raw_file_sha256": {
+      "musique_ans_v1.0_train.jsonl": "83a75b1e11e4e9bb8f8308e72ac40ca617ae4431b3a0d955b61cab259248490a",
+      "musique_ans_v1.0_dev.jsonl": "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b",
+      "musique_ans_v1.0_test.jsonl": "92ee3067957b8ebce885baa71156a7c0c29f3bc72cca04510aef506911dd768f",
+      "musique_full_v1.0_train.jsonl": "b1cd998f7e0e2838d6fda024e4ad1eb0e7fc3edefdadb0bd9b5b10b0907f2034",
+      "musique_full_v1.0_dev.jsonl": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a",
+      "musique_full_v1.0_test.jsonl": "01d7b0f752bdc1fc98856d605560e021a89be903baeb9daff11adeb7fac61328"
+    },
+    "official_qa_archive_sha256": "6482d1c567f7a9f169e96f01c1c5c85328026c8c8c88f2116f48482c2a1c7db9",
+    "official_subsets": {
+      "test": {
+        "count": 500,
+        "sha256": "380b4c567a9d8168e0be36e9ccd12953c285edfb77dd2fd0ecef64b6f8e7da31"
+      },
+      "dev": {
+        "count": 500,
+        "sha256": "c0882446cd534f6e19a98c54628f618d0dff1a80fdcd4bd10efb365b3e9ce54b"
+      }
+    },
+    "audit": {
+      "counts": {
+        "ans": {
+          "train": {
+            "rows": 19938,
+            "duplicate_ids": 0
+          },
+          "dev": {
+            "rows": 2417,
+            "duplicate_ids": 0
+          },
+          "test": {
+            "rows": 2459,
+            "duplicate_ids": 0
+          }
+        },
+        "full": {
+          "train": {
+            "rows": 39876,
+            "duplicate_ids": 19938
+          },
+          "dev": {
+            "rows": 4834,
+            "duplicate_ids": 2417
+          },
+          "test": {
+            "rows": 4918,
+            "duplicate_ids": 2459
+          }
+        }
+      },
+      "cross_split_overlap": {
+        "train_dev": {
+          "qid": 0,
+          "normalized_question": 0
+        },
+        "train_test": {
+          "qid": 0,
+          "normalized_question": 0
+        },
+        "dev_test": {
+          "qid": 0,
+          "normalized_question": 2
+        }
+      },
+      "released_raw_source": "musique_ans_v1.0_dev",
+      "released_train_overlap": 0,
+      "released_dev_test_qid_overlap": 0,
+      "released_dev_test_question_overlap": 0,
+      "released_test_raw_test_qid_overlap": 0,
+      "official_test_prompt_qid_overlap": 0,
+      "official_test_prompt_question_overlap": 0,
+      "released_raw_dev_mismatches": 0,
+      "released_gold_verifiable_in_raw_dev": 1000
+    },
+    "preprocessed_train_dev": {
+      "train": 19938,
+      "dev": 2417
+    },
+    "index": {
+      "elasticsearch": "8.19.9",
+      "lucene": "9.12.2",
+      "count": 139416,
+      "primary_shards": "1",
+      "replicas": "1",
+      "primary_store_bytes": 84528003,
+      "english_analysis_probe": [
+        "runner",
+        "were",
+        "run",
+        "through",
+        "england",
+        "forest"
+      ],
+      "mapping": {
+        "_meta": {
+          "archive_sha256": "98f839bf2fd5319f5c688aed77901a6d5c30b3b9f9f691ab9a8ecafb045ee0cd",
+          "upstream": "0c88670af8707667eb5c1163151bb5ce61b14acb"
+        },
+        "properties": {
+          "is_abstract": {
+            "type": "boolean"
+          },
+          "paragraph_index": {
+            "type": "integer"
+          },
+          "paragraph_text": {
+            "type": "text",
+            "analyzer": "english"
+          },
+          "title": {
+            "type": "text",
+            "analyzer": "english"
+          },
+          "url": {
+            "type": "text",
+            "analyzer": "english"
+          }
+        }
+      }
+    }
+  },
+  "selected_qids": [
+    "2hop__511176_22458",
+    "3hop1__454441_55349_651302",
+    "4hop1__668178_765799_282674_759393"
+  ],
+  "selection": "first official test row from each hop count in 2 / 3 / 4 order",
+  "prompt_set": 1,
+  "prompt_budget": 6000,
+  "retriever": {
+    "service": "phase2-music-bm25",
+    "model": "BM25",
+    "elasticsearch": "8.19.9",
+    "lucene": "9.12.2"
+  },
+  "llm": {
+    "model_name": "flan-t5-xl",
+    "device": "mps:0",
+    "cpu_fallback": "disabled",
+    "input_token_limit": 6000,
+    "load": {
+      "tokenizer_load_s": 0.10027491702931002,
+      "model_load_s": 50.159257791994605,
+      "parameter_devices": [
+        "mps:0"
+      ],
+      "parameter_dtypes": [
+        "torch.float16",
+        "torch.float32"
+      ],
+      "parameter_counts_by_dtype": {
+        "torch.float16": 2346440704,
+        "torch.float32": 503316480
+      },
+      "parameter_count": 2849757184,
+      "status": "loaded",
+      "after_load": {
+        "rss_bytes": 61784064,
+        "peak_rss_bytes": 375341056,
+        "mps_live_bytes": 6706147328,
+        "mps_driver_bytes": 7657177088,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 3917692928,
+          "memory_pressure_free_percent": 30,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 30%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 8192.00M  used = 6994.00M  free = 1198.00M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 7333740544
+        }
+      }
+    }
+  },
+  "warmup": [
+    {
+      "kind": "retrieval",
+      "query": "Atlantic Ocean coastal towns",
+      "request": {
+        "query_text": "Atlantic Ocean coastal towns",
+        "retrieval_method": "retrieve_from_elasticsearch",
+        "corpus_name": "musique",
+        "document_type": "title_paragraph_text",
+        "max_hits_count": 3
+      },
+      "documents": [
+        {
+          "id": "4ohwktVBLc2FBfLBwofNDujDWCwchZWc",
+          "title": "Atlantic hurricane",
+          "score": 25.309198,
+          "paragraph_sha256": "24d52f9a509c3192fcc0f4502f30ec15d5b57a2129d812b0736ee09af2299e5d"
+        },
+        {
+          "id": "3xAVBxRkpmuR1YR32LP5LrjaAEi7xP8U",
+          "title": "Opening of the North Atlantic Ocean",
+          "score": 25.054256,
+          "paragraph_sha256": "0b1aa7eebee25aea81962a7a6a0cc3ed38a366abf751047403d77cef6fd62c99"
+        },
+        {
+          "id": "7g2W5dQoBnUacQtymicjLk7zSL1D5cXq",
+          "title": "Atlantic City, New Jersey",
+          "score": 24.131542,
+          "paragraph_sha256": "4b73ae20d8ca9cfa5a3f412f79953882be75a60d79b8441bfca5e43098d82d30"
+        }
+      ],
+      "service_s": 0.1446920830057934,
+      "wall_s": 0.15416575002018362
+    },
+    {
+      "kind": "generation",
+      "prompt_sha256": "115049a298532be2f181edb03f766770c0db84c22aff39003fec340deaec7545",
+      "request": {
+        "max_length": 8
+      },
+      "service_s": 1.3217789999907836,
+      "wall_s": 1.4062030839850195,
+      "generated_texts": [
+        "paris"
+      ],
+      "generated_num_tokens": [
+        4
+      ],
+      "run_time_in_seconds": 1.3217789999907836,
+      "model_name": "flan-t5-xl",
+      "input_tokens": 8,
+      "output_tokens": 3,
+      "ended_with_eos": true,
+      "device": "mps:0",
+      "cpu_fallback": "disabled",
+      "memory_before": {
+        "rss_bytes": 81215488,
+        "peak_rss_bytes": 375341056,
+        "mps_live_bytes": 6706155776,
+        "mps_driver_bytes": 7657177088,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 7679344640,
+          "memory_pressure_free_percent": 77,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 77%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 8192.00M  used = 6818.00M  free = 1374.00M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 7149191168
+        }
+      },
+      "sampled_peak_memory": {
+        "rss_bytes": 226361344,
+        "peak_rss_bytes": 375341056,
+        "mps_live_bytes": 6709991168,
+        "mps_driver_bytes": 7677050880,
+        "mps_recommended_max_bytes": 12713115648
+      },
+      "memory_after": {
+        "rss_bytes": 229687296,
+        "peak_rss_bytes": 375341056,
+        "mps_live_bytes": 6709797888,
+        "mps_driver_bytes": 7677034496,
+        "mps_recommended_max_bytes": 12713115648,
+        "host": {
+          "ram_total_bytes": 17179869184,
+          "ram_available_bytes": 3306930176,
+          "memory_pressure_free_percent": 31,
+          "memory_pressure_command": {
+            "exit_code": 0,
+            "stdout": "The system has 17179869184 (1048576 pages with a page size of 16384).\nSystem-wide memory free percentage: 31%",
+            "stderr": ""
+          },
+          "swap_command": {
+            "exit_code": 0,
+            "stdout": "total = 8192.00M  used = 6786.00M  free = 1406.00M  (encrypted)",
+            "stderr": ""
+          },
+          "swap_used_bytes": 7115636736
+        }
+      }
+    }
+  ],
+  "finished_at": "2026-12-08T11:53:14.895+00:00",
+  "completed_rows": 9,
+  "passed_rows": 3,
+  "distinct_ircot_rows": 0,
+  "attempt_outcome": {
+    "intervention": "Stopped owned LLM process during the first B generation after swap pressure increased; remaining B/C transport checks could not complete",
+    "swap_used_mib_at_stop": 16243.38,
+    "memory_pressure_level_at_stop": 2,
+    "memory_pressure_free_percent_at_stop": 25,
+    "error_redaction": "Removed query strings and empty-response scores from failed rows."
+  }
+}
