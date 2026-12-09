@@ -1,0 +1,39 @@
+{
+  "result": {
+    "fixed_A": {
+      "rows": 10,
+      "successful": 10,
+      "total_s": 23.31076700106496,
+      "median_s": 2.2044685629953165
+    },
+    "fixed_B": {
+      "rows": 10,
+      "successful": 10,
+      "total_s": 930.6663317090715,
+      "median_s": 92.99236279103206
+    },
+    "fixed_C": {
+      "rows": 10,
+      "successful": 10,
+      "total_s": 4775.9648260020185,
+      "median_s": 473.5864278334775
+    },
+    "live_argmax": {
+      "rows": 10,
+      "successful": 5,
+      "total_s": 458.366948000039,
+      "median_s": 42.62483558349777
+    }
+  },
+  "post_question_pressure_levels": [
+    1,
+    2
+  ],
+  "post_question_thermal_states": [
+    0
+  ],
+  "maximum_post_question_swap_bytes": 8309899264,
+  "maximum_sampled_driver_bytes": 11344445440,
+  "estimated_remaining_inference_s": 12376.617745424388,
+  "expanded_after_pilot": false
+}

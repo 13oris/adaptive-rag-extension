@@ -1,0 +1,272 @@
+{
+  "created": "2026-12-08T23:56:25.476+00:00",
+  "seed": 13370,
+  "dataset": "MuSiQue v1.0 answerable labeled raw dev",
+  "upstream": "0c88670af8707667eb5c1163151bb5ce61b14acb",
+  "source_file": "dev.jsonl",
+  "source_sha256": "322874c95ffcff69087246eb4b4d2bc4a1f6cb1849d03d2bfa5edcf28e5d53b7",
+  "excludes": [
+    "all Phase 3 classifier splits",
+    "official Adaptive-RAG QA test rosters",
+    "Adaptive-RAG MuSiQue development 500 (used in earlier replay)",
+    "phase2/3 smoke",
+    "MuSiQue prompt set 1"
+  ],
+  "excluded_counts": {
+    "known_exact": 1004,
+    "known_or_candidate_near": 10,
+    "candidate_exact_duplicate": 3
+  },
+  "near_threshold": 0.95,
+  "eligible_by_hop": {
+    "2": 736,
+    "3": 448,
+    "4": 216
+  },
+  "development": [
+    {
+      "question_id": "2hop__354635_174222",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop2__565959_223623_162182",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop3__710473_354093_254885_76356",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__9930_21567",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__622497_160088_49779",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__638988_17130_70784_79935",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__95773_51329",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__131102_39743_24526",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop3__31333_29339_508306_70744",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__739909_807845",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__857_846_7846",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop2__797545_14670_8987_8974",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__36269_63853",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__761225_831637_91775",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__271272_508773_85832_745702",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__20268_42004",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__458916_651917_47686",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__482815_624859_355213_203322",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__363216_787353",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__273571_834494_34099",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__342858_131850_33952_34099",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__130404_59180",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__24980_42197_18397",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__152146_5274_458768_33633",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__272714_113442",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop2__222979_133099_40768",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop2__161602_474028_88460_20988",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__593866_80026",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__30885_160713_77246",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__342858_131850_33952_34053",
+      "hop_count": 4
+    }
+  ],
+  "test": [
+    {
+      "question_id": "2hop__160223_58067",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop2__132957_595371_40768",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__88342_49853_128008_87812",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__121145_561444",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__865037_214799_259594",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__625463_229349_66759_54221",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__95878_88628",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__140554_2053_52946",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__711773_508773_85832_745702",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__17455_21567",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop2__90098_79978_10557",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop3__524186_219173_548463_72134",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__75207_53316",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__17192_78396_157843",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__88342_75218_128008_89859",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__91248_84207",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop2__326964_7721_7713",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__40316_497223_15840_36002",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__525581_161450",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__239036_15840_36014",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop2__103790_14670_8987_8974",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__13986_40169",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__506062_792411_51423",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__690653_378185_282674_759393",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__852122_150107",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop2__668732_223623_162182",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__228808_49925_13759_736921",
+      "hop_count": 4
+    },
+    {
+      "question_id": "2hop__85753_64503",
+      "hop_count": 2
+    },
+    {
+      "question_id": "3hop1__106900_443779_52195",
+      "hop_count": 3
+    },
+    {
+      "question_id": "4hop1__88342_49853_128008_80286",
+      "hop_count": 4
+    }
+  ],
+  "test_evaluation": "locked; never scored in Phase 4",
+  "pilot_development_count": 10
+}

@@ -1,0 +1,5711 @@
+{
+  "fit_split": "calibration",
+  "fit_rows": 369,
+  "temperature": 1.0230688871567604,
+  "comparisons": {
+    "train": {
+      "all_six": {
+        "raw": {
+          "nll": 0.8176729933650368,
+          "multiclass_brier": 0.475450958448436,
+          "ece_15_equal_width": 0.05678226904385229,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 147,
+              "accuracy": 0.3401360544217687,
+              "mean_confidence": 0.453806015098987
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 676,
+              "accuracy": 0.4970414201183432,
+              "mean_confidence": 0.5005691594626072
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 623,
+              "accuracy": 0.608346709470305,
+              "mean_confidence": 0.5653944756016493
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 378,
+              "accuracy": 0.716931216931217,
+              "mean_confidence": 0.6333001062037453
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 286,
+              "accuracy": 0.8216783216783217,
+              "mean_confidence": 0.6987898197624233
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 225,
+              "accuracy": 0.8666666666666667,
+              "mean_confidence": 0.766334916220771
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 194,
+              "accuracy": 0.8762886597938144,
+              "mean_confidence": 0.8298176763598452
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 52,
+              "accuracy": 0.8461538461538461,
+              "mean_confidence": 0.8915237944859725
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 1,
+              "accuracy": 1.0,
+              "mean_confidence": 0.9495823979377747
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.029703947043480644,
+              "bins": [
+                {
+                  "count": 742,
+                  "observed": 0.05660377358490566,
+                  "probability": 0.0509581362685525
+                },
+                {
+                  "count": 1672,
+                  "observed": 0.12739234449760767,
+                  "probability": 0.09350123161975847
+                },
+                {
+                  "count": 157,
+                  "observed": 0.2484076433121019,
+                  "probability": 0.15093283098974045
+                },
+                {
+                  "count": 9,
+                  "observed": 0.2222222222222222,
+                  "probability": 0.2221607267856598
+                },
+                {
+                  "count": 2,
+                  "observed": 0.0,
+                  "probability": 0.26824432611465454
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.0880304895670353,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 2,
+                  "observed": 0.0,
+                  "probability": 0.12470020353794098
+                },
+                {
+                  "count": 49,
+                  "observed": 0.04081632653061224,
+                  "probability": 0.17396310063040987
+                },
+                {
+                  "count": 96,
+                  "observed": 0.052083333333333336,
+                  "probability": 0.2378373813504974
+                },
+                {
+                  "count": 187,
+                  "observed": 0.1497326203208556,
+                  "probability": 0.3044389916613778
+                },
+                {
+                  "count": 274,
+                  "observed": 0.24087591240875914,
+                  "probability": 0.3675761849340731
+                },
+                {
+                  "count": 322,
+                  "observed": 0.32608695652173914,
+                  "probability": 0.435544603914948
+                },
+                {
+                  "count": 404,
+                  "observed": 0.4381188118811881,
+                  "probability": 0.5002991484828515
+                },
+                {
+                  "count": 387,
+                  "observed": 0.5839793281653747,
+                  "probability": 0.5662975355944276
+                },
+                {
+                  "count": 252,
+                  "observed": 0.7261904761904762,
+                  "probability": 0.6343716058939223
+                },
+                {
+                  "count": 195,
+                  "observed": 0.8102564102564103,
+                  "probability": 0.6984807943686461
+                },
+                {
+                  "count": 178,
+                  "observed": 0.8651685393258427,
+                  "probability": 0.7668037963717171
+                },
+                {
+                  "count": 183,
+                  "observed": 0.8688524590163934,
+                  "probability": 0.830707512266649
+                },
+                {
+                  "count": 52,
+                  "observed": 0.8461538461538461,
+                  "probability": 0.8915237944859725
+                },
+                {
+                  "count": 1,
+                  "observed": 1.0,
+                  "probability": 0.9495823979377747
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.06228605908068297,
+              "bins": [
+                {
+                  "count": 64,
+                  "observed": 0.046875,
+                  "probability": 0.05376262581557967
+                },
+                {
+                  "count": 192,
+                  "observed": 0.041666666666666664,
+                  "probability": 0.10134141938760877
+                },
+                {
+                  "count": 214,
+                  "observed": 0.037383177570093455,
+                  "probability": 0.16793143979021322
+                },
+                {
+                  "count": 222,
+                  "observed": 0.15765765765765766,
+                  "probability": 0.2349280963341395
+                },
+                {
+                  "count": 321,
+                  "observed": 0.2398753894080997,
+                  "probability": 0.30199958462952825
+                },
+                {
+                  "count": 402,
+                  "observed": 0.35572139303482586,
+                  "probability": 0.3655745685841907
+                },
+                {
+                  "count": 361,
+                  "observed": 0.46537396121883656,
+                  "probability": 0.4315365666827997
+                },
+                {
+                  "count": 295,
+                  "observed": 0.5627118644067797,
+                  "probability": 0.49873318066031247
+                },
+                {
+                  "count": 236,
+                  "observed": 0.6483050847457628,
+                  "probability": 0.5639136102745088
+                },
+                {
+                  "count": 126,
+                  "observed": 0.6984126984126984,
+                  "probability": 0.6311571068233914
+                },
+                {
+                  "count": 91,
+                  "observed": 0.8461538461538461,
+                  "probability": 0.6994520170348031
+                },
+                {
+                  "count": 47,
+                  "observed": 0.8723404255319149,
+                  "probability": 0.76455915735123
+                },
+                {
+                  "count": 11,
+                  "observed": 1.0,
+                  "probability": 0.8150140426375649
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "temperature_scaled": {
+          "nll": 0.8181317654680711,
+          "multiclass_brier": 0.4761508981165553,
+          "ece_15_equal_width": 0.05993794383469309,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 162,
+              "accuracy": 0.35185185185185186,
+              "mean_confidence": 0.45319034443134265
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 691,
+              "accuracy": 0.49782923299565845,
+              "mean_confidence": 0.5000709289239271
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 625,
+              "accuracy": 0.616,
+              "mean_confidence": 0.5644519827893245
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 376,
+              "accuracy": 0.726063829787234,
+              "mean_confidence": 0.6331584201463907
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 282,
+              "accuracy": 0.8368794326241135,
+              "mean_confidence": 0.6987025147184709
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 225,
+              "accuracy": 0.8666666666666667,
+              "mean_confidence": 0.7668472861390546
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 179,
+              "accuracy": 0.8659217877094972,
+              "mean_confidence": 0.82895240120557
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 41,
+              "accuracy": 0.8536585365853658,
+              "mean_confidence": 0.8913894067513188
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 1,
+              "accuracy": 1.0,
+              "mean_confidence": 0.945758813873831
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.02688092333992856,
+              "bins": [
+                {
+                  "count": 654,
+                  "observed": 0.0581039755351682,
+                  "probability": 0.051576672623198434
+                },
+                {
+                  "count": 1733,
+                  "observed": 0.11944604731679169,
+                  "probability": 0.09463085647563672
+                },
+                {
+                  "count": 183,
+                  "observed": 0.2677595628415301,
+                  "probability": 0.1509926294620126
+                },
+                {
+                  "count": 10,
+                  "observed": 0.2,
+                  "probability": 0.222529847269158
+                },
+                {
+                  "count": 2,
+                  "observed": 0.0,
+                  "probability": 0.26965747520124045
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.08978235016919774,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.1235730913542516
+                },
+                {
+                  "count": 46,
+                  "observed": 0.043478260869565216,
+                  "probability": 0.17512327471478648
+                },
+                {
+                  "count": 94,
+                  "observed": 0.05319148936170213,
+                  "probability": 0.2381065840063742
+                },
+                {
+                  "count": 187,
+                  "observed": 0.1497326203208556,
+                  "probability": 0.3045557932812575
+                },
+                {
+                  "count": 280,
+                  "observed": 0.2357142857142857,
+                  "probability": 0.3675637632777907
+                },
+                {
+                  "count": 330,
+                  "observed": 0.32727272727272727,
+                  "probability": 0.43528091268776276
+                },
+                {
+                  "count": 412,
+                  "observed": 0.4441747572815534,
+                  "probability": 0.49958861418048667
+                },
+                {
+                  "count": 390,
+                  "observed": 0.5897435897435898,
+                  "probability": 0.5649744715744616
+                },
+                {
+                  "count": 256,
+                  "observed": 0.73046875,
+                  "probability": 0.6340912793682969
+                },
+                {
+                  "count": 193,
+                  "observed": 0.8341968911917098,
+                  "probability": 0.6992238459560913
+                },
+                {
+                  "count": 179,
+                  "observed": 0.8603351955307262,
+                  "probability": 0.7675382715262128
+                },
+                {
+                  "count": 172,
+                  "observed": 0.8604651162790697,
+                  "probability": 0.8295376414915833
+                },
+                {
+                  "count": 41,
+                  "observed": 0.8536585365853658,
+                  "probability": 0.8913894067513188
+                },
+                {
+                  "count": 1,
+                  "observed": 1.0,
+                  "probability": 0.945758813873831
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.06537083558719924,
+              "bins": [
+                {
+                  "count": 55,
+                  "observed": 0.05454545454545454,
+                  "probability": 0.054917580640532766
+                },
+                {
+                  "count": 188,
+                  "observed": 0.03723404255319149,
+                  "probability": 0.10135575633036614
+                },
+                {
+                  "count": 216,
+                  "observed": 0.032407407407407406,
+                  "probability": 0.16827923386423063
+                },
+                {
+                  "count": 222,
+                  "observed": 0.15765765765765766,
+                  "probability": 0.23498524753275646
+                },
+                {
+                  "count": 320,
+                  "observed": 0.24375,
+                  "probability": 0.301761720244429
+                },
+                {
+                  "count": 415,
+                  "observed": 0.3469879518072289,
+                  "probability": 0.36538808857210753
+                },
+                {
+                  "count": 370,
+                  "observed": 0.4702702702702703,
+                  "probability": 0.43168225287144923
+                },
+                {
+                  "count": 299,
+                  "observed": 0.5551839464882943,
+                  "probability": 0.49886428045107484
+                },
+                {
+                  "count": 235,
+                  "observed": 0.6595744680851063,
+                  "probability": 0.56358487374165
+                },
+                {
+                  "count": 120,
+                  "observed": 0.7166666666666667,
+                  "probability": 0.6311683204729908
+                },
+                {
+                  "count": 89,
+                  "observed": 0.8426966292134831,
+                  "probability": 0.697571987427901
+                },
+                {
+                  "count": 46,
+                  "observed": 0.8913043478260869,
+                  "probability": 0.7641584516977218
+                },
+                {
+                  "count": 7,
+                  "observed": 1.0,
+                  "probability": 0.8145722113206723
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "argmax_matches": 2582,
+        "rows": 2582
+      },
+      "musique": {
+        "raw": {
+          "nll": 0.8251966885780355,
+          "multiclass_brier": 0.5459404907362572,
+          "ece_15_equal_width": 0.07323612769444778,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 15,
+              "accuracy": 0.2,
+              "mean_confidence": 0.4592928906281789
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 155,
+              "accuracy": 0.5096774193548387,
+              "mean_confidence": 0.5006852851760003
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 130,
+              "accuracy": 0.47692307692307695,
+              "mean_confidence": 0.5641750376958113
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 52,
+              "accuracy": 0.5192307692307693,
+              "mean_confidence": 0.6280154815086951
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 16,
+              "accuracy": 0.4375,
+              "mean_confidence": 0.686970978975296
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 1,
+              "accuracy": 0.0,
+              "mean_confidence": 0.7498613595962524
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.06284488610378126,
+              "bins": [
+                {
+                  "count": 141,
+                  "observed": 0.014184397163120567,
+                  "probability": 0.0515709103527644
+                },
+                {
+                  "count": 225,
+                  "observed": 0.008888888888888889,
+                  "probability": 0.08657404800256094
+                },
+                {
+                  "count": 3,
+                  "observed": 0.0,
+                  "probability": 0.14636793732643127
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.3439463434745949,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 7,
+                  "observed": 0.14285714285714285,
+                  "probability": 0.2440094585929598
+                },
+                {
+                  "count": 27,
+                  "observed": 0.037037037037037035,
+                  "probability": 0.30900994936625165
+                },
+                {
+                  "count": 56,
+                  "observed": 0.10714285714285714,
+                  "probability": 0.37030699104070663
+                },
+                {
+                  "count": 73,
+                  "observed": 0.1095890410958904,
+                  "probability": 0.43732477418363913
+                },
+                {
+                  "count": 95,
+                  "observed": 0.15789473684210525,
+                  "probability": 0.49974598853211655
+                },
+                {
+                  "count": 73,
+                  "observed": 0.1780821917808219,
+                  "probability": 0.5656006328047138
+                },
+                {
+                  "count": 29,
+                  "observed": 0.1724137931034483,
+                  "probability": 0.6289372197512922
+                },
+                {
+                  "count": 8,
+                  "observed": 0.0,
+                  "probability": 0.6811512559652328
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.7498613595962524
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.40679122842747345,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 1.0,
+                  "probability": 0.17587444186210632
+                },
+                {
+                  "count": 13,
+                  "observed": 0.8461538461538461,
+                  "probability": 0.24969524832872245
+                },
+                {
+                  "count": 43,
+                  "observed": 0.7906976744186046,
+                  "probability": 0.30448243576426837
+                },
+                {
+                  "count": 64,
+                  "observed": 0.8125,
+                  "probability": 0.36677242210134864
+                },
+                {
+                  "count": 86,
+                  "observed": 0.8604651162790697,
+                  "probability": 0.4318813612294752
+                },
+                {
+                  "count": 74,
+                  "observed": 0.8918918918918919,
+                  "probability": 0.49662550317274556
+                },
+                {
+                  "count": 57,
+                  "observed": 0.8596491228070176,
+                  "probability": 0.5623492755387959
+                },
+                {
+                  "count": 23,
+                  "observed": 0.9565217391304348,
+                  "probability": 0.6268532898115076
+                },
+                {
+                  "count": 8,
+                  "observed": 0.875,
+                  "probability": 0.6927907019853592
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "temperature_scaled": {
+          "nll": 0.8264524592386536,
+          "multiclass_brier": 0.54531188361349,
+          "ece_15_equal_width": 0.06220811305090682,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 16,
+              "accuracy": 0.25,
+              "mean_confidence": 0.45814351338393017
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 159,
+              "accuracy": 0.4968553459119497,
+              "mean_confidence": 0.4996441805936139
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 132,
+              "accuracy": 0.48484848484848486,
+              "mean_confidence": 0.5632599840719018
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 50,
+              "accuracy": 0.5,
+              "mean_confidence": 0.6302416100332789
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 11,
+              "accuracy": 0.5454545454545454,
+              "mean_confidence": 0.6887368652674152
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 1,
+              "accuracy": 0.0,
+              "mean_confidence": 0.742568870160577
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.06567491722857811,
+              "bins": [
+                {
+                  "count": 131,
+                  "observed": 0.015267175572519083,
+                  "probability": 0.05297958835112189
+                },
+                {
+                  "count": 235,
+                  "observed": 0.00851063829787234,
+                  "probability": 0.08870348441413965
+                },
+                {
+                  "count": 3,
+                  "observed": 0.0,
+                  "probability": 0.14946651534184532
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.342196424827507,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 6,
+                  "observed": 0.16666666666666666,
+                  "probability": 0.24405362259747845
+                },
+                {
+                  "count": 27,
+                  "observed": 0.037037037037037035,
+                  "probability": 0.3088546895489525
+                },
+                {
+                  "count": 57,
+                  "observed": 0.10526315789473684,
+                  "probability": 0.3705621025584727
+                },
+                {
+                  "count": 74,
+                  "observed": 0.10810810810810811,
+                  "probability": 0.4370431144668839
+                },
+                {
+                  "count": 96,
+                  "observed": 0.15625,
+                  "probability": 0.49852966543817195
+                },
+                {
+                  "count": 75,
+                  "observed": 0.17333333333333334,
+                  "probability": 0.5642156197147441
+                },
+                {
+                  "count": 28,
+                  "observed": 0.17857142857142858,
+                  "probability": 0.6313985640233671
+                },
+                {
+                  "count": 5,
+                  "observed": 0.0,
+                  "probability": 0.6814208136151957
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.742568870160577
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.40787134205608516,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 1.0,
+                  "probability": 0.17995302643917394
+                },
+                {
+                  "count": 13,
+                  "observed": 0.8461538461538461,
+                  "probability": 0.25285588776222256
+                },
+                {
+                  "count": 42,
+                  "observed": 0.7857142857142857,
+                  "probability": 0.30595558642725956
+                },
+                {
+                  "count": 65,
+                  "observed": 0.8153846153846154,
+                  "probability": 0.36707916249632394
+                },
+                {
+                  "count": 87,
+                  "observed": 0.8620689655172413,
+                  "probability": 0.4316937129998856
+                },
+                {
+                  "count": 76,
+                  "observed": 0.868421052631579,
+                  "probability": 0.4963775449078948
+                },
+                {
+                  "count": 57,
+                  "observed": 0.8947368421052632,
+                  "probability": 0.5620025687523724
+                },
+                {
+                  "count": 22,
+                  "observed": 0.9090909090909091,
+                  "probability": 0.6287691231368033
+                },
+                {
+                  "count": 6,
+                  "observed": 1.0,
+                  "probability": 0.694833574977598
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "argmax_matches": 369,
+        "rows": 369
+      }
+    },
+    "validation": {
+      "all_six": {
+        "raw": {
+          "nll": 0.8428406063731655,
+          "multiclass_brier": 0.5008975634712838,
+          "ece_15_equal_width": 0.05113636857771936,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 20,
+              "accuracy": 0.4,
+              "mean_confidence": 0.44827345162630083
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 93,
+              "accuracy": 0.40860215053763443,
+              "mean_confidence": 0.49833336055919686
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 78,
+              "accuracy": 0.5769230769230769,
+              "mean_confidence": 0.563675100222612
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 78,
+              "accuracy": 0.6666666666666666,
+              "mean_confidence": 0.6311088731655707
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 44,
+              "accuracy": 0.7272727272727273,
+              "mean_confidence": 0.6988343880935148
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 29,
+              "accuracy": 0.896551724137931,
+              "mean_confidence": 0.7723509566537266
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 24,
+              "accuracy": 0.8333333333333334,
+              "mean_confidence": 0.8420885726809502
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 3,
+              "accuracy": 0.6666666666666666,
+              "mean_confidence": 0.8962544798851013
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.05690817177033198,
+              "bins": [
+                {
+                  "count": 115,
+                  "observed": 0.008695652173913044,
+                  "probability": 0.05269338804418626
+                },
+                {
+                  "count": 234,
+                  "observed": 0.1452991452991453,
+                  "probability": 0.09337483359198286
+                },
+                {
+                  "count": 18,
+                  "observed": 0.3333333333333333,
+                  "probability": 0.1468896981742647
+                },
+                {
+                  "count": 2,
+                  "observed": 0.0,
+                  "probability": 0.21655069291591644
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.06239291908456704,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 7,
+                  "observed": 0.0,
+                  "probability": 0.17385150917938777
+                },
+                {
+                  "count": 14,
+                  "observed": 0.21428571428571427,
+                  "probability": 0.2415680033820016
+                },
+                {
+                  "count": 27,
+                  "observed": 0.25925925925925924,
+                  "probability": 0.3034605030660276
+                },
+                {
+                  "count": 39,
+                  "observed": 0.2564102564102564,
+                  "probability": 0.36331149553641295
+                },
+                {
+                  "count": 48,
+                  "observed": 0.5,
+                  "probability": 0.4339940883219242
+                },
+                {
+                  "count": 56,
+                  "observed": 0.375,
+                  "probability": 0.4979973328965051
+                },
+                {
+                  "count": 47,
+                  "observed": 0.5957446808510638,
+                  "probability": 0.5649392351191095
+                },
+                {
+                  "count": 50,
+                  "observed": 0.64,
+                  "probability": 0.6321976709365845
+                },
+                {
+                  "count": 31,
+                  "observed": 0.6774193548387096,
+                  "probability": 0.697615183168842
+                },
+                {
+                  "count": 24,
+                  "observed": 0.875,
+                  "probability": 0.7722923308610916
+                },
+                {
+                  "count": 23,
+                  "observed": 0.8260869565217391,
+                  "probability": 0.8429377234500387
+                },
+                {
+                  "count": 3,
+                  "observed": 0.6666666666666666,
+                  "probability": 0.8962544798851013
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.04266082331901644,
+              "bins": [
+                {
+                  "count": 7,
+                  "observed": 0.14285714285714285,
+                  "probability": 0.05130152191434588
+                },
+                {
+                  "count": 28,
+                  "observed": 0.03571428571428571,
+                  "probability": 0.09660590919000762
+                },
+                {
+                  "count": 20,
+                  "observed": 0.1,
+                  "probability": 0.1757011517882347
+                },
+                {
+                  "count": 42,
+                  "observed": 0.16666666666666666,
+                  "probability": 0.23574052963938033
+                },
+                {
+                  "count": 49,
+                  "observed": 0.30612244897959184,
+                  "probability": 0.2987432218327814
+                },
+                {
+                  "count": 45,
+                  "observed": 0.35555555555555557,
+                  "probability": 0.3638617893060048
+                },
+                {
+                  "count": 62,
+                  "observed": 0.43548387096774194,
+                  "probability": 0.43021035098260446
+                },
+                {
+                  "count": 38,
+                  "observed": 0.4473684210526316,
+                  "probability": 0.498131577121584
+                },
+                {
+                  "count": 31,
+                  "observed": 0.5483870967741935,
+                  "probability": 0.5617585086053417
+                },
+                {
+                  "count": 28,
+                  "observed": 0.7142857142857143,
+                  "probability": 0.6291645914316177
+                },
+                {
+                  "count": 13,
+                  "observed": 0.8461538461538461,
+                  "probability": 0.7017417229138888
+                },
+                {
+                  "count": 5,
+                  "observed": 1.0,
+                  "probability": 0.772632360458374
+                },
+                {
+                  "count": 1,
+                  "observed": 1.0,
+                  "probability": 0.8225581049919128
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "temperature_scaled": {
+          "nll": 0.842781586041253,
+          "multiclass_brier": 0.5010515488994091,
+          "ece_15_equal_width": 0.057217307810341206,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 21,
+              "accuracy": 0.38095238095238093,
+              "mean_confidence": 0.44734155965080935
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 98,
+              "accuracy": 0.41836734693877553,
+              "mean_confidence": 0.4983472510478614
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 76,
+              "accuracy": 0.6052631578947368,
+              "mean_confidence": 0.5637130926151882
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 79,
+              "accuracy": 0.6582278481012658,
+              "mean_confidence": 0.6293570357278727
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 42,
+              "accuracy": 0.6904761904761905,
+              "mean_confidence": 0.6982999032989456
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 27,
+              "accuracy": 0.9629629629629629,
+              "mean_confidence": 0.7704034421558369
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 24,
+              "accuracy": 0.8333333333333334,
+              "mean_confidence": 0.8378093769717161
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 2,
+              "accuracy": 0.5,
+              "mean_confidence": 0.9036280201227227
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.05397981599686838,
+              "bins": [
+                {
+                  "count": 96,
+                  "observed": 0.0,
+                  "probability": 0.052787244286652095
+                },
+                {
+                  "count": 248,
+                  "observed": 0.13306451612903225,
+                  "probability": 0.09357956409728112
+                },
+                {
+                  "count": 23,
+                  "observed": 0.34782608695652173,
+                  "probability": 0.14691485800080778
+                },
+                {
+                  "count": 2,
+                  "observed": 0.0,
+                  "probability": 0.21887514073506478
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.06987372301531258,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 7,
+                  "observed": 0.0,
+                  "probability": 0.17808330196733005
+                },
+                {
+                  "count": 14,
+                  "observed": 0.21428571428571427,
+                  "probability": 0.2450392671868729
+                },
+                {
+                  "count": 27,
+                  "observed": 0.25925925925925924,
+                  "probability": 0.30568963878890504
+                },
+                {
+                  "count": 39,
+                  "observed": 0.2564102564102564,
+                  "probability": 0.36428687669394927
+                },
+                {
+                  "count": 49,
+                  "observed": 0.4897959183673469,
+                  "probability": 0.43371940689656197
+                },
+                {
+                  "count": 60,
+                  "observed": 0.4,
+                  "probability": 0.4990167675589936
+                },
+                {
+                  "count": 44,
+                  "observed": 0.6136363636363636,
+                  "probability": 0.5656552231363151
+                },
+                {
+                  "count": 52,
+                  "observed": 0.6346153846153846,
+                  "probability": 0.6303628546963224
+                },
+                {
+                  "count": 29,
+                  "observed": 0.6206896551724138,
+                  "probability": 0.6974396911997748
+                },
+                {
+                  "count": 23,
+                  "observed": 0.9565217391304348,
+                  "probability": 0.769570976635467
+                },
+                {
+                  "count": 23,
+                  "observed": 0.8260869565217391,
+                  "probability": 0.8387622184379883
+                },
+                {
+                  "count": 2,
+                  "observed": 0.5,
+                  "probability": 0.9036280201227227
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.04631461374111942,
+              "bins": [
+                {
+                  "count": 7,
+                  "observed": 0.14285714285714285,
+                  "probability": 0.054197720273952484
+                },
+                {
+                  "count": 26,
+                  "observed": 0.038461538461538464,
+                  "probability": 0.09787711421626526
+                },
+                {
+                  "count": 18,
+                  "observed": 0.05555555555555555,
+                  "probability": 0.16981122043922717
+                },
+                {
+                  "count": 42,
+                  "observed": 0.16666666666666666,
+                  "probability": 0.23270209665305336
+                },
+                {
+                  "count": 52,
+                  "observed": 0.3076923076923077,
+                  "probability": 0.29780430501306726
+                },
+                {
+                  "count": 46,
+                  "observed": 0.34782608695652173,
+                  "probability": 0.36401596491011573
+                },
+                {
+                  "count": 62,
+                  "observed": 0.43548387096774194,
+                  "probability": 0.4293340424172506
+                },
+                {
+                  "count": 39,
+                  "observed": 0.4358974358974359,
+                  "probability": 0.49660470799406115
+                },
+                {
+                  "count": 32,
+                  "observed": 0.59375,
+                  "probability": 0.5610426631486387
+                },
+                {
+                  "count": 27,
+                  "observed": 0.7037037037037037,
+                  "probability": 0.6274199028997475
+                },
+                {
+                  "count": 13,
+                  "observed": 0.8461538461538461,
+                  "probability": 0.7002188379817109
+                },
+                {
+                  "count": 4,
+                  "observed": 1.0,
+                  "probability": 0.7751901188979626
+                },
+                {
+                  "count": 1,
+                  "observed": 1.0,
+                  "probability": 0.8158940232474551
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "argmax_matches": 369,
+        "rows": 369
+      },
+      "musique": {
+        "raw": {
+          "nll": 0.8311230557668264,
+          "multiclass_brier": 0.5605897243818883,
+          "ece_15_equal_width": 0.16012877856309599,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 2,
+              "accuracy": 0.0,
+              "mean_confidence": 0.4626719504594803
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 28,
+              "accuracy": 0.39285714285714285,
+              "mean_confidence": 0.4980011795248304
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 10,
+              "accuracy": 0.4,
+              "mean_confidence": 0.5658291637897491
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 9,
+              "accuracy": 0.4444444444444444,
+              "mean_confidence": 0.6352341373761495
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 3,
+              "accuracy": 0.3333333333333333,
+              "mean_confidence": 0.6939735611279806
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.07228364974546891,
+              "bins": [
+                {
+                  "count": 25,
+                  "observed": 0.0,
+                  "probability": 0.05488702490925789
+                },
+                {
+                  "count": 26,
+                  "observed": 0.0,
+                  "probability": 0.08383434609724925
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.20688116550445557
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.3505998540383119,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.2546927034854889
+                },
+                {
+                  "count": 3,
+                  "observed": 0.3333333333333333,
+                  "probability": 0.3012228310108185
+                },
+                {
+                  "count": 6,
+                  "observed": 0.0,
+                  "probability": 0.3649996817111969
+                },
+                {
+                  "count": 13,
+                  "observed": 0.3076923076923077,
+                  "probability": 0.4360520954315479
+                },
+                {
+                  "count": 15,
+                  "observed": 0.06666666666666667,
+                  "probability": 0.49431597590446474
+                },
+                {
+                  "count": 6,
+                  "observed": 0.0,
+                  "probability": 0.5604250331719717
+                },
+                {
+                  "count": 6,
+                  "observed": 0.16666666666666666,
+                  "probability": 0.639092485109965
+                },
+                {
+                  "count": 2,
+                  "observed": 0.0,
+                  "probability": 0.7048240602016449
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.4191784532024311,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 3,
+                  "observed": 1.0,
+                  "probability": 0.24389936526616415
+                },
+                {
+                  "count": 6,
+                  "observed": 0.8333333333333334,
+                  "probability": 0.29817427198092145
+                },
+                {
+                  "count": 5,
+                  "observed": 1.0,
+                  "probability": 0.3628042161464691
+                },
+                {
+                  "count": 17,
+                  "observed": 0.8235294117647058,
+                  "probability": 0.44047622996218067
+                },
+                {
+                  "count": 13,
+                  "observed": 0.7692307692307693,
+                  "probability": 0.5022533375483292
+                },
+                {
+                  "count": 4,
+                  "observed": 1.0,
+                  "probability": 0.5739353597164154
+                },
+                {
+                  "count": 3,
+                  "observed": 1.0,
+                  "probability": 0.6275174419085184
+                },
+                {
+                  "count": 1,
+                  "observed": 1.0,
+                  "probability": 0.6722725629806519
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "temperature_scaled": {
+          "nll": 0.8321614759571946,
+          "multiclass_brier": 0.5595056588183263,
+          "ece_15_equal_width": 0.15678933259362282,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 2,
+              "accuracy": 0.0,
+              "mean_confidence": 0.4604151208534186
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 28,
+              "accuracy": 0.39285714285714285,
+              "mean_confidence": 0.4958194307318258
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 11,
+              "accuracy": 0.45454545454545453,
+              "mean_confidence": 0.5649184687372991
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 9,
+              "accuracy": 0.4444444444444444,
+              "mean_confidence": 0.6375986763989567
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 2,
+              "accuracy": 0.0,
+              "mean_confidence": 0.6983898744847631
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.07508009836858939,
+              "bins": [
+                {
+                  "count": 21,
+                  "observed": 0.0,
+                  "probability": 0.05546829197930065
+                },
+                {
+                  "count": 30,
+                  "observed": 0.0,
+                  "probability": 0.08433258212491564
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.20935351985386588
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.3485726274180013,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.25790807036998836
+                },
+                {
+                  "count": 3,
+                  "observed": 0.3333333333333333,
+                  "probability": 0.30316087569508365
+                },
+                {
+                  "count": 6,
+                  "observed": 0.0,
+                  "probability": 0.36617790308565984
+                },
+                {
+                  "count": 13,
+                  "observed": 0.3076923076923077,
+                  "probability": 0.43545402135951783
+                },
+                {
+                  "count": 15,
+                  "observed": 0.06666666666666667,
+                  "probability": 0.49222074659877174
+                },
+                {
+                  "count": 6,
+                  "observed": 0.0,
+                  "probability": 0.5563700910414333
+                },
+                {
+                  "count": 6,
+                  "observed": 0.16666666666666666,
+                  "probability": 0.6335116653439896
+                },
+                {
+                  "count": 2,
+                  "observed": 0.0,
+                  "probability": 0.6983898744847631
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.4201712883667927,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 3,
+                  "observed": 1.0,
+                  "probability": 0.24732611993903908
+                },
+                {
+                  "count": 6,
+                  "observed": 0.8333333333333334,
+                  "probability": 0.30061997569442417
+                },
+                {
+                  "count": 5,
+                  "observed": 1.0,
+                  "probability": 0.3636416471269418
+                },
+                {
+                  "count": 17,
+                  "observed": 0.8235294117647058,
+                  "probability": 0.43966782284767625
+                },
+                {
+                  "count": 13,
+                  "observed": 0.7692307692307693,
+                  "probability": 0.49997175857765763
+                },
+                {
+                  "count": 5,
+                  "observed": 1.0,
+                  "probability": 0.5751765219723379
+                },
+                {
+                  "count": 3,
+                  "observed": 1.0,
+                  "probability": 0.6457726985088911
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "argmax_matches": 52,
+        "rows": 52
+      }
+    },
+    "calibration": {
+      "all_six": {
+        "raw": {
+          "nll": 0.8462926641176732,
+          "multiclass_brier": 0.49609189504788825,
+          "ece_15_equal_width": 0.07254812896736271,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 18,
+              "accuracy": 0.5555555555555556,
+              "mean_confidence": 0.4524546066919963
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 110,
+              "accuracy": 0.41818181818181815,
+              "mean_confidence": 0.5021674223921516
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 78,
+              "accuracy": 0.5,
+              "mean_confidence": 0.5659462473331354
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 60,
+              "accuracy": 0.65,
+              "mean_confidence": 0.6298564503590266
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 38,
+              "accuracy": 0.8157894736842105,
+              "mean_confidence": 0.6964818725460454
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 35,
+              "accuracy": 0.8857142857142857,
+              "mean_confidence": 0.7691224183355059
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 21,
+              "accuracy": 0.8571428571428571,
+              "mean_confidence": 0.8258577585220337
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 9,
+              "accuracy": 0.8888888888888888,
+              "mean_confidence": 0.8830872774124146
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.03287817459038603,
+              "bins": [
+                {
+                  "count": 113,
+                  "observed": 0.05309734513274336,
+                  "probability": 0.052906440224795216
+                },
+                {
+                  "count": 234,
+                  "observed": 0.14102564102564102,
+                  "probability": 0.093337403721789
+                },
+                {
+                  "count": 21,
+                  "observed": 0.19047619047619047,
+                  "probability": 0.15497015842369624
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.20579996705055237
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.07117973045928044,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.1272682398557663
+                },
+                {
+                  "count": 5,
+                  "observed": 0.0,
+                  "probability": 0.16724814772605895
+                },
+                {
+                  "count": 14,
+                  "observed": 0.0,
+                  "probability": 0.231387269284044
+                },
+                {
+                  "count": 28,
+                  "observed": 0.21428571428571427,
+                  "probability": 0.30017210862466265
+                },
+                {
+                  "count": 36,
+                  "observed": 0.3888888888888889,
+                  "probability": 0.36676884690920514
+                },
+                {
+                  "count": 40,
+                  "observed": 0.375,
+                  "probability": 0.4306721493601799
+                },
+                {
+                  "count": 74,
+                  "observed": 0.40540540540540543,
+                  "probability": 0.503356658526369
+                },
+                {
+                  "count": 49,
+                  "observed": 0.6122448979591837,
+                  "probability": 0.5658893962295688
+                },
+                {
+                  "count": 41,
+                  "observed": 0.5853658536585366,
+                  "probability": 0.6299271714396593
+                },
+                {
+                  "count": 24,
+                  "observed": 0.7916666666666666,
+                  "probability": 0.696066657702128
+                },
+                {
+                  "count": 28,
+                  "observed": 0.8571428571428571,
+                  "probability": 0.76978286249297
+                },
+                {
+                  "count": 20,
+                  "observed": 0.85,
+                  "probability": 0.825257882475853
+                },
+                {
+                  "count": 9,
+                  "observed": 0.8888888888888888,
+                  "probability": 0.8830872774124146
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.09821335782567013,
+              "bins": [
+                {
+                  "count": 6,
+                  "observed": 0.0,
+                  "probability": 0.052283504977822304
+                },
+                {
+                  "count": 27,
+                  "observed": 0.07407407407407407,
+                  "probability": 0.1020615346453808
+                },
+                {
+                  "count": 24,
+                  "observed": 0.0,
+                  "probability": 0.16075420255462328
+                },
+                {
+                  "count": 38,
+                  "observed": 0.18421052631578946,
+                  "probability": 0.2368784962516082
+                },
+                {
+                  "count": 41,
+                  "observed": 0.1951219512195122,
+                  "probability": 0.30379866245316295
+                },
+                {
+                  "count": 72,
+                  "observed": 0.375,
+                  "probability": 0.3690958031349712
+                },
+                {
+                  "count": 52,
+                  "observed": 0.6153846153846154,
+                  "probability": 0.43190911469551235
+                },
+                {
+                  "count": 39,
+                  "observed": 0.48717948717948717,
+                  "probability": 0.4975227369711949
+                },
+                {
+                  "count": 29,
+                  "observed": 0.3103448275862069,
+                  "probability": 0.566042306094334
+                },
+                {
+                  "count": 19,
+                  "observed": 0.7894736842105263,
+                  "probability": 0.6297038417113455
+                },
+                {
+                  "count": 14,
+                  "observed": 0.8571428571428571,
+                  "probability": 0.6971936694213322
+                },
+                {
+                  "count": 7,
+                  "observed": 1.0,
+                  "probability": 0.7664806417056492
+                },
+                {
+                  "count": 1,
+                  "observed": 1.0,
+                  "probability": 0.8378552794456482
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "temperature_scaled": {
+          "nll": 0.8462006556156877,
+          "multiclass_brier": 0.4964382340931433,
+          "ece_15_equal_width": 0.08007302663562232,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 1,
+              "accuracy": 1.0,
+              "mean_confidence": 0.399530607639443
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 20,
+              "accuracy": 0.55,
+              "mean_confidence": 0.45522075732500006
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 112,
+              "accuracy": 0.41964285714285715,
+              "mean_confidence": 0.5018102444598025
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 77,
+              "accuracy": 0.4935064935064935,
+              "mean_confidence": 0.5656027467954845
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 60,
+              "accuracy": 0.6833333333333333,
+              "mean_confidence": 0.6286146082918174
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 38,
+              "accuracy": 0.8157894736842105,
+              "mean_confidence": 0.6970479386481429
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 35,
+              "accuracy": 0.8857142857142857,
+              "mean_confidence": 0.7697022558838285
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 19,
+              "accuracy": 0.8421052631578947,
+              "mean_confidence": 0.827643407628563
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 7,
+              "accuracy": 0.8571428571428571,
+              "mean_confidence": 0.8808907952784374
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.02990073561450475,
+              "bins": [
+                {
+                  "count": 92,
+                  "observed": 0.05434782608695652,
+                  "probability": 0.052612907279117785
+                },
+                {
+                  "count": 252,
+                  "observed": 0.1349206349206349,
+                  "probability": 0.09369492397981287
+                },
+                {
+                  "count": 24,
+                  "observed": 0.16666666666666666,
+                  "probability": 0.15513972343413496
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.20823311676317235
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.0637700970939507,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.1317238072329932
+                },
+                {
+                  "count": 5,
+                  "observed": 0.0,
+                  "probability": 0.17154486495532964
+                },
+                {
+                  "count": 12,
+                  "observed": 0.0,
+                  "probability": 0.22950743742968824
+                },
+                {
+                  "count": 30,
+                  "observed": 0.2,
+                  "probability": 0.30015353302174397
+                },
+                {
+                  "count": 37,
+                  "observed": 0.40540540540540543,
+                  "probability": 0.3683252101036224
+                },
+                {
+                  "count": 41,
+                  "observed": 0.36585365853658536,
+                  "probability": 0.4322871589294138
+                },
+                {
+                  "count": 76,
+                  "observed": 0.42105263157894735,
+                  "probability": 0.5032005160842942
+                },
+                {
+                  "count": 48,
+                  "observed": 0.5833333333333334,
+                  "probability": 0.566397867493893
+                },
+                {
+                  "count": 40,
+                  "observed": 0.625,
+                  "probability": 0.6281101281682838
+                },
+                {
+                  "count": 24,
+                  "observed": 0.7916666666666666,
+                  "probability": 0.6950222478555866
+                },
+                {
+                  "count": 30,
+                  "observed": 0.8666666666666667,
+                  "probability": 0.7694950481160486
+                },
+                {
+                  "count": 18,
+                  "observed": 0.8333333333333334,
+                  "probability": 0.8274508428214845
+                },
+                {
+                  "count": 7,
+                  "observed": 0.8571428571428571,
+                  "probability": 0.8808907952784374
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.1002124820550418,
+              "bins": [
+                {
+                  "count": 5,
+                  "observed": 0.0,
+                  "probability": 0.0524246917773595
+                },
+                {
+                  "count": 24,
+                  "observed": 0.08333333333333333,
+                  "probability": 0.09945178733476429
+                },
+                {
+                  "count": 28,
+                  "observed": 0.0,
+                  "probability": 0.16077006996756668
+                },
+                {
+                  "count": 36,
+                  "observed": 0.16666666666666666,
+                  "probability": 0.23867700185998825
+                },
+                {
+                  "count": 43,
+                  "observed": 0.20930232558139536,
+                  "probability": 0.30418747567166454
+                },
+                {
+                  "count": 73,
+                  "observed": 0.3835616438356164,
+                  "probability": 0.3700514053699521
+                },
+                {
+                  "count": 52,
+                  "observed": 0.6153846153846154,
+                  "probability": 0.43230167317870427
+                },
+                {
+                  "count": 39,
+                  "observed": 0.46153846153846156,
+                  "probability": 0.49667092191516715
+                },
+                {
+                  "count": 29,
+                  "observed": 0.3448275862068966,
+                  "probability": 0.5642866849498425
+                },
+                {
+                  "count": 20,
+                  "observed": 0.8,
+                  "probability": 0.6296235685388846
+                },
+                {
+                  "count": 14,
+                  "observed": 0.8571428571428571,
+                  "probability": 0.700520551435382
+                },
+                {
+                  "count": 5,
+                  "observed": 1.0,
+                  "probability": 0.7709455024905081
+                },
+                {
+                  "count": 1,
+                  "observed": 1.0,
+                  "probability": 0.8311095741559754
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "argmax_matches": 369,
+        "rows": 369
+      },
+      "musique": {
+        "raw": {
+          "nll": 0.8674760774534624,
+          "multiclass_brier": 0.5815359867677905,
+          "ece_15_equal_width": 0.2081520175034145,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 28,
+              "accuracy": 0.32142857142857145,
+              "mean_confidence": 0.5039410697562354
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 12,
+              "accuracy": 0.25,
+              "mean_confidence": 0.5555455336968104
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 10,
+              "accuracy": 0.4,
+              "mean_confidence": 0.6199390590190887
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 3,
+              "accuracy": 0.6666666666666666,
+              "mean_confidence": 0.6852566599845886
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.05537685632424534,
+              "bins": [
+                {
+                  "count": 24,
+                  "observed": 0.0,
+                  "probability": 0.053833471766362585
+                },
+                {
+                  "count": 28,
+                  "observed": 0.03571428571428571,
+                  "probability": 0.0893827248364687
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.14025376737117767
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.33902528094795514,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 6,
+                  "observed": 0.16666666666666666,
+                  "probability": 0.2936876763900121
+                },
+                {
+                  "count": 7,
+                  "observed": 0.2857142857142857,
+                  "probability": 0.3619590273925236
+                },
+                {
+                  "count": 8,
+                  "observed": 0.25,
+                  "probability": 0.42885762453079224
+                },
+                {
+                  "count": 20,
+                  "observed": 0.1,
+                  "probability": 0.5042380884289741
+                },
+                {
+                  "count": 6,
+                  "observed": 0.0,
+                  "probability": 0.5553733209768931
+                },
+                {
+                  "count": 5,
+                  "observed": 0.0,
+                  "probability": 0.6256052374839782
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.696611762046814
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.4070174899303688,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 2,
+                  "observed": 1.0,
+                  "probability": 0.23384644836187363
+                },
+                {
+                  "count": 4,
+                  "observed": 1.0,
+                  "probability": 0.313632570207119
+                },
+                {
+                  "count": 9,
+                  "observed": 0.7777777777777778,
+                  "probability": 0.36402372850312126
+                },
+                {
+                  "count": 16,
+                  "observed": 0.9375,
+                  "probability": 0.42693452164530754
+                },
+                {
+                  "count": 9,
+                  "observed": 0.8888888888888888,
+                  "probability": 0.5002742012341818
+                },
+                {
+                  "count": 6,
+                  "observed": 0.5,
+                  "probability": 0.5557177464167277
+                },
+                {
+                  "count": 5,
+                  "observed": 0.8,
+                  "probability": 0.6142728805541993
+                },
+                {
+                  "count": 2,
+                  "observed": 1.0,
+                  "probability": 0.679579108953476
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "temperature_scaled": {
+          "nll": 0.8678015366545575,
+          "multiclass_brier": 0.5800638809621519,
+          "ece_15_equal_width": 0.20467702083998812,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 1,
+              "accuracy": 0.0,
+              "mean_confidence": 0.46658472979108057
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 28,
+              "accuracy": 0.32142857142857145,
+              "mean_confidence": 0.5037688282042241
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 12,
+              "accuracy": 0.25,
+              "mean_confidence": 0.5574892545325616
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 9,
+              "accuracy": 0.4444444444444444,
+              "mean_confidence": 0.616534922530271
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 3,
+              "accuracy": 0.6666666666666666,
+              "mean_confidence": 0.6790282759489464
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.05820722340091185,
+              "bins": [
+                {
+                  "count": 21,
+                  "observed": 0.0,
+                  "probability": 0.05464147204374127
+                },
+                {
+                  "count": 31,
+                  "observed": 0.03225806451612903,
+                  "probability": 0.09013291727346624
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.14339149185230754
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.33739984907273946,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 6,
+                  "observed": 0.16666666666666666,
+                  "probability": 0.2962857624275339
+                },
+                {
+                  "count": 7,
+                  "observed": 0.2857142857142857,
+                  "probability": 0.3628879567676913
+                },
+                {
+                  "count": 9,
+                  "observed": 0.2222222222222222,
+                  "probability": 0.4327824779648513
+                },
+                {
+                  "count": 19,
+                  "observed": 0.10526315789473684,
+                  "probability": 0.5036235628017699
+                },
+                {
+                  "count": 7,
+                  "observed": 0.0,
+                  "probability": 0.558267147918511
+                },
+                {
+                  "count": 4,
+                  "observed": 0.0,
+                  "probability": 0.6257223325460253
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.6896123683851803
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.3956070724736513,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 2,
+                  "observed": 1.0,
+                  "probability": 0.23712398660465733
+                },
+                {
+                  "count": 4,
+                  "observed": 1.0,
+                  "probability": 0.3158699783549256
+                },
+                {
+                  "count": 10,
+                  "observed": 0.8,
+                  "probability": 0.36831411346879334
+                },
+                {
+                  "count": 15,
+                  "observed": 0.9333333333333333,
+                  "probability": 0.42826344851927994
+                },
+                {
+                  "count": 10,
+                  "observed": 0.8,
+                  "probability": 0.5012605958779173
+                },
+                {
+                  "count": 5,
+                  "observed": 0.6,
+                  "probability": 0.5564002037922325
+                },
+                {
+                  "count": 5,
+                  "observed": 0.8,
+                  "probability": 0.6091849945176675
+                },
+                {
+                  "count": 2,
+                  "observed": 1.0,
+                  "probability": 0.6737362297308296
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "argmax_matches": 53,
+        "rows": 53
+      }
+    },
+    "test": {
+      "all_six": {
+        "raw": {
+          "nll": 0.8028780817839581,
+          "multiclass_brier": 0.46307035307439937,
+          "ece_15_equal_width": 0.06154859494064563,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 20,
+              "accuracy": 0.35,
+              "mean_confidence": 0.4504526421427727
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 81,
+              "accuracy": 0.49382716049382713,
+              "mean_confidence": 0.4997707185921846
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 92,
+              "accuracy": 0.5760869565217391,
+              "mean_confidence": 0.5699284646822058
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 58,
+              "accuracy": 0.7931034482758621,
+              "mean_confidence": 0.6317658424377441
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 45,
+              "accuracy": 0.7777777777777778,
+              "mean_confidence": 0.6989063514603508
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 39,
+              "accuracy": 0.8974358974358975,
+              "mean_confidence": 0.7693297801873623
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 27,
+              "accuracy": 0.8518518518518519,
+              "mean_confidence": 0.8327250017060174
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 7,
+              "accuracy": 0.7142857142857143,
+              "mean_confidence": 0.8907157693590436
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.033531823717966314,
+              "bins": [
+                {
+                  "count": 110,
+                  "observed": 0.07272727272727272,
+                  "probability": 0.05061228512363
+                },
+                {
+                  "count": 233,
+                  "observed": 0.12017167381974249,
+                  "probability": 0.09221677642011847
+                },
+                {
+                  "count": 25,
+                  "observed": 0.28,
+                  "probability": 0.15368187546730042
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.26915010809898376
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.09773239885080799,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.11099056899547577
+                },
+                {
+                  "count": 15,
+                  "observed": 0.06666666666666667,
+                  "probability": 0.16478224694728852
+                },
+                {
+                  "count": 8,
+                  "observed": 0.0,
+                  "probability": 0.23142831586301327
+                },
+                {
+                  "count": 22,
+                  "observed": 0.045454545454545456,
+                  "probability": 0.30412717163562775
+                },
+                {
+                  "count": 38,
+                  "observed": 0.21052631578947367,
+                  "probability": 0.37025835561124903
+                },
+                {
+                  "count": 38,
+                  "observed": 0.3684210526315789,
+                  "probability": 0.4309220870858745
+                },
+                {
+                  "count": 54,
+                  "observed": 0.48148148148148145,
+                  "probability": 0.500312774821564
+                },
+                {
+                  "count": 57,
+                  "observed": 0.49122807017543857,
+                  "probability": 0.5692257473343297
+                },
+                {
+                  "count": 43,
+                  "observed": 0.7441860465116279,
+                  "probability": 0.6324951191281163
+                },
+                {
+                  "count": 37,
+                  "observed": 0.7837837837837838,
+                  "probability": 0.6996483190639599
+                },
+                {
+                  "count": 28,
+                  "observed": 0.8928571428571429,
+                  "probability": 0.7695872145039695
+                },
+                {
+                  "count": 21,
+                  "observed": 0.8571428571428571,
+                  "probability": 0.8367427672658648
+                },
+                {
+                  "count": 7,
+                  "observed": 0.7142857142857143,
+                  "probability": 0.8907157693590436
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.09919942881114438,
+              "bins": [
+                {
+                  "count": 8,
+                  "observed": 0.0,
+                  "probability": 0.05441784765571356
+                },
+                {
+                  "count": 26,
+                  "observed": 0.038461538461538464,
+                  "probability": 0.10240449756383896
+                },
+                {
+                  "count": 27,
+                  "observed": 0.037037037037037035,
+                  "probability": 0.1666906812676677
+                },
+                {
+                  "count": 50,
+                  "observed": 0.1,
+                  "probability": 0.22858847349882125
+                },
+                {
+                  "count": 50,
+                  "observed": 0.2,
+                  "probability": 0.29953755855560305
+                },
+                {
+                  "count": 52,
+                  "observed": 0.5,
+                  "probability": 0.3669487094649902
+                },
+                {
+                  "count": 53,
+                  "observed": 0.41509433962264153,
+                  "probability": 0.43356623908258834
+                },
+                {
+                  "count": 28,
+                  "observed": 0.5,
+                  "probability": 0.49764371450458256
+                },
+                {
+                  "count": 35,
+                  "observed": 0.7142857142857143,
+                  "probability": 0.5710728900773184
+                },
+                {
+                  "count": 15,
+                  "observed": 0.9333333333333333,
+                  "probability": 0.6296752492586771
+                },
+                {
+                  "count": 8,
+                  "observed": 0.75,
+                  "probability": 0.6954747512936592
+                },
+                {
+                  "count": 11,
+                  "observed": 0.9090909090909091,
+                  "probability": 0.7686744928359985
+                },
+                {
+                  "count": 6,
+                  "observed": 0.8333333333333334,
+                  "probability": 0.8186628222465515
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "temperature_scaled": {
+          "nll": 0.8035049805711313,
+          "multiclass_brier": 0.46393004404699995,
+          "ece_15_equal_width": 0.06528959415247026,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 23,
+              "accuracy": 0.391304347826087,
+              "mean_confidence": 0.45093617058693164
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 81,
+              "accuracy": 0.48148148148148145,
+              "mean_confidence": 0.49954014985930595
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 89,
+              "accuracy": 0.5842696629213483,
+              "mean_confidence": 0.5668393454531205
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 65,
+              "accuracy": 0.7846153846153846,
+              "mean_confidence": 0.6300973133006879
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 44,
+              "accuracy": 0.7727272727272727,
+              "mean_confidence": 0.70191824826619
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 34,
+              "accuracy": 0.9411764705882353,
+              "mean_confidence": 0.7689284827531391
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 28,
+              "accuracy": 0.8214285714285714,
+              "mean_confidence": 0.8293659069007838
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 5,
+              "accuracy": 0.8,
+              "mean_confidence": 0.8936658468255798
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.030553208975667146,
+              "bins": [
+                {
+                  "count": 93,
+                  "observed": 0.07526881720430108,
+                  "probability": 0.05046940962044886
+                },
+                {
+                  "count": 246,
+                  "observed": 0.11788617886178862,
+                  "probability": 0.09284834257933773
+                },
+                {
+                  "count": 29,
+                  "observed": 0.2413793103448276,
+                  "probability": 0.15389086773459726
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.271316645543323
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.09723001249656371,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.1153547701857594
+                },
+                {
+                  "count": 15,
+                  "observed": 0.06666666666666667,
+                  "probability": 0.16905595269028922
+                },
+                {
+                  "count": 8,
+                  "observed": 0.0,
+                  "probability": 0.23519450845990988
+                },
+                {
+                  "count": 22,
+                  "observed": 0.045454545454545456,
+                  "probability": 0.306417026661589
+                },
+                {
+                  "count": 37,
+                  "observed": 0.1891891891891892,
+                  "probability": 0.37031382176079336
+                },
+                {
+                  "count": 41,
+                  "observed": 0.3902439024390244,
+                  "probability": 0.4310276083709609
+                },
+                {
+                  "count": 55,
+                  "observed": 0.4727272727272727,
+                  "probability": 0.5006356432983576
+                },
+                {
+                  "count": 54,
+                  "observed": 0.5,
+                  "probability": 0.5666910232899502
+                },
+                {
+                  "count": 49,
+                  "observed": 0.7346938775510204,
+                  "probability": 0.631099864412615
+                },
+                {
+                  "count": 36,
+                  "observed": 0.7777777777777778,
+                  "probability": 0.7029570074657474
+                },
+                {
+                  "count": 24,
+                  "observed": 0.9583333333333334,
+                  "probability": 0.7706441820343138
+                },
+                {
+                  "count": 22,
+                  "observed": 0.8181818181818182,
+                  "probability": 0.8341548940323915
+                },
+                {
+                  "count": 5,
+                  "observed": 0.8,
+                  "probability": 0.8936658468255798
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.09870554355205793,
+              "bins": [
+                {
+                  "count": 7,
+                  "observed": 0.0,
+                  "probability": 0.056162998097739406
+                },
+                {
+                  "count": 26,
+                  "observed": 0.038461538461538464,
+                  "probability": 0.10369349864914233
+                },
+                {
+                  "count": 27,
+                  "observed": 0.037037037037037035,
+                  "probability": 0.1682207149584704
+                },
+                {
+                  "count": 49,
+                  "observed": 0.10204081632653061,
+                  "probability": 0.22989742976626273
+                },
+                {
+                  "count": 52,
+                  "observed": 0.19230769230769232,
+                  "probability": 0.300384388351282
+                },
+                {
+                  "count": 51,
+                  "observed": 0.49019607843137253,
+                  "probability": 0.36703282754294503
+                },
+                {
+                  "count": 55,
+                  "observed": 0.43636363636363634,
+                  "probability": 0.43262627637750634
+                },
+                {
+                  "count": 27,
+                  "observed": 0.48148148148148145,
+                  "probability": 0.49615134770900965
+                },
+                {
+                  "count": 35,
+                  "observed": 0.7142857142857143,
+                  "probability": 0.5670681853620115
+                },
+                {
+                  "count": 16,
+                  "observed": 0.9375,
+                  "probability": 0.6270270005204105
+                },
+                {
+                  "count": 8,
+                  "observed": 0.75,
+                  "probability": 0.6972438318681816
+                },
+                {
+                  "count": 10,
+                  "observed": 0.9,
+                  "probability": 0.7648108044783195
+                },
+                {
+                  "count": 6,
+                  "observed": 0.8333333333333334,
+                  "probability": 0.8118062874182218
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "argmax_matches": 369,
+        "rows": 369
+      },
+      "musique": {
+        "raw": {
+          "nll": 0.8246428913202104,
+          "multiclass_brier": 0.5440400630944131,
+          "ece_15_equal_width": 0.10956175765901241,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 2,
+              "accuracy": 0.5,
+              "mean_confidence": 0.4524911940097809
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 16,
+              "accuracy": 0.5,
+              "mean_confidence": 0.500394569709897
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 26,
+              "accuracy": 0.38461538461538464,
+              "mean_confidence": 0.5671892441236056
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 7,
+              "accuracy": 0.7142857142857143,
+              "mean_confidence": 0.6257445045879909
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 2,
+              "accuracy": 0.5,
+              "mean_confidence": 0.6693668067455292
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.055142876674544136,
+              "bins": [
+                {
+                  "count": 21,
+                  "observed": 0.0,
+                  "probability": 0.05184894161564963
+                },
+                {
+                  "count": 32,
+                  "observed": 0.03125,
+                  "probability": 0.08855452155694366
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.3464387143557926,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.2571089565753937
+                },
+                {
+                  "count": 4,
+                  "observed": 0.0,
+                  "probability": 0.30778753012418747
+                },
+                {
+                  "count": 8,
+                  "observed": 0.0,
+                  "probability": 0.36871203780174255
+                },
+                {
+                  "count": 9,
+                  "observed": 0.2222222222222222,
+                  "probability": 0.4202344450685713
+                },
+                {
+                  "count": 10,
+                  "observed": 0.3,
+                  "probability": 0.5021207571029663
+                },
+                {
+                  "count": 17,
+                  "observed": 0.058823529411764705,
+                  "probability": 0.5647330774980432
+                },
+                {
+                  "count": 3,
+                  "observed": 0.3333333333333333,
+                  "probability": 0.6174108187357584
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.6672841310501099
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.40158159609110844,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 2,
+                  "observed": 0.5,
+                  "probability": 0.25011610984802246
+                },
+                {
+                  "count": 4,
+                  "observed": 1.0,
+                  "probability": 0.32308877259492874
+                },
+                {
+                  "count": 17,
+                  "observed": 0.8235294117647058,
+                  "probability": 0.36698730202282176
+                },
+                {
+                  "count": 10,
+                  "observed": 0.7,
+                  "probability": 0.43538118302822115
+                },
+                {
+                  "count": 6,
+                  "observed": 0.8333333333333334,
+                  "probability": 0.49751759072144824
+                },
+                {
+                  "count": 9,
+                  "observed": 1.0,
+                  "probability": 0.57182866997189
+                },
+                {
+                  "count": 4,
+                  "observed": 1.0,
+                  "probability": 0.6319947689771652
+                },
+                {
+                  "count": 1,
+                  "observed": 1.0,
+                  "probability": 0.6714494824409485
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "temperature_scaled": {
+          "nll": 0.8259188905694661,
+          "multiclass_brier": 0.5434303014654239,
+          "ece_15_equal_width": 0.09509289684375408,
+          "ece_bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.06666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.06666666666666667,
+              "hi": 0.13333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.13333333333333333,
+              "hi": 0.2,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.26666666666666666,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.26666666666666666,
+              "hi": 0.3333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.3333333333333333,
+              "hi": 0.4,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.4666666666666667,
+              "count": 2,
+              "accuracy": 0.5,
+              "mean_confidence": 0.4508127883994393
+            },
+            {
+              "lo": 0.4666666666666667,
+              "hi": 0.5333333333333333,
+              "count": 18,
+              "accuracy": 0.4444444444444444,
+              "mean_confidence": 0.5016211043860174
+            },
+            {
+              "lo": 0.5333333333333333,
+              "hi": 0.6,
+              "count": 24,
+              "accuracy": 0.4166666666666667,
+              "mean_confidence": 0.5659511629379511
+            },
+            {
+              "lo": 0.6,
+              "hi": 0.6666666666666666,
+              "count": 9,
+              "accuracy": 0.6666666666666666,
+              "mean_confidence": 0.6300509644379216
+            },
+            {
+              "lo": 0.6666666666666666,
+              "hi": 0.7333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.7333333333333333,
+              "hi": 0.8,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.8666666666666667,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.8666666666666667,
+              "hi": 0.9333333333333333,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            },
+            {
+              "lo": 0.9333333333333333,
+              "hi": 1.0,
+              "count": 0,
+              "accuracy": null,
+              "mean_confidence": null
+            }
+          ],
+          "classwise": {
+            "A": {
+              "ece": 0.05797508849290944,
+              "bins": [
+                {
+                  "count": 19,
+                  "observed": 0.0,
+                  "probability": 0.05298506313498351
+                },
+                {
+                  "count": 34,
+                  "observed": 0.029411764705882353,
+                  "probability": 0.09017539678116217
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "B": {
+              "ece": 0.3446238665966373,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 1,
+                  "observed": 0.0,
+                  "probability": 0.2599561812889229
+                },
+                {
+                  "count": 4,
+                  "observed": 0.0,
+                  "probability": 0.3103645430986408
+                },
+                {
+                  "count": 8,
+                  "observed": 0.0,
+                  "probability": 0.3698406727830911
+                },
+                {
+                  "count": 9,
+                  "observed": 0.2222222222222222,
+                  "probability": 0.4197919988593001
+                },
+                {
+                  "count": 12,
+                  "observed": 0.25,
+                  "probability": 0.5049709548668996
+                },
+                {
+                  "count": 15,
+                  "observed": 0.06666666666666667,
+                  "probability": 0.5646301370509305
+                },
+                {
+                  "count": 4,
+                  "observed": 0.25,
+                  "probability": 0.6244234224432774
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            },
+            "C": {
+              "ece": 0.4025989550895468,
+              "bins": [
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 2,
+                  "observed": 0.5,
+                  "probability": 0.2531409475794451
+                },
+                {
+                  "count": 4,
+                  "observed": 1.0,
+                  "probability": 0.32494937720623673
+                },
+                {
+                  "count": 16,
+                  "observed": 0.8125,
+                  "probability": 0.3658685139700585
+                },
+                {
+                  "count": 11,
+                  "observed": 0.7272727272727273,
+                  "probability": 0.4315100442989706
+                },
+                {
+                  "count": 6,
+                  "observed": 0.8333333333333334,
+                  "probability": 0.494921403424253
+                },
+                {
+                  "count": 9,
+                  "observed": 1.0,
+                  "probability": 0.568152872749652
+                },
+                {
+                  "count": 5,
+                  "observed": 1.0,
+                  "probability": 0.634552998033637
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                },
+                {
+                  "count": 0,
+                  "observed": null,
+                  "probability": null
+                }
+              ]
+            }
+          }
+        },
+        "argmax_matches": 53,
+        "rows": 53
+      }
+    }
+  }
+}
