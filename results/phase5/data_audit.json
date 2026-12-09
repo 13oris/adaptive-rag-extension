@@ -1,0 +1,123 @@
+{
+  "rows": 1707,
+  "sha256": "c40ca8dec51b11ac49704bb411bbf64a382ed27f79131a84980df5253a5fc8cd",
+  "metric_profiles_strategy_rows": [
+    {
+      "dataset": "2wikimultihopqa",
+      "profile": "released_spans_only",
+      "n": 822
+    },
+    {
+      "dataset": "hotpotqa",
+      "profile": "official_answer",
+      "n": 777
+    },
+    {
+      "dataset": "musique",
+      "profile": "released_spans_only",
+      "n": 1113
+    },
+    {
+      "dataset": "nq",
+      "profile": "official_answer",
+      "n": 861
+    },
+    {
+      "dataset": "squad",
+      "profile": "official_answer",
+      "n": 975
+    },
+    {
+      "dataset": "trivia",
+      "profile": "official_answer",
+      "n": 573
+    }
+  ],
+  "official_silver_vs_replay_em_priority_mismatch": 0,
+  "classifier": {
+    "weights_sha256": "8b379b629aba6c4cd69e299462e7f321d9622384a1511387ee357d642e3fa5e2",
+    "config_sha256": "a8d1157866aadd5c07ed3c0f7e326961655826d1d804384a5d056c43109b1fd2",
+    "base_revision": "150ebc2c4b72291e770f58e6057481c8d2ed331a"
+  },
+  "historical": {
+    "id": 0,
+    "normalized_question": 0,
+    "either": 0
+  },
+  "prompt_ids": 0,
+  "near_duplicate_threshold": 0.95,
+  "near_duplicate_crossings": 0,
+  "phase45_excluded": 1293,
+  "protected_split_sha256": {
+    "validation": "11c77c1a13920e7efc5d4138e311f2fa61dbca6966c4559e0f525058b2fe51bd",
+    "calibration": "bdc96c55c0e100e62797e35369ef0123f220217804a5561414a1b365d15f5e6b",
+    "test": "7ca334129b520b62711e0194d7ade2e6a32596d1f83fa2858f7d65d2da73ae41",
+    "train": "32f4ebdda13fbf1b8ea280e039d447bf7885a3ebb1484936bf9d4bfd30d358e5"
+  },
+  "dev_groups": 1707,
+  "dev_duplicate_group_members": 0,
+  "class_distribution": {
+    "squad": {
+      "A": 0,
+      "B": 325,
+      "C": 0
+    },
+    "nq": {
+      "A": 0,
+      "B": 287,
+      "C": 0
+    },
+    "trivia": {
+      "A": 0,
+      "B": 191,
+      "C": 0
+    },
+    "musique": {
+      "A": 0,
+      "B": 0,
+      "C": 371
+    },
+    "hotpotqa": {
+      "A": 0,
+      "B": 0,
+      "C": 259
+    },
+    "2wikimultihopqa": {
+      "A": 0,
+      "B": 0,
+      "C": 274
+    }
+  },
+  "official_all_wrong_binary_fallback": {
+    "2wikimultihopqa": 274,
+    "hotpotqa": 259,
+    "musique": 371,
+    "nq": 287,
+    "squad": 325,
+    "trivia": 191
+  },
+  "all_f1_zero": {
+    "2wikimultihopqa": 187,
+    "hotpotqa": 136,
+    "musique": 237,
+    "nq": 153,
+    "squad": 178,
+    "trivia": 123
+  },
+  "original_dev_with_any_published_exact_match": 1292,
+  "matched_original_dev_excluded": 1292,
+  "matched_original_dev_overlap_with_classifier": {
+    "id": 1290,
+    "normalized_question": 1291,
+    "either": 1291
+  },
+  "source_cache_sha256": "327e5c8cbab528029663f98f07db63dd42f33ba4c853ced534e6a29091f4df86",
+  "temperature": 1.0230688871567604,
+  "phase45_source_counts": {
+    "flan_t5_xl": 18000,
+    "flan_t5_xxl": 18000,
+    "gpt": 18000
+  },
+  "observed_in_prior_official_cache": 1707,
+  "test_outcomes_accessed": false
+}

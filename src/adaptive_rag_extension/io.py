@@ -79,8 +79,8 @@ def write_rows(path, rows):
             stream.write(json.dumps(row, ensure_ascii=False, allow_nan=False) + "\n")
 
 
-def write_csv(path, rows):
+def write_csv(path, rows, *, lineterminator="\r\n"):
     with atomic_output(path) as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator=lineterminator)
         writer.writeheader()
         writer.writerows(rows)

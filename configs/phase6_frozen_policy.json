@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "phase45_commit": "3d6f64870c726db3a5a424876dfec0886d65b184",
+  "upstream": "0c88670af8707667eb5c1163151bb5ce61b14acb",
+  "classifier": {
+    "weights_sha256": "8b379b629aba6c4cd69e299462e7f321d9622384a1511387ee357d642e3fa5e2",
+    "config_sha256": "a8d1157866aadd5c07ed3c0f7e326961655826d1d804384a5d056c43109b1fd2",
+    "base_revision": "150ebc2c4b72291e770f58e6057481c8d2ed331a"
+  },
+  "development_sha256": "c40ca8dec51b11ac49704bb411bbf64a382ed27f79131a84980df5253a5fc8cd",
+  "source_cache_sha256": "327e5c8cbab528029663f98f07db63dd42f33ba4c853ced534e6a29091f4df86",
+  "development_cv_assignments_sha256": "c51658b1957626a0f8892933729628d2cb4587fb1ed6d772dbe7b9a1fb2bde1e",
+  "temperature": 1.0230688871567604,
+  "live_manifest_sha256": "11a45f737ccf0aacdb29047c0ef37b402c876a726908c977fd70bef8cb0f9708",
+  "selection": {
+    "seed": 13370,
+    "folds": 5,
+    "evaluation": "out_of_fold_dataset_macro",
+    "f1_noninferiority_margin": 0.01,
+    "minimum_step_saving_rate": 0.01,
+    "primary": "balanced",
+    "test_used_for_fitting": false,
+    "balanced_feasible": true
+  },
+  "order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "cost_unit": "development_mean_step_normalized_by_C",
+  "cost": [
+    0.0,
+    0.21770182374697106,
+    1.0
+  ],
+  "ablation_shrinkage": 100,
+  "matrices": {
+    "empirical": [
+      [
+        0.12614889830770915,
+        0.12754313434175377,
+        0.12491043421994591
+      ],
+      [
+        0.06243631359897235,
+        0.05362675189867896,
+        0.07026162117124601
+      ],
+      [
+        0.047264018669149206,
+        0.059352253821925105,
+        0.03652634961198208
+      ]
+    ],
+    "shrinkage": {
+      "100": [
+        [
+          0.12614889830770915,
+          0.1273887338950157,
+          0.12503378721673508
+        ],
+        [
+          0.06243631359897235,
+          0.054602340126839906,
+          0.06948220806643787
+        ],
+        [
+          0.047264018669149206,
+          0.0580135788326919,
+          0.03759583856189913
+        ]
+      ]
+    }
+  },
+  "policies": {
+    "quality": {
+      "kind": "shrinkage",
+      "shrinkage": 100,
+      "lambda": 0.005,
+      "n": 1707,
+      "em": 0.0,
+      "f1": 0.1639806579682167,
+      "accuracy": 0.08424456732193432,
+      "steps": 4.217826557019926,
+      "regret": 0.04389188434547727,
+      "share_A": 0.0,
+      "share_B": 0.10762401230102853,
+      "share_C": 0.8923759876989714,
+      "delta_f1": 0.008046629568596891,
+      "step_saving_rate": -0.9698359274874968,
+      "within_f1_margin": true,
+      "meaningful_saving": false
+    },
+    "balanced": {
+      "kind": "empirical",
+      "shrinkage": 0,
+      "lambda": 0.05,
+      "n": 1707,
+      "em": 0.0,
+      "f1": 0.1475599465336666,
+      "accuracy": 0.06649559101101972,
+      "steps": 1.0,
+      "regret": 0.06031259578002735,
+      "share_A": 0.0,
+      "share_B": 1.0,
+      "share_C": 0.0,
+      "delta_f1": -0.008374081865953203,
+      "step_saving_rate": 0.5329737008248936,
+      "within_f1_margin": true,
+      "meaningful_saving": true
+    },
+    "efficiency": {
+      "kind": "empirical",
+      "shrinkage": 0,
+      "lambda": 0.5,
+      "n": 1707,
+      "em": 0.0,
+      "f1": 0.08061402013606879,
+      "accuracy": 0.014671012602435099,
+      "steps": 0.0,
+      "regret": 0.1272585221776252,
+      "share_A": 1.0,
+      "share_B": 0.0,
+      "share_C": 0.0,
+      "delta_f1": -0.07532000826355102,
+      "step_saving_rate": 1.0,
+      "within_f1_margin": false,
+      "meaningful_saving": true
+    }
+  },
+  "control_seed": 13371,
+  "mixture": [
+    0.0,
+    1.0,
+    0.0
+  ],
+  "random_weights": [
+    0.782298176253029,
+    0.0,
+    0.21770182374697103
+  ],
+  "mixture_normalized_budget": 0.21770182374697103,
+  "missing_label_columns": [
+    "A"
+  ],
+  "missing_label_routing_value": "pooled_development_regret_by_strategy"
+}

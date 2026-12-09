@@ -1,0 +1,61 @@
+{
+  "offline_steps": {
+    "n": 1707,
+    "mean": [
+      0.0,
+      1.0,
+      4.593438781487991
+    ],
+    "normalized": [
+      0.0,
+      0.21770182374697106,
+      1.0
+    ],
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "unit": "official_retrieval_and_generate_step"
+  },
+  "mps_tokens": {
+    "n": 30,
+    "mean": [
+      533.2666666666667,
+      5609.366666666667,
+      24538.666666666668
+    ],
+    "normalized": [
+      0.021731688763312322,
+      0.22859296891980005,
+      1.0
+    ],
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "unit": "total_input_plus_output_tokens",
+    "source": "Phase 4 paired MuSiQue Development"
+  },
+  "mps_latency": {
+    "n": 30,
+    "mean": [
+      1.670747780535991,
+      70.53473828887218,
+      322.21664973067044
+    ],
+    "normalized": [
+      0.005185168990902581,
+      0.21890469765553605,
+      1.0
+    ],
+    "order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "unit": "strategy_end_to_end_seconds_excluding_classification",
+    "source": "Phase 4 paired MuSiQue Development"
+  }
+}
