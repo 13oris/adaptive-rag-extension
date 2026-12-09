@@ -1,0 +1,110 @@
+{
+  "date_kst": "2026-12-09",
+  "host": "Apple M3 arm64 macOS",
+  "cuda_live_executed": false,
+  "live_manifest_sha256": "11a45f737ccf0aacdb29047c0ef37b402c876a726908c977fd70bef8cb0f9708",
+  "live_manifest_byte_identical_rebuild": true,
+  "phase45_live_test_executed": 0,
+  "repo_regression_tests_passed": 20,
+  "classifiers": {
+    "cpu": {
+      "status": "pass",
+      "device": "cpu",
+      "sample_rows": 10,
+      "phase4_mps_argmax_matches": 10,
+      "phase4_mps_max_probability_abs_delta": 5.960464477539062e-07,
+      "weight_sha256": "8b379b629aba6c4cd69e299462e7f321d9622384a1511387ee357d642e3fa5e2"
+    },
+    "mps": {
+      "status": "pass",
+      "device": "mps",
+      "sample_rows": 10,
+      "phase4_mps_argmax_matches": 10,
+      "phase4_mps_max_probability_abs_delta": 0.0,
+      "weight_sha256": "8b379b629aba6c4cd69e299462e7f321d9622384a1511387ee357d642e3fa5e2"
+    }
+  },
+  "mps_short_generator": {
+    "status": "pass",
+    "precision": {
+      "torch.float16": 2346440704,
+      "torch.float32": 503316480
+    },
+    "attention": "blocked",
+    "load_s": 18.43036504101474,
+    "inference_s": 0.2418597909854725
+  },
+  "mps_live_same_one_phase4_development_question": [
+    {
+      "qid": "2hop__354635_174222",
+      "selected_strategy": "A",
+      "status": "pass",
+      "device": "mps",
+      "cpu_fallback": "disabled",
+      "retrieval_steps": 0,
+      "llm_calls": 1,
+      "end_to_end_s": 1.5797135829925537,
+      "matches_existing_phase4_generated_answer": true
+    },
+    {
+      "qid": "2hop__354635_174222",
+      "selected_strategy": "B",
+      "status": "pass",
+      "device": "mps",
+      "cpu_fallback": "disabled",
+      "retrieval_steps": 1,
+      "llm_calls": 1,
+      "end_to_end_s": 38.47148925001966,
+      "matches_existing_phase4_generated_answer": true
+    },
+    {
+      "qid": "2hop__354635_174222",
+      "selected_strategy": "C",
+      "status": "pass",
+      "device": "mps",
+      "cpu_fallback": "disabled",
+      "retrieval_steps": 4,
+      "llm_calls": 5,
+      "end_to_end_s": 225.1284651660244,
+      "matches_existing_phase4_generated_answer": true
+    }
+  ],
+  "mps_live_resume_completed_attempts_on_disk": 3,
+  "local_musique_index": {
+    "documents": 139416,
+    "elasticsearch": "8.19.9",
+    "restored_distinct_index": true,
+    "three_bm25_probe_hits_match_ids_and_scores": true,
+    "primary_store_bytes": 87964219,
+    "mu_raw_archive_bytes": 272049578,
+    "mu_raw_expanded_bytes": 891530893,
+    "local_free_bytes_after_restore": 38500085760
+  },
+  "mps_offline": {
+    "development_fit": {
+      "rows": 1707,
+      "by_dataset": {
+        "2wikimultihopqa": 274,
+        "hotpotqa": 259,
+        "musique": 371,
+        "nq": 287,
+        "squad": 325,
+        "trivia": 191
+      },
+      "sha256": "c40ca8dec51b11ac49704bb411bbf64a382ed27f79131a84980df5253a5fc8cd"
+    },
+    "historical_test": {
+      "rows": 3000,
+      "by_dataset": {
+        "2wikimultihopqa": 500,
+        "hotpotqa": 500,
+        "musique": 500,
+        "nq": 500,
+        "squad": 500,
+        "trivia": 500
+      },
+      "sha256": "25f86b2bc5375760419a4cd000715fd31d3e96ee94216e045072f548ad2e210d"
+    },
+    "historical_test_used_for_policy_fit": false
+  }
+}

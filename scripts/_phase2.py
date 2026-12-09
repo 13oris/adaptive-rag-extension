@@ -50,11 +50,11 @@ def read_jsonl(path):
                 yield json.loads(line)
 
 
-def prompt_set_one(upstream):
+def prompt_set_one(upstream, dataset="musique"):
     module = ast.parse((upstream / "run.py").read_text())
     assignment = next(
         node for node in module.body if isinstance(node, ast.Assign)
         and any(isinstance(target, ast.Name) and target.id == "dataset_to_prompt_set_to_qids"
                 for target in node.targets)
     )
-    return ast.literal_eval(assignment.value)["musique"]["1"]
+    return ast.literal_eval(assignment.value)[dataset]["1"]

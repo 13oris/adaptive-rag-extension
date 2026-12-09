@@ -23,7 +23,7 @@ from adaptive_rag_extension.replay import musique_aliases
 
 os.environ["HF_HUB_OFFLINE"] = "1"
 os.environ["TOKENIZERS_PARALLELISM"] = "false"
-os.environ["NLTK_DATA"] = str(WORK / "nltk")
+os.environ.setdefault("NLTK_DATA", str(WORK / "nltk"))
 
 SUMMARY_FIELDS = (
     "qid", "question", "gold_answer", "generated_answer", "selected_strategy", "status",
@@ -146,12 +146,12 @@ def load_upstream(upstream, transport):
     return configurable_inference, ircot.remove_wh_words
 
 
-def config(upstream, strategy, limit):
+def config(upstream, strategy, limit, dataset="musique"):
     import _jsonnet
 
-    path = upstream / "base_configs" / f"{STRATEGIES[strategy]}_flan_t5_xl_musique.jsonnet"
+    path = upstream / "base_configs" / f"{STRATEGIES[strategy]}_flan_t5_xl_{dataset}.jsonnet"
     content = path.read_text()
-    values = {"valid_qids": prompt_set_one(upstream)}
+    values = {"valid_qids": prompt_set_one(upstream, dataset)}
     if strategy != "A":
         values.update(bm25_retrieval_count=15 if strategy == "B" else 6, distractor_count="1")
     for name, value in values.items():
@@ -189,15 +189,19 @@ def select_questions(official_test, qids, count):
 
 
 def max_metric(calls, key):
-    return max((call["sampled_peak_memory"][key] for call in calls), default=None)
+    return max((call["sampled_peak_memory"][key] for call in calls if key in call["sampled_peak_memory"]),
+               default=None)
 
 
-def run_question(strategy, row, example, decomposer, config_map, transport, upstream, aliases, normalize_query):
+def run_question(strategy, row, example, decomposer, config_map, transport, upstream, aliases, normalize_query,
+                 *, dataset="musique", references=None):
     transport.events.clear()
+    if references is None:
+        references = musique_aliases(row, aliases) if dataset == "musique" else row["answers_objects"][0]["spans"]
     result = {
         "qid": row["question_id"], "question": row["question_text"],
         "gold_answer": row["answers_objects"][0]["spans"][0],
-        "gold_aliases": musique_aliases(row, aliases), "selected_strategy": strategy,
+        "gold_aliases": references, "selected_strategy": strategy,
         "upstream_strategy": STRATEGIES[strategy], "classifier_probabilities": None,
         "classification_s": None, "selection_mode": "forced", "started_at": now(),
     }
@@ -237,7 +241,7 @@ def run_question(strategy, row, example, decomposer, config_map, transport, upst
         if strategy == "C" and (not exits or not followups_match or len(calls) != len(exits) + 1):
             result.update(status="failed", error="IRCoT retrieval or completion did not follow the upstream state trace.")
         if result["status"] == "pass":
-            values = score(answer, result["gold_aliases"], "musique", upstream)
+            values = score(answer, result["gold_aliases"], dataset, upstream)
             result.update(em=values["exact_match"], f1=values["f1"])
     result.update(
         generated_answer=answer if calls else None, retrieval_queries=queries, retrieval_steps=len(searches),

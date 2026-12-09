@@ -1,0 +1,2475 @@
+{
+  "upstream": "0c88670af8707667eb5c1163151bb5ce61b14acb",
+  "seed": 13370,
+  "threshold": 0.95,
+  "selection": "balanced prefix within available hop/type strata",
+  "counts": {
+    "previously_observed_offline": 200,
+    "new_to_this_study": 100
+  },
+  "source_sha256": {
+    "released_test": "6482d1c567f7a9f169e96f01c1c5c85328026c8c8c88f2116f48482c2a1c7db9",
+    "musique_raw_dev": "322874c95ffcff69087246eb4b4d2bc4a1f6cb1849d03d2bfa5edcf28e5d53b7",
+    "2wiki_raw_dev": "664013d34f169ed5223aedde0c8f013ac6be9568426966319240f722867c5b2d"
+  },
+  "historical_cache_sha256": "327e5c8cbab528029663f98f07db63dd42f33ba4c853ced534e6a29091f4df86",
+  "classifier_split_sha256": {
+    "validation": "11c77c1a13920e7efc5d4138e311f2fa61dbca6966c4559e0f525058b2fe51bd",
+    "calibration": "bdc96c55c0e100e62797e35369ef0123f220217804a5561414a1b365d15f5e6b",
+    "test": "7ca334129b520b62711e0194d7ade2e6a32596d1f83fa2858f7d65d2da73ae41",
+    "train": "32f4ebdda13fbf1b8ea280e039d447bf7885a3ebb1484936bf9d4bfd30d358e5"
+  },
+  "phase4_manifest_sha256": "556ed9e62692822a60b1b0b7905ac75382895be0a0bec89f3cc9798fc65fbb59",
+  "audit": {
+    "squad": {
+      "released_test": {
+        "eligible_exact": 500,
+        "near_screened": 250,
+        "near_excluded": 0,
+        "chosen": 50
+      }
+    },
+    "nq": {
+      "released_test": {
+        "eligible_exact": 500,
+        "near_screened": 250,
+        "near_excluded": 0,
+        "chosen": 50
+      }
+    },
+    "trivia": {
+      "released_test": {
+        "eligible_exact": 500,
+        "near_screened": 250,
+        "near_excluded": 0,
+        "chosen": 50
+      }
+    },
+    "musique": {
+      "musique_raw_dev": {
+        "eligible_exact": 1350,
+        "near_screened": 250,
+        "near_excluded": 0,
+        "chosen": 50
+      }
+    },
+    "hotpotqa": {
+      "released_test": {
+        "eligible_exact": 500,
+        "near_screened": 250,
+        "near_excluded": 0,
+        "chosen": 50
+      }
+    },
+    "2wikimultihopqa": {
+      "2wiki_raw_dev": {
+        "eligible_exact": 11576,
+        "near_screened": 250,
+        "near_excluded": 0,
+        "chosen": 50
+      }
+    }
+  },
+  "questions": [
+    {
+      "question_id": "single_squad_dev_4479",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "9dcb8376828d7976be7f42722ca75d00ccc3b8dadceeb3aa843b6544ca7581ea"
+    },
+    {
+      "question_id": "single_squad_dev_7738",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "18eae998bb133ad40779e193aca7087b7308c5947e95172730b613c639482847"
+    },
+    {
+      "question_id": "single_squad_dev_3953",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "dfd75938e463b4b23e38e4340bff56bd89bea7c325ab068165a68025489d448d"
+    },
+    {
+      "question_id": "single_squad_dev_1442",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "866cdbd1e0c123c24b7a42513ea554eab8f52827391f4da2fc7597b30900e59e"
+    },
+    {
+      "question_id": "single_squad_dev_8791",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "4986fbd9eec05a9ac9d57e7c821aed8dd5f16ddb3387ed15e61693cacd22a4e1"
+    },
+    {
+      "question_id": "single_squad_dev_1746",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "1369e9090d86222543c35cff47dff67c71ef78994e272db3faf5520daafbf533"
+    },
+    {
+      "question_id": "single_squad_dev_6193",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "4ddedb903c6de12089d1ca172d54f7b13c68162852f77f22fa98bbfea98c3302"
+    },
+    {
+      "question_id": "single_squad_dev_4804",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "424a4046416688272f1a17432d847f6ffa8206bbb94a745dfe4fde422c708a34"
+    },
+    {
+      "question_id": "single_squad_dev_2664",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "f5e9810f13278257cadde0097d0099b82cc36e220cafcaa15d498a9fe64c280c"
+    },
+    {
+      "question_id": "single_squad_dev_8294",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "ef14f8dd97874aedb409c37e67b092f8aaf10ab5d0fe65874f54c999bba7c093"
+    },
+    {
+      "question_id": "single_squad_dev_5307",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "cc77fcf6354bc337cff72b57e91840e75a8e3840476c1458bd8527cd81d004a3"
+    },
+    {
+      "question_id": "single_squad_dev_6032",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "d88f4180541ec2cc1a802e521f6e51d748986ffd4b06afdd87e9ed7ba7b6471f"
+    },
+    {
+      "question_id": "single_squad_dev_2581",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "78a5124817384332e025f8f7425a373c5a888db57939d281c1ff419f0bdef319"
+    },
+    {
+      "question_id": "single_squad_dev_8705",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "2a48181223d212b12049736e649e27533ce8f3dae971ade0a59a458ae3a23953"
+    },
+    {
+      "question_id": "single_squad_dev_840",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "531924585cc67a8e22e03d9d172dd1c341b257b3840afd860a1a5035571c2f49"
+    },
+    {
+      "question_id": "single_squad_dev_2702",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "34f94f0426c3e583929c94d207f2478a53be6d9a8e235f8d22609525efed66b9"
+    },
+    {
+      "question_id": "single_squad_dev_6645",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "86b007c58816278d212fdbe47136f3b23ac72c2008667b69b5152f8e6c722cb5"
+    },
+    {
+      "question_id": "single_squad_dev_3151",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "89bc1ad8dd3af72edc5c203135353a4922ec0c096aa829f06ce8cd3307f8eb60"
+    },
+    {
+      "question_id": "single_squad_dev_6140",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "10b8ffb167ff6b9ebb6b837ec49896aafbe325e49d4b9d7ccd1a08305ff7b094"
+    },
+    {
+      "question_id": "single_squad_dev_4748",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "0a5ebfd2080db8803c2aff2c526f5df7474564bb0bd9559f2901946412ea670c"
+    },
+    {
+      "question_id": "single_squad_dev_7777",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "02552d42ac3ab9b664e2229f7e0a5011178db82a4c097554f4b6646625efb082"
+    },
+    {
+      "question_id": "single_squad_dev_5266",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "5d1a924ed2050c0a67e30b11016fc268e43dfb630e4615bd47fcb61b1f8b5b62"
+    },
+    {
+      "question_id": "single_squad_dev_3201",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "71654961e4599e666c38e76bc6c2ff158c81d9cd30ec9b21fc0f76cfab50c701"
+    },
+    {
+      "question_id": "single_squad_dev_2272",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "b2818c0d4ed9cf17affb3f6874eca819d18f8c354e6ef17c5ebc020ce61b3127"
+    },
+    {
+      "question_id": "single_squad_dev_6598",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "d70b45f9d9d018fabc050715d0395c65cf77b3b2a0d882fed2d704428cbf01b1"
+    },
+    {
+      "question_id": "single_squad_dev_4095",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "df188039617c281ff7c98fef0afd4dc42b5cfdd0fdaf2ae9a3dfc005ab0a4b7a"
+    },
+    {
+      "question_id": "single_squad_dev_7804",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "efab4ea523f841759d9ae83c0cd7346b565a8a0c447cf052526fa7c6336375cb"
+    },
+    {
+      "question_id": "single_squad_dev_7841",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "244e20e734b60d01d6c99482b098b71743ef5f6006f4031d921bda1ecaede438"
+    },
+    {
+      "question_id": "single_squad_dev_8309",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "ff20055f29d700906d6ad291f5a9f040ba77f50438c71b8fd0c115d4b2a7c0d2"
+    },
+    {
+      "question_id": "single_squad_dev_7179",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "fbfcb3b3bd12d1a8b8c806e7ab5d3c9cdf0eba856be7e88017a8561439109640"
+    },
+    {
+      "question_id": "single_squad_dev_19",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "8551eb91eb02a08ccaac8e2d78977c6d3b80fb0eda3a9c154a8661245a8686f3"
+    },
+    {
+      "question_id": "single_squad_dev_6148",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "c7dbddd99c99f84f9bb18fae743133ba6fc4fac45d649b6b883b8636e712ad81"
+    },
+    {
+      "question_id": "single_squad_dev_8631",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "d1394e401327d5e53ccba600304e8254010d2ddf76a38feae932b56a3939a44b"
+    },
+    {
+      "question_id": "single_squad_dev_7485",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "7f6695b34249f1be08f76e175ec33d26c79d0a71d7978a22d22a957e1ab2e978"
+    },
+    {
+      "question_id": "single_squad_dev_1557",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "9773b9a5ee20046c5d47bbdd6fe7b8af045ccdeed321e9d241b269d6ff881510"
+    },
+    {
+      "question_id": "single_squad_dev_2329",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "218742249c8f90cd8426ea6fb567dfe4b99ff20633c81e58904ec66956184acd"
+    },
+    {
+      "question_id": "single_squad_dev_2854",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "0fba0a6d17412374337e60fd125a7affe9d36ff87c05f6a4b5402a0615a251e1"
+    },
+    {
+      "question_id": "single_squad_dev_8596",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "906f29db2a06ec5deb0db9e44a5bd4e7d7e6ad480c27aaa384dfa35a401cbf28"
+    },
+    {
+      "question_id": "single_squad_dev_5933",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "67f436f80fdc67fe89ef27394504f76cefb86c265659cdc9b025507221512410"
+    },
+    {
+      "question_id": "single_squad_dev_451",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "69f49c99ec029aa85864c99bf4b12016425361b6e86f9b312a109d2a14f64fad"
+    },
+    {
+      "question_id": "single_squad_dev_5441",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "75fad73f36f9d4246b97faef94726ce9d3432dafbe81e216a6b159c413375605"
+    },
+    {
+      "question_id": "single_squad_dev_1007",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "f2755eb2220bd0f7b86faa088e2ca908010bfbe14d948c347a0f13f0713db7dd"
+    },
+    {
+      "question_id": "single_squad_dev_3609",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "1844c2a35aee9f857455e5f4c206b17a91821f99ae17201e766d793b0af0d1a3"
+    },
+    {
+      "question_id": "single_squad_dev_159",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "cc48d3aecb5c1996915a5de5ece93b049fdac0610f46704da36893a177c11c95"
+    },
+    {
+      "question_id": "single_squad_dev_7966",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "cecf78cc861c79f96c744cbc40269a8eb41d86908f9dd6601885ced19f5ee663"
+    },
+    {
+      "question_id": "single_squad_dev_5462",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "54bb46b14011e3def41b92b21691e0fe331a1b63475bf82e368782382fd261e5"
+    },
+    {
+      "question_id": "single_squad_dev_971",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "d79ab183de18c9c59b2a6fd1f5dc0bce903536a3fb2baff3b345d5c52d6b2242"
+    },
+    {
+      "question_id": "single_squad_dev_6518",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "43badfbf6bf3eca3cb7e967c9b8f748dc62ea57260ba1ed9fe7b316f1f32a131"
+    },
+    {
+      "question_id": "single_squad_dev_3871",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "bda671aa88ddd31cc65c75b1e783bec440f4209cc989f535ad019ed5bd4c59e5"
+    },
+    {
+      "question_id": "single_squad_dev_1677",
+      "dataset": "squad",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "aa58d978bad2852ba5324b3ace47aa2a3f005433325b4312ae18901570fe14bc"
+    },
+    {
+      "question_id": "single_nq_dev_5605",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "f1ff58da92f46bebf2d2bb4b460a5b5d49f75ff259d179c09dc68a4c5bfa568f"
+    },
+    {
+      "question_id": "single_nq_dev_5415",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "1fc4e033a5c735117a9f0641aa02371dfacbd965c8f428523c589350ee5153ef"
+    },
+    {
+      "question_id": "single_nq_dev_1070",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "560907d96c6f7d67772ee1ef239d5505068049f9d7fa3ee64902475a77ca9ea5"
+    },
+    {
+      "question_id": "single_nq_dev_3261",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "2291f9287583c3802f669718aea3199120a4590905b960d174e4f781e2eeef7e"
+    },
+    {
+      "question_id": "single_nq_dev_825",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "1c04d744d60442ab03dad268b2860e86b1ed514479de1e576a283949ff48c2b6"
+    },
+    {
+      "question_id": "single_nq_dev_6007",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "b9b825196d281e7edb3aad3147d14d49d8bbad5127cba429510d9c8323fd56f6"
+    },
+    {
+      "question_id": "single_nq_dev_1815",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "de82bb2f61f5642f51ba5a880d50a7763d21e5419cd81772e21314713a0c2878"
+    },
+    {
+      "question_id": "single_nq_dev_1292",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "382d1cbf825c3cce4211b6bc616dea8e681b31e37d0ad4e1495f2f9676321a82"
+    },
+    {
+      "question_id": "single_nq_dev_3698",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "793c10ce31df86e636d88353cfd9e7908375358ac5d0ee95beb6fb95c6dba695"
+    },
+    {
+      "question_id": "single_nq_dev_4846",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "e19160464ccf50bf7a93e107a5fb3d7b666256523dff53f98cc92b58e1f6ee09"
+    },
+    {
+      "question_id": "single_nq_dev_1748",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "4a1fc771f3c19608dae327d87a2ffc99b234fabd55d9e65518186c9b9423fdc2"
+    },
+    {
+      "question_id": "single_nq_dev_2047",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "1a9459540333911b15bc90fa2580206ae395f0ae604a228cca0dbd43512e662c"
+    },
+    {
+      "question_id": "single_nq_dev_5161",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "0023866c0b31abdd0e6c769a63d574b6b962641e93c2329c56ba85fd408e115e"
+    },
+    {
+      "question_id": "single_nq_dev_2461",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "b5b7dae88045e7c0266c1f7c7a0b6ae2ff7d5a8cdc2ec6efadf6d9f7a6f563f2"
+    },
+    {
+      "question_id": "single_nq_dev_4069",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "abb7242b38eb7b8a4306147eefd5ce03e2a304c1b159ae097c8c536fe357540c"
+    },
+    {
+      "question_id": "single_nq_dev_4631",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "4ea271763b7b4735ebfde7266aacd54464fb9c92d72d286aed0825e299ec6e47"
+    },
+    {
+      "question_id": "single_nq_dev_3465",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "5a9193d7c0a8bd6501fc27a281d09b57380a532db309d130316f65e10d111f40"
+    },
+    {
+      "question_id": "single_nq_dev_2420",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "f6102ea5e425e9ac9687c54132a8c358120aac85d223b02ed99e657e0396095e"
+    },
+    {
+      "question_id": "single_nq_dev_1963",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "1c6366f30d56f2336fbf0b24989ee66bdc6a44b4fe9d483a92460b0105bbb0cb"
+    },
+    {
+      "question_id": "single_nq_dev_4443",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "59e40e8dfce139f8ae38db68bad4dfeed8cf00f26b1e60116f8ac1279bf5d95f"
+    },
+    {
+      "question_id": "single_nq_dev_2401",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "480c2baad4c02fafbdf612087cbe5f6448320a1d655f3abe028eb9e7652c5030"
+    },
+    {
+      "question_id": "single_nq_dev_2894",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "f113ea18183982d540490e11813f48a55372e51e38dae7d9576d92efc7cad78c"
+    },
+    {
+      "question_id": "single_nq_dev_3618",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "9fd0f9dd3ab7d995931db2178141e55d429422727ec189e48c2fa65c1f732eab"
+    },
+    {
+      "question_id": "single_nq_dev_5951",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "6c1eff7c6c72b2e3468803ff490635eed181b62176dbb7741c9e328a418712d8"
+    },
+    {
+      "question_id": "single_nq_dev_1114",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "100f45596b993c0a37270b924e75db4ad8f592aff06fd96cf36c842c1e5a1cd2"
+    },
+    {
+      "question_id": "single_nq_dev_934",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "9fb0c3f779bf75a4952d3e92183d5133abfe3754f445374fd245d727c4e5eca8"
+    },
+    {
+      "question_id": "single_nq_dev_1349",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "42e1728f92e38c7ea31f61345d71d5c3effcf0046cbdddf11c1b97281d1fc08b"
+    },
+    {
+      "question_id": "single_nq_dev_1545",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "88772bae253e1fa989b4128bf5c20de2a361515e82755e0fad68c182f24c18b4"
+    },
+    {
+      "question_id": "single_nq_dev_4213",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "7e0274140cdf0db9258cb64118fe1795a1434b18858e7b1d44adcbc54bbef42e"
+    },
+    {
+      "question_id": "single_nq_dev_4842",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "79a79260958efa1ad5bfc1b6e19c245da8a7cf3b1200aa8fed2a0cf652167c6b"
+    },
+    {
+      "question_id": "single_nq_dev_1048",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "ab3612fce99517f9d37c0927d60a6d777a4494ced6a5551b8225537020e73f90"
+    },
+    {
+      "question_id": "single_nq_dev_3413",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "172fb8bf6ec0ae0d19440007275e3f9a5f3e40fb6db87b097251399cceb008df"
+    },
+    {
+      "question_id": "single_nq_dev_3854",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "96c14b6ed435d70f0da0c82d3b8f1e36007359d6a10839c3efea8397ddcddf46"
+    },
+    {
+      "question_id": "single_nq_dev_2576",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "f854193c2d7ba6e0af21a242f3fa998c41e928ffa041847bfd9a8f2765973b03"
+    },
+    {
+      "question_id": "single_nq_dev_3363",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "8553d1d71eb37eea9ef486bdf6c190558820132053911d93108814021335c16d"
+    },
+    {
+      "question_id": "single_nq_dev_6499",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "88e27eb77901589031e1dcf1b72fdbdbc458c09ed5b9c937ea8b6a754f642a22"
+    },
+    {
+      "question_id": "single_nq_dev_1128",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "490d76f7fefe754e58f57b868d586df899d35b329676d4d0d44a086f5acee117"
+    },
+    {
+      "question_id": "single_nq_dev_5904",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "2703cb0212b03dba35684783a848800a51901a1830e17608e8fde122ee69c7a4"
+    },
+    {
+      "question_id": "single_nq_dev_2985",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "8bc1510a1804eaf45c9124d51255d22721ce6cfda5e28e0fc362483cf44a91f0"
+    },
+    {
+      "question_id": "single_nq_dev_6064",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "a6edc97f26ffe88d94705c932ad6e9a7033d599109b4a2674356dab5f501abec"
+    },
+    {
+      "question_id": "single_nq_dev_2503",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "1b46696b901ecfbf26b0eff066ffd2f0401fce379fbed3f524f89b25c4ba3656"
+    },
+    {
+      "question_id": "single_nq_dev_3026",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "f6c162857676adfb9310c832a47be82bd90ab9dc3b065b2a76c3ec000a61ca2a"
+    },
+    {
+      "question_id": "single_nq_dev_3931",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "d6a42e67d9838b60a8442f7c3fbc0fa132f025ca175aca2f38b2ee8e1322b39f"
+    },
+    {
+      "question_id": "single_nq_dev_2534",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "8a6164b84581dbd3b96df664f1ae859febfd41799b56517b1730608b4389480b"
+    },
+    {
+      "question_id": "single_nq_dev_3755",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "b289a35c8c8c6f0606ea8fe3d96281ee87a8153060b4d7ece437ce81a67e7d76"
+    },
+    {
+      "question_id": "single_nq_dev_2615",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "d460b788fc4ccaf05ae1fe4a7a3c62b1d7a730fe477041ed82b410afc8999cfc"
+    },
+    {
+      "question_id": "single_nq_dev_1996",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "6f414240d0cfe016522dc1ed8058429cac0c4d177687589ebc8ec9071edc0b24"
+    },
+    {
+      "question_id": "single_nq_dev_5905",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "80c1be30f7229d02d5d472b09f856ed804db74339ae861be8c8ef2ee7f5e0b8e"
+    },
+    {
+      "question_id": "single_nq_dev_2822",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "22615b8ea49e82f2c517d24399d42c81414ae61ea450c949e7ba609d05944c56"
+    },
+    {
+      "question_id": "single_nq_dev_555",
+      "dataset": "nq",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "0379b301f389a80f20888027e65adfb2be7cbcd7516dd57b9d44cb8cf9b9e43d"
+    },
+    {
+      "question_id": "single_trivia_dev_4025",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "f9a5895ec6cb9dad974009bfcc8e4d6fe6fdffca9a31c119de07c062266ccc73"
+    },
+    {
+      "question_id": "single_trivia_dev_6598",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "d011022f9a445e36ed150e76ed0e2907f997b4fe74d2853de9b5aec81f221c73"
+    },
+    {
+      "question_id": "single_trivia_dev_2139",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "253cded8c2b5fbf037e87dc43db2860bb7d1977cfc366e12127a747f3d67087a"
+    },
+    {
+      "question_id": "single_trivia_dev_371",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "174db6bcef7c913ab4d93d06390bcc3cfc33b06b1dda01d446f8002301c9d81b"
+    },
+    {
+      "question_id": "single_trivia_dev_549",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "6e608026cd0c1812ded637f195313004ee498c0afd7614e5e88bcd7e31fa69b0"
+    },
+    {
+      "question_id": "single_trivia_dev_1229",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "fcadc9100e7e68d795752c6ef562c70d5a46a43afb19bd0cc2024cfec1ff2090"
+    },
+    {
+      "question_id": "single_trivia_dev_3686",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "a6607f8ca8392d4de2c5b84b92bc1d0b876644a18f1b55f142573b1682e5edf9"
+    },
+    {
+      "question_id": "single_trivia_dev_6546",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "a395ae8174cb18d7c403cf393139f44072036a057062f106ec3ed9250a52f62f"
+    },
+    {
+      "question_id": "single_trivia_dev_4748",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "e15c7dd9a50df58871f7c156693eb8da1a4e912de1c0ebac60b3f1bb44fbd3c1"
+    },
+    {
+      "question_id": "single_trivia_dev_1631",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "8c739e9e6a31332b2a0ff4696f4592ec072228c46642a5b11ee089a0e116ae17"
+    },
+    {
+      "question_id": "single_trivia_dev_1557",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "16413530dc8a28b24c07ab28c2fea2b6d27442f8c2cb242cc8e72bee0010b3e7"
+    },
+    {
+      "question_id": "single_trivia_dev_451",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "5b2d21dcaf5b0619a7d1becd793fb1be464fe483bcffbb2631f7343daa3eaf12"
+    },
+    {
+      "question_id": "single_trivia_dev_448",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "ee1c6745f384fa2e77ae3d25cb0bc37578fafadd5a9d588c347705004c7e5bee"
+    },
+    {
+      "question_id": "single_trivia_dev_2051",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "5777d577f5f96612f94cf6c8aa0a696a28ebe2bf373ddbb5ebd1da5d83e0049b"
+    },
+    {
+      "question_id": "single_trivia_dev_4425",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "3ec5b0379c9461dab936d5a75b7d6469413d151cab438272db81d63b4ac0a67b"
+    },
+    {
+      "question_id": "single_trivia_dev_3948",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "ba61883c0dc3a9e99acaab4ebd3785989f3dfeb687a6c329dde725b1d1340e1f"
+    },
+    {
+      "question_id": "single_trivia_dev_5053",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "572729d5f359ad71b79f14b98145ce4ed2b2eea91a49b4a48a33739229343bfe"
+    },
+    {
+      "question_id": "single_trivia_dev_673",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "9e91a27e33b812cb68996f72afa787dac004e304a71439cf6b39c916dafa2696"
+    },
+    {
+      "question_id": "single_trivia_dev_5291",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "18f648905bb100e23108434c09f27b9ce392a31d1cffa91d5dc6737a7442684e"
+    },
+    {
+      "question_id": "single_trivia_dev_1160",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "dd61c2724ee301e713488dc8c2b5c916527ac000f3c1c22c213ed327598b65c8"
+    },
+    {
+      "question_id": "single_trivia_dev_5819",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "cb097ec385fec733bd820f67f2e7ee0eb79673ba4c54c468884213565d03ae5f"
+    },
+    {
+      "question_id": "single_trivia_dev_6961",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "f97b27f8b8f0c094f2fba7e5fa6189c9d9d60c948691d7a9b0e1ca1a813f1d4b"
+    },
+    {
+      "question_id": "single_trivia_dev_4824",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "099bb39751bcfbe6709b936594b6941bd31016ee25834db1077a91dc76ebe0da"
+    },
+    {
+      "question_id": "single_trivia_dev_4872",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "a014f4906ca314b8864ae814cb39fdaaa48724441076520114b5adb60e749e66"
+    },
+    {
+      "question_id": "single_trivia_dev_6249",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "5f6e5b24586a6267020d9f62f9b1bb714f00fc1be8dd72683cd46a5a0c94996a"
+    },
+    {
+      "question_id": "single_trivia_dev_2566",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "998083b26f452d400095bdf85ad83aea867b2b7615826ccde3133acec5bb45e9"
+    },
+    {
+      "question_id": "single_trivia_dev_648",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "b7e3154e5c29c64e9862e5ce4ac108ad7d5e02169dbe99d6cdc31a4549f177e0"
+    },
+    {
+      "question_id": "single_trivia_dev_2609",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "c55a5f1d6120a3efeab67a05dbdf19fbff83ba5ec96ad9e7617cc66ea6df6cf4"
+    },
+    {
+      "question_id": "single_trivia_dev_7024",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "b86710edaf5a48c0b3aa95df080cc40652206316b895e1844c44294761c7f154"
+    },
+    {
+      "question_id": "single_trivia_dev_2498",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "6b0977762883ace3edc89681a3c4e8927d5a90e746c22538091fa3fd8aba0470"
+    },
+    {
+      "question_id": "single_trivia_dev_704",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "2907728834a194efa9608848feee1bb11ef80ae9143464bb7f99c7192d37b374"
+    },
+    {
+      "question_id": "single_trivia_dev_4821",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "8cbb4805847f40fa7f971dce2f574c2c19c8dc499dfbd005e75795161f31fe04"
+    },
+    {
+      "question_id": "single_trivia_dev_8197",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "6e029aa9ad939494d5f60b4c622751e7c36da94beb6cca99cc5ff441558ff31f"
+    },
+    {
+      "question_id": "single_trivia_dev_8223",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "9e6cba2fc50bd463d6e3d0bdc7b548dc3feb65bc8f6bae15b7b200cc5044a90c"
+    },
+    {
+      "question_id": "single_trivia_dev_5768",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "64a5cea7dba49dd0f58ab2f2e776bd6d454354a50d40294dceb570ceb1815943"
+    },
+    {
+      "question_id": "single_trivia_dev_6971",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "ada217266205d4b96464577300f51cf555526b70cdef5270007fa3b5af2ef05c"
+    },
+    {
+      "question_id": "single_trivia_dev_7450",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "899e9587e8d2777e3a5061f7388ce28ca4d4a4150de460c43331ef5cf3502c52"
+    },
+    {
+      "question_id": "single_trivia_dev_8033",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "2b3ef8943e6c1b4a90c1470fecf76a2fea75338c10201e5f51b7ada8a755096f"
+    },
+    {
+      "question_id": "single_trivia_dev_2581",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "b9d56d039d844069c5d5c52d926716cc904e692bf4c206f2aadde8298a988bad"
+    },
+    {
+      "question_id": "single_trivia_dev_4519",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "52fcf4846eb0dcaa6b8dbcb08708cc01a9fde817aa8502bd9a1d1cabb8b8fa09"
+    },
+    {
+      "question_id": "single_trivia_dev_2661",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "682a8523bcbda653e6a723793d74108a4e75fe0be25e88febebcd8cdc652237b"
+    },
+    {
+      "question_id": "single_trivia_dev_5265",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "d071bd0275488234594a96aecb3ced90a031391cf273e00e3f641bbc3f136978"
+    },
+    {
+      "question_id": "single_trivia_dev_596",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "dee595fc5732937e7da25271139c7f5e0c6b914b261a7e998c1f978c4bc42fd8"
+    },
+    {
+      "question_id": "single_trivia_dev_7820",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "aab15f14036a48f4be535329f9965dc8d02b73e291ca76277996a2e0098bb512"
+    },
+    {
+      "question_id": "single_trivia_dev_5339",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "3305a372ba82172317ecac9248bab1b287d2443030d93e13365d60fd2ee01111"
+    },
+    {
+      "question_id": "single_trivia_dev_4550",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "41d5290e976fa9e2d3619a31815f7f67ca45d6966c102e6df0082f4728bd1e01"
+    },
+    {
+      "question_id": "single_trivia_dev_6148",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "2a4e5830ada9983e81c355bbe7132001134e3f2cbbf17a5efb3d3ff56c099d9b"
+    },
+    {
+      "question_id": "single_trivia_dev_6383",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "b9c54de25fb6d26f46662846a7019c3774e78d0c4612e83fce002cd9a7e6ab02"
+    },
+    {
+      "question_id": "single_trivia_dev_6365",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "905941b8fe9485b9cfa27ce1820b8c730c4b785b27af1dc0d4124d53478d2301"
+    },
+    {
+      "question_id": "single_trivia_dev_2927",
+      "dataset": "trivia",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "unavailable",
+      "question_sha256": "d703fbf72efc1158473456ef777a30f211ce5e313e43f60ee21c6f9004b0ad93"
+    },
+    {
+      "question_id": "2hop__132854_417697",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "32c46bb05d4b161b334bf68c31bbbac6227e776b23279a48ec23a9ab0d7b7f17"
+    },
+    {
+      "question_id": "3hop2__89854_92991_76291",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "58f532da76890b0cf51b195e94e54c50b1962cc39141da96cf94d43fc6ab2ca9"
+    },
+    {
+      "question_id": "4hop3__316459_41402_157761_13584",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "dad085e8f24bfa675ea0220f03e166ca17ee37ab7ded16b16d92fd19cb5493fb"
+    },
+    {
+      "question_id": "2hop__14095_15463",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "21c29bd4d531cd40e749e84bc0114b984026f4d5138a2acbf9d636021895ee94"
+    },
+    {
+      "question_id": "3hop2__569322_467331_162182",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "4cfa23d04aa87256cc8b45b605c55e5df1f2e88e2d422fac37041e03d188b555"
+    },
+    {
+      "question_id": "4hop1__105688_17130_70784_79935",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "dda50431b5be9d3123e9e6bb2ba3a958b15ce9b078ee7c03860333b88b4a9682"
+    },
+    {
+      "question_id": "2hop__21104_16334",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "c3cfc9eee87eb40ff2607e53c9186e12317b07465e0081d4fd7d81b183e63ebc"
+    },
+    {
+      "question_id": "3hop1__145194_160545_62931",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "d631adee8d22faa9382fa0dd7a8e10f06913423563ac5f653f4d7f311b93ebfe"
+    },
+    {
+      "question_id": "4hop1__47210_53706_795904_580996",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "930b11921d039a63ee841d41a2289b8643d198c373a5ffd520dc1550dd72856e"
+    },
+    {
+      "question_id": "2hop__76314_177869",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "14a86bbca812b60c3596dd119dab03e2a43c0f5e4d7cccca4d7d6a1525632564"
+    },
+    {
+      "question_id": "3hop2__106842_30645_84681",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "c830bc807672a21ac07f22fe753465208659fdb388dd0519116b0ecbc036a4c0"
+    },
+    {
+      "question_id": "4hop1__236903_153080_159767_81096",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "ee0aa17411d1454882d4100ce475d8514ce09d27e753111e42e0f762678161ef"
+    },
+    {
+      "question_id": "2hop__846921_160249",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "0f73d03b1214190ea024acb9e151b7f59c288d5abf494e62671c8b4ed5a26d38"
+    },
+    {
+      "question_id": "3hop2__132957_51933_40768",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "de8410843fa24728f546ef5f564668ba7c39ee5c5c042131b3a86dd1019862df"
+    },
+    {
+      "question_id": "4hop1__58323_375563_161848_53331",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "e66c62fd52fa5968d4ce6b07ca1ff1071715e375c16cd8652a80171e64317b32"
+    },
+    {
+      "question_id": "2hop__145203_34088",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "44ec5e87790e663ffd02921eb4e97b9a5b4f5f26a03f97eea8b38f6f8e45ccdd"
+    },
+    {
+      "question_id": "3hop2__91678_90098_10557",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "81b10bb41c56bb15b435f2d93da80399909a9e8db31141bc0b8e269cbdad5b0e"
+    },
+    {
+      "question_id": "4hop1__166471_49925_13759_736921",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "9d1e9e95745cbe0bb0c51ac585d0bca7753e9baa8d9f3f013f1fc24facc4ea51"
+    },
+    {
+      "question_id": "2hop__126299_396277",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "2b29865b43166c8b8d8301f8272e2ff010779c3bdec81b2b6d9b87f82ffec945"
+    },
+    {
+      "question_id": "3hop1__157177_625046_613900",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "16d1abedc1bbc7ce320cb6f00ce0fa16613990d2f0190be3776b368f9af55638"
+    },
+    {
+      "question_id": "4hop3__547073_88460_30152_20999",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "5df276ec4e9d0f31cd5d810ee4c976cfbacad0930ac6f6b5e4bf0c7930fa4844"
+    },
+    {
+      "question_id": "2hop__274110_413723",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "c209bb8942c3710270b174ed83e41b2edec75f488cb46cf64852f1f2a32d53bb"
+    },
+    {
+      "question_id": "3hop1__208108_547811_41132",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "54e66380621ab27dcb44baff28dd0f7d4a8e5109fe6a9cd9c962c8c3d98908aa"
+    },
+    {
+      "question_id": "4hop1__767417_624859_355213_203322",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "d885621e631fedeed38518650ed84e2198f56633e7d4a8f48f2149223023b63a"
+    },
+    {
+      "question_id": "2hop__832795_350510",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "6f9bc7fccb1e8b50e6c3542f47daea40d5fb000343d1aba627e2b0bb7ff2fecc"
+    },
+    {
+      "question_id": "3hop1__857_846_7702",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "eaa1a9de294c319cea21584fde6bb12809941346113d04a1cfd91b4b9d25412c"
+    },
+    {
+      "question_id": "4hop1__31050_725495_49925_267352",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "edc28ea7569778335fa01c0bde861a3c34088ecfd9295d1419b708b52061f730"
+    },
+    {
+      "question_id": "2hop__60686_229757",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "2dc9dd338e66ae312677515b48779a8142c74a65aada3004bb41eaf3fb15ecd2"
+    },
+    {
+      "question_id": "3hop2__304722_330033_63959",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "1c93751498ccbf64fb43471f85bbed95a179c427f3e6c1a2cc7b5866e6b30d76"
+    },
+    {
+      "question_id": "4hop3__673447_132409_371500_35031",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "631df12914676643ad0bd100b4f575f83de57999df3a513146e27eee45d7398f"
+    },
+    {
+      "question_id": "2hop__20685_712629",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "31bc087499107876136918c0f8545f53b65b5a8d01e0cd72b0adc542fef8a2c5"
+    },
+    {
+      "question_id": "3hop1__640171_228453_86925",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "5b4437775ddcc14dd686df84e66fcca03a47b50dedd0efb96434b7b25c3316e9"
+    },
+    {
+      "question_id": "4hop2__71753_685934_70784_79935",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "8c04937e682152841d57f7e230e9f72115dea59d0c9fa4db5fd874c004838c7c"
+    },
+    {
+      "question_id": "2hop__770487_494646",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "40913f5e99ebfadb2a3467f2d648cc2ec3503df7ea3205fdcec2e751c962c33c"
+    },
+    {
+      "question_id": "3hop1__857_846_7821",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "d943fd6e28ae798fa648c77063048a01e65da77a91ff0a9a44cee6a61a6150fe"
+    },
+    {
+      "question_id": "4hop1__151650_5274_458768_33637",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "a477aaae3544702c94d6ec35c69639a5e3a00759ca659691ca3eda43f477d9d5"
+    },
+    {
+      "question_id": "2hop__635187_861533",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "6884de44dd40c4d30a6bacd2b7ba98edbb48a9b7eb332aa71ab217b5c03f919f"
+    },
+    {
+      "question_id": "3hop1__140345_2053_52946",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "197a37054e952d79ab4c94162e83d7f8397e1420c929ad4b35d9662f5414426e"
+    },
+    {
+      "question_id": "4hop1__15607_59747_211319_557671",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "234290467e639c3a11802eecbdbe6e2b98223da8d03a06c5cf1f22b7e9f848b7"
+    },
+    {
+      "question_id": "2hop__130867_54221",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "a871970e55c1a78d540523af0674512d590a819f77b96494f2da5f210dbc9022"
+    },
+    {
+      "question_id": "3hop1__604797_443779_52195",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "c4698d9f9495373aef09204aa36eb19f51ea92993a0acbc9c48d27755bfcb8f8"
+    },
+    {
+      "question_id": "4hop1__199881_765799_282674_759393",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "09e06cd76cda0fcfcc1630c13a2eafa63e56c56ca019968726e5782707558239"
+    },
+    {
+      "question_id": "2hop__433694_20273",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "d736d142a04df5ec0c19881f789ce1f80d76ca78ff96440444a7123d857a99f1"
+    },
+    {
+      "question_id": "3hop1__487301_443779_52195",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "4d699c043ed997ef4c32ddac87b5bbd48fc6953cb7afeb21750ad486f68e4510"
+    },
+    {
+      "question_id": "4hop2__71753_623626_70784_79935",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "2ec914b335fad0f6a5778075d895ef88ed2fb8c4789508e1484354ec2e32ccc0"
+    },
+    {
+      "question_id": "2hop__342746_679190",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "a33e359e0cf460df5a12681777940f827509f8a6a0ef803662b51a2d06636e72"
+    },
+    {
+      "question_id": "3hop1__106845_5188_86687",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "82ccf6c32cbaa515da3ae3b26c2dd176eb6b674f5a5a808ccbe5e5a7eb5535b2"
+    },
+    {
+      "question_id": "4hop2__71753_158985_70784_79935",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "4-hop",
+      "question_sha256": "18c7891759900c98b1f9408830a5b49ec735ca2739f4fa0707451cc8620bf9ca"
+    },
+    {
+      "question_id": "2hop__756620_127399",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "2-hop",
+      "question_sha256": "afdaf80a9a998b27504d0ddb7c27b6ed130334a706f9f0eff6467b6e0cdbb98b"
+    },
+    {
+      "question_id": "3hop2__158279_71753_70784",
+      "dataset": "musique",
+      "source": "musique_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "3-hop",
+      "question_sha256": "23253cdb6012324d4e998a21b4dd8b03d3f1e47b55ee8c1032392a885c93ee87"
+    },
+    {
+      "question_id": "5ac532335542994611c8b41c",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "d6082356e715a8b0bf58121bbdb9134ac59f4797e9287622f46a76787c4c50e2"
+    },
+    {
+      "question_id": "5ae1c214554299234fd042ed",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "134967831764942a40133ad22e5164a9a88ea1e914a9b279901717db1b673165"
+    },
+    {
+      "question_id": "5ae0fe8855429945ae959495",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "924b54a2e3328367f9c118fc7c3f222284b42332130f91d3aada3168e06c9276"
+    },
+    {
+      "question_id": "5a7c49dc55429935c91b514f",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "559e7577ad6859ffce19c6bbb7ddc6ceb3502be2cd1190000447a9c809c9367a"
+    },
+    {
+      "question_id": "5a7a5b3a5542996c55b2dd71",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "cbac87dd753d1d6cb4e4c0079bba86b0a2fb3f2bebab176a7547be962874a2df"
+    },
+    {
+      "question_id": "5aba510f5542994dbf0198d6",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "ed7b127cd79854fb681b421bb1683cc937f45ac7306b227477604d685a1924d8"
+    },
+    {
+      "question_id": "5a75462d5542996c70cfaed3",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "102739909f1880da777b4910790bbd5775ee8fbb7d9243f7ae737fa174b42226"
+    },
+    {
+      "question_id": "5ae1b943554299492dc91b7f",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "be4ff9f5f917da70209cc030ad650820e551277acab809de476c505582ed98d1"
+    },
+    {
+      "question_id": "5a89fc305542993b751ca9dc",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "d857a380b693e14051281f5144acaca7e7b5203a228c1d51577ad7da7a3e9b8c"
+    },
+    {
+      "question_id": "5add78bf5542992ae4cec57b",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "22dc63def2e6232e4c8254e0e78a501ea031350d6f0debc547b5a3d9811fb304"
+    },
+    {
+      "question_id": "5a7c9d2e55429935c91b5261",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "0dfdea98b0cddbb210f840ce129efb73b2e6995e419db6ddf8bf36c10f5379c7"
+    },
+    {
+      "question_id": "5a7eb22655429930675135cb",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "5c4dfe5b71ae9424647945b7242c24261b72f247506eef08fd577ce89864115a"
+    },
+    {
+      "question_id": "5a7ca98f55429935c91b5288",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "c9a3ed95c81b84b726ffa6fb93b6386d20c2ab2cdbf22c1d13859d3d0d422b4c"
+    },
+    {
+      "question_id": "5a74af7e55429916b01641d2",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "6584c126dafad9279c3f93f471ba0506cdc5f36579107a9f716183abf2dac523"
+    },
+    {
+      "question_id": "5a733b835542991f9a20c6b2",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "d867b26647fcb37a404ab0398cb14c315ca206b38f010e236159d445d961db94"
+    },
+    {
+      "question_id": "5a8708ba55429960ec39b701",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "7e00a44964a821f4660722065b5cdc8d4dc30f78490634d8e514d4820e559993"
+    },
+    {
+      "question_id": "5a81f85d55429926c1cdadca",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "1d581c86c94161e66886d165b7aad78dbae9b63953226f7e7b97b99a4c9c1f67"
+    },
+    {
+      "question_id": "5ab529965542990594ba9d1e",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "91381d3932fa60a393ab119688a4b2a69ba078eb4e6b9a14a1293d554411167f"
+    },
+    {
+      "question_id": "5a8dcbc0554299068b959df4",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "72461d07a8a516b46b890a088df6aa8e8e8fd2ef5ea0f32edc76745061395002"
+    },
+    {
+      "question_id": "5ab93781554299131ca422c7",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "7ef2ddc55c1a213927894004924e99a88b5dea9491a67a28a9ce707e2bb4e719"
+    },
+    {
+      "question_id": "5ae4cf975542990ba0bbb151",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "544366e3cf445830e11dbd144407d681efb15d9e50c688efc895d7af3a44183c"
+    },
+    {
+      "question_id": "5ab865235542992aa3b8c8db",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "530fecb559af93b1673ee13f8f22126a4ba59ebd09da69d77848d768f9c17752"
+    },
+    {
+      "question_id": "5a738093554299623ed4abbb",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "9e1f1e2b20abc6c257cc802667fa5ffae82d38189fe5cf4c3e00f39a18d7f0c9"
+    },
+    {
+      "question_id": "5add3aaa5542992ae4cec500",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "9b4146b2c50b5ff381b00fda4ef77703925d87b4aa2a4ecb2e9e1849c3d4018f"
+    },
+    {
+      "question_id": "5a7ba8fc5542995eb53be986",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "c9a4609328df86a114cf26f77e4d4f4147ee491584cf25b2646c41507335f69c"
+    },
+    {
+      "question_id": "5a879dae5542996e4f308885",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "ec86bf28d701beeb576ec28ae7dedd94c26c72fbe8d1630a9c3a8c9afd19f52d"
+    },
+    {
+      "question_id": "5abd648155429933744ab7ac",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "b8c20b8d10e1ae4a7b9999460c9f87c9b5c9175decbb59070f9d65cab1809472"
+    },
+    {
+      "question_id": "5adbd68155429947ff173842",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "8987071dfca6a479012bce365a25771c26be82b187bbc45ec65ba1cb7452eb92"
+    },
+    {
+      "question_id": "5adfda5255429942ec259b5e",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "1690f40a81cd5fd694056cd79841f929b8eab6ef1a6fe94e7f3a9c86e5f6c6e4"
+    },
+    {
+      "question_id": "5a83a4bc554299123d8c217f",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "7245e77fd0239c8eade03a31d4a38d040457a91ce011d115125612d3d344700d"
+    },
+    {
+      "question_id": "5ae402085542995dadf242ca",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "377b15763116e33f9e91ed7a03a70051e1709773101c6aa80227e44b96d864e4"
+    },
+    {
+      "question_id": "5ab467975542991751b4d75f",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "e37185e3514a253a96fdb39f644e596560f09954a771dffb9a2f698f2590e80c"
+    },
+    {
+      "question_id": "5a7af8fa55429927d897bf25",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "0882ccd68d73b591d7533a983f61936d44430f02a4171f949c3bdce158f8514f"
+    },
+    {
+      "question_id": "5ae2b83c5542992decbdcd7f",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "2520f6a6b8f3c119587a91f5621c451d366a1417f6d3f33c0a7f11e68e6ab915"
+    },
+    {
+      "question_id": "5a8c5b635542996e8ac88a75",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "aecc74f3f9d044dd4db19349434405883f4b1644015920b06ef0fe8c020339eb"
+    },
+    {
+      "question_id": "5a76641e5542992d0ec060d8",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "68991e404289267737fee32498833aefd2d5937fc86b7b9e8fef1de0e30640a8"
+    },
+    {
+      "question_id": "5a7a954855429941d65f26cd",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "9e79ec85c7fc501295cd5846c2959e1122e03b5b4e6c673797f12de0a6f796d6"
+    },
+    {
+      "question_id": "5a89e3995542992e4fca844d",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "4f59c19402285c41fa881843a98f56db2ade7a5b3e7640aa5bcdf7b344a6b7fe"
+    },
+    {
+      "question_id": "5ade618e554299728e26c700",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "cdf9dd827e2d56dc777bea8bb2076e674da4db9c3dab96a422d3fc7c63f9fe18"
+    },
+    {
+      "question_id": "5ade811e5542992fa25da7a0",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "71d02ea5b2062ee9460bd986d303ffc6e4cb695cf73b00a2881b3cdc91715ace"
+    },
+    {
+      "question_id": "5a8510a25542994c784ddaf0",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "91e65e013471a10f2212feab49a29065af5f086e903c8e9fdc04a4f9bee81119"
+    },
+    {
+      "question_id": "5a7dbb295542990b8f503a4b",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "979641f74557bbf85130b1e9fd5e55180b496549427e0d0484c8707fde10ebd2"
+    },
+    {
+      "question_id": "5a8cc8c2554299441c6b9efc",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "f44abb50c3099dc0bb6ca330fadc9f677aba51ae53286db59717a72f79b8a6f4"
+    },
+    {
+      "question_id": "5add26075542994ed6169c9c",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "460df084afdb5e342bbe598d457e27160b0e0c26069f8a4e65b2b63ef083b4d9"
+    },
+    {
+      "question_id": "5ae1319c55429920d5234301",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "0f9e741d5feab611221d4bc0cd5c099bc3e9fb1a3ff3bc4ee23f01697165119f"
+    },
+    {
+      "question_id": "5a79caec5542994bb94570ad",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "e00b5ef42c47722d378bcd25b4b036ad2e12fae07b6bdbd11a06b3d3b05f9771"
+    },
+    {
+      "question_id": "5a8aecff55429950cd6afbef",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "ae72428dfab68b97c8af3befbaf0a0dffbfe9e1ffa81f5cc41813501350ac378"
+    },
+    {
+      "question_id": "5abd6db755429933744ab7d0",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "acd440c9e8465f058dd3c41d5af8372276d55df5eba9886139a4a903b72d96ca"
+    },
+    {
+      "question_id": "5a7180205542994082a3e856",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "b22bfdda35a0ff9430a21167f08363b8df7fec0a0ddf547f38d2d791f58d8bac"
+    },
+    {
+      "question_id": "5a7e4af3554299495941998c",
+      "dataset": "hotpotqa",
+      "source": "released_test",
+      "observation": "previously_observed_offline",
+      "stratum": "hard",
+      "question_sha256": "c5bc771242797db7d4107a0d99c919dc39ae25c0710f6d25506794db1a4cceb3"
+    },
+    {
+      "question_id": "9f2a95bd08b211ebbd85ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "5a0ba3f5b07480e0d4b5c2edf1ac4021d02e821d11686cc972dac1e4e6d48fba"
+    },
+    {
+      "question_id": "662f57cc093e11ebbdaeac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "b2c459a4dac0fe8144a0cb813c223fb9b170b7bce16cad7b7dd3a84a2f16282e"
+    },
+    {
+      "question_id": "8cdc97de0bdc11eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "9b189dd5e6e390fb5468cc03e825a141b1cd65f0172243b7d0f3fd38a47cee4c"
+    },
+    {
+      "question_id": "6503f3ce0baf11ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "ca85a9c0fd0de4542fae25589138306989a763eebeb263f2b0b1ec66da6a09d0"
+    },
+    {
+      "question_id": "a186cf8c086811ebbd5eac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "17874e69fbf68ac6a370fbafad7eb8772d03c5053a678d3f43a1f3456ce6ac19"
+    },
+    {
+      "question_id": "79703b0808a611ebbd7fac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "dde562aa4529f4a2246a57eaa5fb503fe501ad5b1b3de21f50365a2b61fabfdd"
+    },
+    {
+      "question_id": "968068d20bdd11eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "769a2f20e8903982ed83968967da9033c3ddd7f90551e408ae72cc7ebfced21e"
+    },
+    {
+      "question_id": "27efedf20bb011ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "fb0bc3a04822ab71c059cb36f1eee42a00ba5ec413c889d9b7018f6180177f23"
+    },
+    {
+      "question_id": "95561eb008e111ebbda2ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "053eeaed3b49d38aa6068d47f2c87cab1fb07b1ec0b2abca0eddc145bd7d3163"
+    },
+    {
+      "question_id": "297ee4f608de11ebbd9eac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "b0a9deb32c26220008aca42f24445dc246ad50e29ab16b967edbd0ca41f5590a"
+    },
+    {
+      "question_id": "9d3c3b060bdd11eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "ef48125b02fabf01ebb8700415bf5ed86d8f07b66223cff0cdd2702057b14544"
+    },
+    {
+      "question_id": "166c71f00baf11ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "788a2f7e7bec1d7d0f404d7248a11f9c20a8955ad3c89a63417d6524ac1592af"
+    },
+    {
+      "question_id": "d8115658089a11ebbd78ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "5b43cc0d59ff6d87898b7ebb2949c5441862ba6a99c3cdba1e9011d1b838a896"
+    },
+    {
+      "question_id": "22df0da7087311ebbd66ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "20f8f7a90b88212b9fc326d418903b5166fa11752b065cfc3338a65622efe1ea"
+    },
+    {
+      "question_id": "73c308520bda11eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "54bac69845316c6fe39045b7776ffba6f7a87ccfde44bd054ba131b4989fa1f2"
+    },
+    {
+      "question_id": "907721840baf11ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "2a429c7a39b00d4af29ea17ee1c3b12dfac34434f1fd774ee14360f32b447643"
+    },
+    {
+      "question_id": "35ee6c6c087c11ebbd69ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "80b0874e3768dc7901c9126eb9a1575f51fe4c8762d3bb5b77b63156e0efaeac"
+    },
+    {
+      "question_id": "7afd930208ea11ebbda7ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "e894b25240c5f6118eb428fa1eb6c31b8fedf0ece9e265f875d40d44ba251267"
+    },
+    {
+      "question_id": "5c0e77a60bd911eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "c6c01499528f059f879b43e26cb0b74ee0811238afc061d543ed9e0bf07d2e57"
+    },
+    {
+      "question_id": "bb3829b80baf11ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "2d36c482fcd605f02fc350e1fe3cfbe95eed27c1dba1a5a98f1a963b2596e63c"
+    },
+    {
+      "question_id": "f5c289da08b111ebbd85ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "ebeef2bc8aec1012eac9653546189916ef670c7de60d8fb8b5f0943f937b8f9d"
+    },
+    {
+      "question_id": "6b68236008b311ebbd86ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "aadf8a438be561f2635748c406f4852a94bc2ed73e337f93fd467c511e627dae"
+    },
+    {
+      "question_id": "25f490680bdb11eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "3bce64a82f09cc04c6233e22b9889864de4c215e5481b45b0b7969e8c41c5944"
+    },
+    {
+      "question_id": "8d4ce1380baf11ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "8ae68079fccda78aecb8d9699baa5c363c144c812241dc79b8056df6ba9ed663"
+    },
+    {
+      "question_id": "f4f22710088711ebbd6eac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "8ff947b57953edab6d932b18929209f6983ffeb884863ec8548684b35d2b53f7"
+    },
+    {
+      "question_id": "f23fec58093211ebbdaeac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "aece2354cfe663b252cd5e0a5407a6d58000c775ca164fc3fbea37bf0df66394"
+    },
+    {
+      "question_id": "87abb0ec0bdc11eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "98f69b4621b50efe7464489dd785c1f25d5821d0e029594b4494f560ba6b3111"
+    },
+    {
+      "question_id": "cdbceb820baf11ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "e489baf867a1f3f12bf87711dbc4a7f6b55c56798df6116ad2649e3f2f4952a7"
+    },
+    {
+      "question_id": "aca3bb3a08b511ebbd88ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "d0096a262545eaa2076c363b8542292b1df6176bf70e2a8dbdf816871e3f0753"
+    },
+    {
+      "question_id": "4d54ceaa089211ebbd73ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "dd22cbf00b483e34ea152a9744d6105014cecb7c9bad962880731c75ab827e19"
+    },
+    {
+      "question_id": "e08da9460bdb11eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "2371a0ab679f0619b3663ae221dca39fe1e610917b9794ef6a27243bb654be25"
+    },
+    {
+      "question_id": "357020f60baf11ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "b8b7f10f91b8c6661799d3dbd1c0cce0b1c7404c6079f652dbe74807355e62c7"
+    },
+    {
+      "question_id": "7a01a52a089c11ebbd78ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "ea4d573b8ccf6daf11fb4c4b0081bc5eb6c2080981d1c33998a8aa4a8e04db38"
+    },
+    {
+      "question_id": "ad059f55093611ebbdaeac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "543713b45c4d6c4fcec9bc19bd5653489649e4899d4fc97d3422cacafb27a966"
+    },
+    {
+      "question_id": "4fcddb780bdc11eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "141753e069298e2f33c672afe96b665f580c0e3a4a47a851222f832bab66cb29"
+    },
+    {
+      "question_id": "5dfccdee0baf11ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "d4730810d5c86afd193a273c881d3aabdfc27fb63ab6d65c565e27fe0b38a1b2"
+    },
+    {
+      "question_id": "19e6c50608d711ebbd99ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "b9f33fe25d016c9d0bbb449d0259b2d39fe19d4eeedde8dfa286051379ed3e0a"
+    },
+    {
+      "question_id": "89c1ccb308cc11ebbd93ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "01d470b0acd84d0f5ec3a3c0dcb7e65c59f66bd3bad9c272e36f03f49f7cc858"
+    },
+    {
+      "question_id": "51c74c9c0bdd11eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "4dca079349a845a22b66b4ce20efe63e6c02516806b8858b18481b6a1287cd1e"
+    },
+    {
+      "question_id": "3e1323ac0baf11ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "fab55fff4daf32584537ee99e0ebe85125064a64c91cdeb32633ba8649536fb8"
+    },
+    {
+      "question_id": "6ac2406408a211ebbd7aac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "346433837809a36b42569e7c9d63f01aa39f3f7c075270c662d284272f3d68dd"
+    },
+    {
+      "question_id": "16e6d7e5097011ebbdb0ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "c439419a6a45e55193aa3c92b57d8e6b26abb9a8452dade4ea1d45ea0b71408d"
+    },
+    {
+      "question_id": "04b2864e0bdb11eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "7435b0297e7e7442871ec7e4d1cc43ad0afb9e48f43d4bd81d04fff197d207d6"
+    },
+    {
+      "question_id": "77cecc800bb011ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "df7f90b9bf61b6675a04cb7f02ea37b852832364d28dfe43ad90c7bd852c225f"
+    },
+    {
+      "question_id": "fdccfa1a088011ebbd6dac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "514f6b4a51f9d682971f2186a178c99b979f483912188f0198c90572d91fd1ca"
+    },
+    {
+      "question_id": "c9983efa086511ebbd5eac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "a4c6fcdd104dce2bc3b992a12cd5a14d175bdc7525a672f539b0a08df88b6c7c"
+    },
+    {
+      "question_id": "b249aa840bdc11eba7f7acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "compositional",
+      "question_sha256": "994f205daf3c8ae02c1e168d6ca4d351cba92e421b323010678b9519d7a60cb3"
+    },
+    {
+      "question_id": "914033c60baf11ebab90acde48001122",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "inference",
+      "question_sha256": "c43baf5f1ce47812c80194eb85d44c8e908af7a88ac7c334f82f82d1611fa0d9"
+    },
+    {
+      "question_id": "4dca6f59089e11ebbd78ac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "bridge_comparison",
+      "question_sha256": "8c56b12ba5258b7b900f1a2d43387b33aceccc1532e818eab9fed86ee82c869b"
+    },
+    {
+      "question_id": "09ede27e08fd11ebbdadac1f6bf848b6",
+      "dataset": "2wikimultihopqa",
+      "source": "2wiki_raw_dev",
+      "observation": "new_to_this_study",
+      "stratum": "comparison",
+      "question_sha256": "e2beb838080e2dff54c1e6f22bf9ca7056d0e5e116dcd22777c9299196125010"
+    }
+  ]
+}

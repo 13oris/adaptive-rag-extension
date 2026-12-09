@@ -1,0 +1,89 @@
+{
+  "source_sha256": {
+    "musique_raw_dev": "322874c95ffcff69087246eb4b4d2bc4a1f6cb1849d03d2bfa5edcf28e5d53b7"
+  },
+  "purpose": "same-question Phase 4 Phase 4.5 benchmark; never Test",
+  "reference_phase4_commit": "0dcd8c9c8aefe051427b6d2e1d698b01799cbd0e",
+  "questions": [
+    {
+      "dataset": "musique",
+      "question_id": "2hop__354635_174222",
+      "stratum": "2-hop",
+      "source": "musique_raw_dev",
+      "observation": "phase4_previously_measured",
+      "question_sha256": "ef93f143148463111d19462718325d18d2995a87ff6f7462e1beb0fab9f4f74e"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop2__565959_223623_162182",
+      "stratum": "3-hop",
+      "source": "musique_raw_dev",
+      "observation": "phase4_previously_measured",
+      "question_sha256": "fc491248ad6d8e88e044027dedaaae70c6437781650b91216a34890dc35f4134"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop3__710473_354093_254885_76356",
+      "stratum": "4-hop",
+      "source": "musique_raw_dev",
+      "observation": "phase4_previously_measured",
+      "question_sha256": "7537e6aad6caab0bf0d52e8f44efae5c4004e5f1d95c89fa1aa14a9df144cc82"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__9930_21567",
+      "stratum": "2-hop",
+      "source": "musique_raw_dev",
+      "observation": "phase4_previously_measured",
+      "question_sha256": "4d68da299a46a0db54eb370d174c53c4339afaa009a304ce049470846ab72eee"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop1__622497_160088_49779",
+      "stratum": "3-hop",
+      "source": "musique_raw_dev",
+      "observation": "phase4_previously_measured",
+      "question_sha256": "3dfe0cd1fe158053c09280e60bbd13d6b22b972680024343a507724121330d68"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop1__638988_17130_70784_79935",
+      "stratum": "4-hop",
+      "source": "musique_raw_dev",
+      "observation": "phase4_previously_measured",
+      "question_sha256": "fae6d713fed42f1013394c21bf35307d41edc948b21dacc3a31f1ff4e9a8c061"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__95773_51329",
+      "stratum": "2-hop",
+      "source": "musique_raw_dev",
+      "observation": "phase4_previously_measured",
+      "question_sha256": "2508a265bb3b98c665c040ff2d3c0204491a979c992940a58a38d7f31ad94ed5"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop1__131102_39743_24526",
+      "stratum": "3-hop",
+      "source": "musique_raw_dev",
+      "observation": "phase4_previously_measured",
+      "question_sha256": "4ef2f2ba5fc62d100df1602f53b459c5dbe89d5579c72db35ac8a94e7b6845ab"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop3__31333_29339_508306_70744",
+      "stratum": "4-hop",
+      "source": "musique_raw_dev",
+      "observation": "phase4_previously_measured",
+      "question_sha256": "038479563ae1645ca7603ae5f5cc333486d12680e84af3d7fd4afdbb36a9a456"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__739909_807845",
+      "stratum": "2-hop",
+      "source": "musique_raw_dev",
+      "observation": "phase4_previously_measured",
+      "question_sha256": "9ad042043cc409b0a9769558cde3c13fe422fd76eb2bdefcb2659847c6a76ff8"
+    }
+  ]
+}
