@@ -1,0 +1,249 @@
+{
+  "source_sha256": {
+    "musique_raw_dev": "322874c95ffcff69087246eb4b4d2bc4a1f6cb1849d03d2bfa5edcf28e5d53b7"
+  },
+  "upstream": "0c88670af8707667eb5c1163151bb5ce61b14acb",
+  "source_phase4_manifest_sha256": "556ed9e62692822a60b1b0b7905ac75382895be0a0bec89f3cc9798fc65fbb59",
+  "questions": [
+    {
+      "dataset": "musique",
+      "question_id": "2hop__160223_58067",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "2-hop",
+      "question_sha256": "8ba473e4f91fde119005c2ea101709289adec54582760792dc6c1fac8cd26aa0"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop2__132957_595371_40768",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "3-hop",
+      "question_sha256": "cd0875e703c98e7ca307f838ff4d570bf93860c562626a621c476f0d58e80aab"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop1__88342_49853_128008_87812",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "4-hop",
+      "question_sha256": "e9160081686c9f6e8df84c75807e5770e962745c266dc4d39968c80747dfa032"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__121145_561444",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "2-hop",
+      "question_sha256": "b628d1902026efd50ce8225340bdd5ff939a9386592615af274d3805f3bc1ea0"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop1__865037_214799_259594",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "3-hop",
+      "question_sha256": "3428511f85dfd0f2ae5d9ef809f7f9f445a04085b967d61bb621ca58b4b300c6"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop1__625463_229349_66759_54221",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "4-hop",
+      "question_sha256": "5b6ae2ed64bde840137636356aaf8ba97ea2938bea07d31ce7eef1c6bbde6126"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__95878_88628",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "2-hop",
+      "question_sha256": "2d0f4aeb567081c8d7005eb5d25cfa733dd4487dabc3bee5bff783dea8824217"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop1__140554_2053_52946",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "3-hop",
+      "question_sha256": "d66a570a354cb68e7949649fea910c6e733da26fb52db5c227debb125d04edb0"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop1__711773_508773_85832_745702",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "4-hop",
+      "question_sha256": "3d16c3d6debed412b0c4802f2be05a901d6b331ee99b721158e7208f1c95619b"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__17455_21567",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "2-hop",
+      "question_sha256": "350ec454248113d4e472157347295ae0828a2a4a5f85fe674124217201b855a6"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop2__90098_79978_10557",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "3-hop",
+      "question_sha256": "8b61a504f15f9f8e2b4861dcbe67bf872b849379b01afcc32d62905a57ca714e"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop3__524186_219173_548463_72134",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "4-hop",
+      "question_sha256": "e31b555cd2758d00073c3b490eaebd23232cd7be031ba0fab7627d4e780ce13d"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__75207_53316",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "2-hop",
+      "question_sha256": "f335158409f0c755882283fee871188498568f09e3087ed5ea7f1e8e87a3623d"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop1__17192_78396_157843",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "3-hop",
+      "question_sha256": "1be6a8e25ddad58333b7fc638ae65354a91acef1b1fab569c2a6b722dc6c73fd"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop1__88342_75218_128008_89859",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "4-hop",
+      "question_sha256": "0f79d4f775ac2eaf8d51d6aef50bb41397f9562407901aea62ed54dec99d27ac"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__91248_84207",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "2-hop",
+      "question_sha256": "974f98d1951241bb31d3d262515bb80fed29120c61e080cd204891789e3d8242"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop2__326964_7721_7713",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "3-hop",
+      "question_sha256": "e243fc877401fc80c50ec08fa8ca57e0170630f7f2bc51a7bab7d9e106818bd6"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop1__40316_497223_15840_36002",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "4-hop",
+      "question_sha256": "8a0078c53e9b7cc2ce8045d9c72b89b1054aec606f1c9cb1d00f02f60c3a97bc"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__525581_161450",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "2-hop",
+      "question_sha256": "f75ba5b694d7edc5607b7a7bcd27b01f4e2b8081f528acbd7f0383727aed61c9"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop1__239036_15840_36014",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "3-hop",
+      "question_sha256": "ae0d53cfcdb0bb8020119cfd66b83c91c7492f71b32765efa35d47c74e7513c5"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop2__103790_14670_8987_8974",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "4-hop",
+      "question_sha256": "08d56484d10d285c8230679e3a2343eb5c4dc8b44d199b3ca676b466ba7be321"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__13986_40169",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "2-hop",
+      "question_sha256": "9aef79b03de976c707afbf71ec2f271f5e9e7777a7775efb9760d6e9b0f27e00"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop1__506062_792411_51423",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "3-hop",
+      "question_sha256": "6c4611f38dca55c8b8e6183c3f2829fec6e9246c71f48b70378fd3652d4c8355"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop1__690653_378185_282674_759393",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "4-hop",
+      "question_sha256": "37c6633b96c59a86fefa5d9445e00202c2dcbafeea8dbcddb3e2c573bfb6faa2"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__852122_150107",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "2-hop",
+      "question_sha256": "11610f38e60fe7150c7337762cab7f87182bb556ad9c5e8f0b29f05d73aac317"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop2__668732_223623_162182",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "3-hop",
+      "question_sha256": "2b4be388d295c7f3ca8f70c24121bbb961731f75b619ce2c1924726a472a8c6b"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop1__228808_49925_13759_736921",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "4-hop",
+      "question_sha256": "87b4492839a6976def34dbb08d8634d17e2a0bb32992343d38acb6c905e00198"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "2hop__85753_64503",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "2-hop",
+      "question_sha256": "7c8992940e02b3560dd13fb1ccbe0d924051f2c58695d054c5f2a0f95b573af5"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "3hop1__106900_443779_52195",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "3-hop",
+      "question_sha256": "0cd56a63a99ca65cf61adbdcc171eef394a93d5eff291527d23219f49582f75c"
+    },
+    {
+      "dataset": "musique",
+      "question_id": "4hop1__88342_49853_128008_80286",
+      "source": "musique_raw_dev",
+      "observation": "sealed_mps",
+      "stratum": "4-hop",
+      "question_sha256": "ea5dc2e2d55ebe5b884d959699a3780444b3ce538a87a7ee80592edf650bd064"
+    }
+  ]
+}

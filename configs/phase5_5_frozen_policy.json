@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "phase5_evaluation_commit": "d71eb34907ae38ddd3643fa52983f50e610c1f16",
+  "phase5_frozen_policy_commit": "c3e3dac5fe502c0be63f8ab1e0e0e03a93ea8c06",
+  "phase5_frozen_policy_sha256": "1cdd4c1d3cdbf47dec893ede8660cd398c59351b374eaa389aa4c7f3a19b134f",
+  "source_cache_sha256": "327e5c8cbab528029663f98f07db63dd42f33ba4c853ced534e6a29091f4df86",
+  "order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "tie_break": "A_then_B_then_C",
+  "probability": "raw",
+  "classifier": {
+    "weights_sha256": "8b379b629aba6c4cd69e299462e7f321d9622384a1511387ee357d642e3fa5e2",
+    "config_sha256": "a8d1157866aadd5c07ed3c0f7e326961655826d1d804384a5d056c43109b1fd2",
+    "base_revision": "150ebc2c4b72291e770f58e6057481c8d2ed331a"
+  },
+  "temperature": 1.0230688871567604,
+  "cost": [
+    0.0,
+    0.21770182374697106,
+    1.0
+  ],
+  "cost_unit": "phase5_offline_development_mean_steps_normalized_by_C",
+  "live_manifest_sha256": "11a45f737ccf0aacdb29047c0ef37b402c876a726908c977fd70bef8cb0f9708",
+  "sealed_mps_manifest_sha256": "464f119c4c78eb7d760cce741e2186651a594c65900fc8127d8c4d8ba761968d",
+  "sealed_mps_original_manifest_sha256": "556ed9e62692822a60b1b0b7905ac75382895be0a0bec89f3cc9798fc65fbb59",
+  "router_cv_assignments_sha256": "1ea889eec83e104bef471a35fae7742796c0796ad32f81ea721c0544d0003fac",
+  "train_reuse_posteriors_sha256": "acd9b5d1b6e1a0a002f4fbf598c8279db0d15f4b55686fe14cea8846c6bb0f65",
+  "empirical_scale": 0.41935316238750225,
+  "primary": "hybrid",
+  "reference": "raw_argmax",
+  "secondary": [
+    "frozen_zero_one_cost",
+    "frozen_empirical_balanced",
+    "revised_empirical",
+    "fixed_A",
+    "fixed_B",
+    "fixed_C",
+    "budget_fixed_mixture",
+    "budget_random",
+    "probability_shuffled",
+    "oracle"
+  ],
+  "selection": {
+    "outer_folds": 5,
+    "inner_folds": 4,
+    "seed": 13370,
+    "alpha_grid": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      1
+    ],
+    "lambda_grid": [
+      0,
+      0.001,
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      0.5,
+      1
+    ],
+    "margin": 0.01,
+    "min_step_saving": 0.01,
+    "min_secondary_share": 0.01,
+    "fit_cohort_n": 2609,
+    "population": "router_mixed_includes_classifier_train_reuse",
+    "historical_outcomes_used_for_fitting": false
+  },
+  "evaluation": {
+    "datasets_averaged_equally": true,
+    "paired_bootstrap_replicates": 2000,
+    "historical_step": "official_retrieval_and_generate_step",
+    "live_step": "observed_BM25_retrieval_calls_final_attempt",
+    "live_latency": "paired_reuse_warm_strategy_only",
+    "terminal_failure_quality": 0,
+    "missing_triplet": "reject_incomplete",
+    "live_report_strata": [
+      "new_to_this_study",
+      "previously_observed_offline",
+      "sealed_mps"
+    ]
+  },
+  "routes": {
+    "frozen_zero_one_cost": {
+      "alpha": 0,
+      "lambda": 0.05,
+      "loss": [
+        [
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    "frozen_empirical_balanced": {
+      "alpha": null,
+      "lambda": 0.05,
+      "loss": [
+        [
+          0.12614889830770915,
+          0.12754313434175377,
+          0.12491043421994591
+        ],
+        [
+          0.06243631359897235,
+          0.05362675189867896,
+          0.07026162117124601
+        ],
+        [
+          0.047264018669149206,
+          0.059352253821925105,
+          0.03652634961198208
+        ]
+      ]
+    },
+    "revised_empirical": {
+      "alpha": 1,
+      "lambda": 0.001,
+      "loss": [
+        [
+          0.0,
+          1.0,
+          0.5607734827137626
+        ],
+        [
+          0.43649303132139267,
+          0.08104766384951967,
+          0.4340223755032098
+        ],
+        [
+          0.36309740898004744,
+          0.21745757448647063,
+          0.07534917286139811
+        ]
+      ]
+    },
+    "hybrid": {
+      "alpha": 0.5,
+      "lambda": 0.2,
+      "loss": [
+        [
+          0.0,
+          1.0,
+          0.7803867413568812
+        ],
+        [
+          0.7182465156606963,
+          0.040523831924759834,
+          0.7170111877516049
+        ],
+        [
+          0.6815487044900237,
+          0.6087287872432353,
+          0.037674586430699056
+        ]
+      ]
+    }
+  },
+  "development_selections": {
+    "revised_empirical": {
+      "cohort": "all",
+      "alpha": 1,
+      "lambda": 0.001,
+      "n": 2609,
+      "em": 0.29720106303880556,
+      "f1": 0.41054649832302853,
+      "accuracy": 0.3584728365133459,
+      "steps": 3.876239031090065,
+      "regret": 0.0738059875580636,
+      "share_A": 0.0,
+      "share_B": 0.19927379510868026,
+      "share_C": 0.8007262048913198,
+      "delta_f1": 0.011324743638109869,
+      "step_saving_rate": -0.7846650618285511,
+      "within_f1_margin": true,
+      "step_saving_at_least_1pct": false,
+      "multiple_strategies": true,
+      "nontrivial_strategy_share": true,
+      "development_joint_target": false,
+      "selection_status": "quality_fallback"
+    },
+    "hybrid": {
+      "cohort": "all",
+      "alpha": 0.5,
+      "lambda": 0.2,
+      "n": 2609,
+      "em": 0.28080528991402337,
+      "f1": 0.38970416789114465,
+      "accuracy": 0.3398583503857843,
+      "steps": 1.6030398328307962,
+      "regret": 0.09464831798994755,
+      "share_A": 0.0,
+      "share_B": 0.8271833715548982,
+      "share_C": 0.17281662844510182,
+      "delta_f1": -0.009517586793774013,
+      "step_saving_rate": 0.26194201146360374,
+      "within_f1_margin": true,
+      "step_saving_at_least_1pct": true,
+      "multiple_strategies": true,
+      "nontrivial_strategy_share": true,
+      "development_joint_target": true,
+      "selection_status": "joint_target"
+    }
+  },
+  "controls": {
+    "expected_normalized_cost": 0.3528959570057715,
+    "fixed_weights": [
+      0.0,
+      0.8271833715548983,
+      0.17281662844510173
+    ],
+    "random_weights": [
+      0.6471040429942285,
+      0.0,
+      0.3528959570057715
+    ],
+    "seed": 13671
+  }
+}
