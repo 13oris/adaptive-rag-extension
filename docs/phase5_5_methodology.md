@@ -43,3 +43,16 @@ Argmax 대비 F1 감소가 1%p 이내이고 상대 Step 절감이 최소 1%인 �
 역사 Test를 평가하기 전에 M4 대 M0을 1차 비교, M1/2/3 및 대조군을 2차 비교로 동결한다. 고정 정책의 Git commit, 체크섬, 체크포인트, 원래 Live manifest, MPS 봉인 manifest의 해시를 저장한다. 이후 역사 Test는 기존 3,000문항에 대한 탐색 재분석이다. 차이는 데이터셋 층화 및 문항 pairing을 유지하는 percentile bootstrap 2,000회로 보고하며 학습·튜닝 불확실성까지 포함한 구간으로 해석할 수 없다.
 
 [기존 Phase 5 평가](phase6_offline_results.md) · [독립 실행 연결](phase6_independent_evaluation_plan.md)
+
+## 결과 재현
+
+저장소 루트에서 고정 공식 체크아웃 경로를 `ADAPTIVE_RAG_UPSTREAM`에 지정하고 `requirements/strategy.txt`의 환경을 사용한다. `ASSETS`는 Phase 4.5 Drive 이전 파일 중 `artifacts`의 로컬 복사본이다. 기존 Phase 4.5 posterior 및 replay export는 Git 제외 경로 `.cache-local-m3/phase45/offline-mps/`에 있다. `--phase45`로 별도 위치를 지정할 수 있다.
+
+```bash
+python scripts/run_phase55.py historical --cache "$ASSETS/replay.jsonl.gz" \
+  --policy-commit 63a90d8e2328dccda6642a055f9a4d70dc7de09a
+python scripts/plot_phase55.py
+python -m unittest discover -s tests -v
+```
+
+Dev 단계의 명령 순서는 같은 `run_phase55.py`의 `audit` → `classify-train` → `freeze`다. `audit`과 `freeze`는 동일한 `--cache`, `--musique`, `--two-wiki` 자산을 사용한다. `classify-train`은 `--adapter`로 epoch-03을 확인하고 MPS에서 batch size 12로 허용된 Train 902문항의 확률만 추출했다. 동결 정책이 이미 있는 checkout에서는 감사와 동결 출력을 보호한다.

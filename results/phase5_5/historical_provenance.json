@@ -1,0 +1,44 @@
+{
+  "rows": 3000,
+  "sha256": "25f86b2bc5375760419a4cd000715fd31d3e96ee94216e045072f548ad2e210d",
+  "metric_profiles_strategy_rows": [
+    {
+      "dataset": "2wikimultihopqa",
+      "profile": "official_answer",
+      "n": 1500
+    },
+    {
+      "dataset": "hotpotqa",
+      "profile": "official_answer",
+      "n": 1500
+    },
+    {
+      "dataset": "musique",
+      "profile": "released_context_aliases",
+      "n": 1500
+    },
+    {
+      "dataset": "nq",
+      "profile": "official_answer",
+      "n": 1500
+    },
+    {
+      "dataset": "squad",
+      "profile": "official_answer",
+      "n": 1500
+    },
+    {
+      "dataset": "trivia",
+      "profile": "official_answer",
+      "n": 1500
+    }
+  ],
+  "official_silver_vs_replay_em_priority_mismatch": 31,
+  "scope": "previously_observed_exploratory",
+  "policy_lock_commit": "63a90d8e2328dccda6642a055f9a4d70dc7de09a",
+  "policy_sha256": "101c240b9fbb00939f6bfe384b0d21d4cea1aa7ec3e51c862c64688b2e4c31ec",
+  "independent_test_n": 0,
+  "cuda_inference_run": false,
+  "sealed_mps_scored": false,
+  "phase5_metrics_match": true
+}
