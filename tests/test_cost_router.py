@@ -1,6 +1,7 @@
 import random
 import unittest
 
+from _fixtures import extension_imports  # noqa: F401
 from adaptive_rag_extension.cost_router import ARMS, CostRouter, ZERO_ONE, calibrated
 
 

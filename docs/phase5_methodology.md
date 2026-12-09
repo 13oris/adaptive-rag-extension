@@ -39,3 +39,15 @@ seed 13370으로 dataset×silver 층화를 고려한 5-fold StratifiedGroupKFold
 정적 혼합은 Dev에서 Balanced out-of-fold 선택의 평균 예측 비용과 같은 비용을 가진 A/B/C 혼합 중 Dev F1이 가장 높은 비율을 사용한다. 예산 매칭 무작위는 같은 Dev 목표로 A/C 로터리 비율을 계산한 뒤 데이터셋별 정수 할당량을 시드로 순열한다. 역사 Test 결과의 실제 평균 Step은 조건부 realized Step 때문에 달라질 수 있다. 각 ablation에서 Balanced λ를 고정하며 경험손실-only에는 λ=0을 사용한다. 0-1과 λ=0의 동일성은 단위 테스트에서 확인한다.
 
 Offline Accuracy는 원본 정규화 정답 문자열 포함률이다. 모든 전략의 EM/F1에 같은 캐시 스코어러를 사용하고 별칭 지원 프로필의 차이를 보고한다. F1 regret은 선택 전략과 문항별 Oracle 간의 격차다. 구간은 데이터셋별 문항 단위 paired bootstrap 2,000회로 계산한 명목상 95% percentile 구간이며, 정책을 다시 적합하지 않는다. 논문의 Adaptive-RAG를 인용 수치로 제시한다. 현재 Argmax는 Phase 3 LoRA 체크포인트로 독립 학습한 라우터다. [원 논문 Table 1](https://arxiv.org/html/2403.14403v1#S5.T1)
+
+## 재현 명령
+
+저장소 루트에서 고정 upstream checkout에 `ADAPTIVE_RAG_UPSTREAM`을 지정한다. `requirements/strategy.txt`의 NumPy 2.2.6, SciPy 1.15.3, scikit-learn 1.6.1과 `requirements/base.txt`의 matplotlib 3.10.9가 검증 환경이다. `PHASE45`에는 기존 Dev/Test export, split audit, posteriors protocol과 JSONL이 있어야 한다. `REPLAY_CACHE`는 Drive 이전 목록의 공식 `replay.jsonl.gz`다.
+
+```bash
+python scripts/run_phase5.py freeze --verify-existing --cache "$REPLAY_CACHE" --phase45 "$PHASE45"
+python scripts/run_phase5.py evaluate --cache "$REPLAY_CACHE" --phase45 "$PHASE45" \
+  --policy-commit c3e3dac5fe502c0be63f8ab1e0e0e03a93ea8c06
+python scripts/plot_phase6.py
+python -m unittest discover -s tests -v
+```

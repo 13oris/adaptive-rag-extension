@@ -1,0 +1,137 @@
+{
+  "rows": 3000,
+  "sha256": "25f86b2bc5375760419a4cd000715fd31d3e96ee94216e045072f548ad2e210d",
+  "metric_profiles_strategy_rows": [
+    {
+      "dataset": "2wikimultihopqa",
+      "profile": "official_answer",
+      "n": 1500
+    },
+    {
+      "dataset": "hotpotqa",
+      "profile": "official_answer",
+      "n": 1500
+    },
+    {
+      "dataset": "musique",
+      "profile": "released_context_aliases",
+      "n": 1500
+    },
+    {
+      "dataset": "nq",
+      "profile": "official_answer",
+      "n": 1500
+    },
+    {
+      "dataset": "squad",
+      "profile": "official_answer",
+      "n": 1500
+    },
+    {
+      "dataset": "trivia",
+      "profile": "official_answer",
+      "n": 1500
+    }
+  ],
+  "official_silver_vs_replay_em_priority_mismatch": 31,
+  "scope": "previously_observed_offline",
+  "freeze_git_commit": "c3e3dac5fe502c0be63f8ab1e0e0e03a93ea8c06",
+  "policy_sha256": "1cdd4c1d3cdbf47dec893ede8660cd398c59351b374eaa389aa4c7f3a19b134f",
+  "source_cache_sha256": "327e5c8cbab528029663f98f07db63dd42f33ba4c853ced534e6a29091f4df86",
+  "source_counts": {
+    "flan_t5_xl": 18000,
+    "flan_t5_xxl": 18000,
+    "gpt": 18000
+  },
+  "datasets": {
+    "2wikimultihopqa": 500,
+    "hotpotqa": 500,
+    "musique": 500,
+    "nq": 500,
+    "squad": 500,
+    "trivia": 500
+  },
+  "class_distribution": {
+    "2wikimultihopqa": {
+      "A": 130,
+      "B": 88,
+      "C": 282
+    },
+    "hotpotqa": {
+      "A": 83,
+      "B": 110,
+      "C": 307
+    },
+    "musique": {
+      "A": 12,
+      "B": 54,
+      "C": 434
+    },
+    "nq": {
+      "A": 71,
+      "B": 408,
+      "C": 21
+    },
+    "squad": {
+      "A": 18,
+      "B": 468,
+      "C": 14
+    },
+    "trivia": {
+      "A": 125,
+      "B": 358,
+      "C": 17
+    }
+  },
+  "classifier_overlap": {
+    "id": 0,
+    "normalized_question": 0,
+    "either": 0
+  },
+  "development_overlap": {
+    "id": 0,
+    "normalized_question": 0,
+    "either": 0
+  },
+  "classifier_overlap_by_split": {
+    "validation": {
+      "id": 0,
+      "normalized_question": 0,
+      "either": 0
+    },
+    "calibration": {
+      "id": 0,
+      "normalized_question": 0,
+      "either": 0
+    },
+    "test": {
+      "id": 0,
+      "normalized_question": 0,
+      "either": 0
+    },
+    "train": {
+      "id": 0,
+      "normalized_question": 0,
+      "either": 0
+    }
+  },
+  "classifier_near_duplicates": {
+    "threshold": 0.95,
+    "unresolved_or_confirmed_pairs": 0,
+    "manually_confirmed_pairs": 0
+  },
+  "official_all_wrong_binary_fallback": {
+    "2wikimultihopqa": 235,
+    "hotpotqa": 244,
+    "musique": 376,
+    "nq": 263,
+    "squad": 340,
+    "trivia": 192
+  },
+  "all_f1_zero": 971,
+  "historical_observed_n": 3000,
+  "independent_test_n": 0,
+  "latency": "N/A",
+  "tokens": "N/A",
+  "bootstrap_replicates": 2000
+}

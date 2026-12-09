@@ -1,0 +1,6 @@
+policy,n,em_percent,f1_percent,mean_step,delta_f1_pp_vs_argmax,step_saving_percent_vs_argmax
+LoRA Argmax,3000,37.83,47.83,2.199,0.00,0.00
+Balanced,3000,34.83,44.32,1.000,-3.51,54.53
+Budget-matched Fixed B,3000,34.83,44.32,1.000,-3.51,54.53
+0–1 + cost,3000,37.73,47.76,2.040,-0.07,7.26
+Oracle,3000,45.90,57.06,0.833,9.24,62.11

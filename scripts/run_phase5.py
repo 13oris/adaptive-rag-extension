@@ -9,13 +9,14 @@ import numpy as np
 
 from _common import ROOT
 from _phase2 import UPSTREAM_SHA, sha256, upstream_path
+from _phase3 import SPLITS
 from _phase5_analysis import (BOOTSTRAPS, F1_MARGIN, MIN_STEP_SAVING, SEED, Data, choose, cv,
                               diagnostics, fit_loss, matrix_report, mixed_weights, paired_bootstrap, summarize)
 from _phase5_data import (CALIBRATION, DEVELOPMENT, PHASE45, classifier_identity, dev_groups_and_audit,
                           mps_costs, overlap, validate_cohort, vector)
 from adaptive_rag_extension.cost_router import ARMS
 from adaptive_rag_extension.io import index, read_json, read_lines, write_csv as csv_output, write_json, write_rows
-from adaptive_rag_extension.study_data import key
+from adaptive_rag_extension.study_data import candidate_pairs, key
 from colab_rosters import HISTORICAL, protected
 from colab_runs import CLASSIFIER_REPORT, PHASE3_ADAPTER_CONFIG_SHA256
 
@@ -36,11 +37,21 @@ def verify_classifier(split, parent):
     return identity
 
 
-def freeze(args):
-    if POLICY.exists():
-        raise ValueError("A policy file already exists. Preserve it and use the evaluation command.")
-    source = args.phase45 / "development_fit.jsonl.gz"
+def official_inputs():
     upstream = upstream_path()
+    released = read_json(ROOT / "data/manifests/sources.json")["archives"]
+    for archive in ("processed_data.tar.gz", "predictions.tar.gz"):
+        if sha256(upstream / archive) != released[archive]["sha256"]:
+            raise ValueError(f"Released archive checksum mismatch: {archive}")
+    return upstream
+
+
+def freeze(args):
+    existing = POLICY.exists()
+    if existing != args.verify_existing:
+        raise ValueError("Use --verify-existing exactly when a frozen policy is already present.")
+    source = args.phase45 / "development_fit.jsonl.gz"
+    upstream = official_inputs()
     audit = read_json(args.phase45 / "split_audit.json")
     if sha256(args.cache) != audit["cache_sha256"]:
         raise ValueError("The transferred archive differs from the Phase 4.5 source cache.")
@@ -94,13 +105,16 @@ def freeze(args):
               "mixture": mixture, "random_weights": random_weights, "mixture_normalized_budget": target,
               "missing_label_columns": matrices["missing_label_columns"],
               "missing_label_routing_value": matrices["missing_label_routing_value"]}
+    if existing and (read_json(POLICY) != frozen or sha256(POLICY) != POLICY.with_suffix(".sha256").read_text().split()[0]):
+        raise ValueError("Development reproduction differs from the committed policy.")
     write_json(DEV_RESULTS / "data_audit.json", report)
     write_json(DEV_RESULTS / "loss_matrix.json", matrices)
     write_json(DEV_RESULTS / "cost_vectors.json", costs)
     write_csv(DEV_RESULTS / "lambda_sweep.csv", sweep)
     write_csv(DEV_RESULTS / "development_cv_results.csv", folds)
-    write_json(POLICY, frozen)
-    POLICY.with_suffix(".sha256").write_text(f"{sha256(POLICY)}  {POLICY.name}\n")
+    if not existing:
+        write_json(POLICY, frozen)
+        POLICY.with_suffix(".sha256").write_text(f"{sha256(POLICY)}  {POLICY.name}\n")
     print(f"Frozen Development policy SHA-256 {sha256(POLICY)}")
     for name, row in selected.items():
         print(name, row["kind"], row["lambda"], f"F1={row['f1']:.6f} Steps={row['steps']:.6f}")
@@ -139,12 +153,32 @@ def cross_check_cache(cache, rows):
     return dict(counts)
 
 
+def near_against(cohort, reference):
+    primary_keys = {key(r) for r in cohort}
+    reference_keys = {key(r) for r in reference}
+    manual = {tuple(sorted((tuple(r["a"]), tuple(r["b"])))): r["same_question"]
+              for r in read_json(ROOT / "configs/near_duplicate_review.json")}
+    metadata = list({key(r): r for r in cohort + reference}.values())
+    matches = set()
+    confirmed = set()
+    for pair in candidate_pairs(metadata, .95):
+        a, b = sorted((tuple(pair["a"]), tuple(pair["b"])))
+        if a in primary_keys and b in reference_keys or b in primary_keys and a in reference_keys:
+            if manual.get((a, b), True):
+                matches.add((a, b))
+    for (a, b), same in manual.items():
+        if same and ((a in primary_keys and b in reference_keys) or (b in primary_keys and a in reference_keys)):
+            confirmed.add((a, b))
+    return {"threshold": .95, "unresolved_or_confirmed_pairs": len(matches | confirmed),
+            "manually_confirmed_pairs": len(confirmed)}
+
+
 def evaluate(args):
     commit = verify_commit(args.policy_commit)
     frozen = read_json(POLICY)
     if sha256(args.cache) != frozen["source_cache_sha256"]:
         raise ValueError("Historical evaluation must use the same official source cache.")
-    upstream = upstream_path()
+    upstream = official_inputs()
     dev = args.phase45 / "development_fit.jsonl.gz"
     if sha256(dev) != frozen["development_sha256"] or verify_classifier("test", args.phase45) != frozen["classifier"]:
         raise ValueError("Development hash or Test classifier provenance changed.")
@@ -158,7 +192,8 @@ def evaluate(args):
         raise ValueError("Historical cohort overlaps fitting data or protected hashes changed.")
     data = Data(rows)
     decisions = diagnostics(data, frozen)
-    metrics = summarize(data, decisions)
+    metrics = [{**r, "latency_seconds": "N/A", "input_tokens": "N/A", "output_tokens": "N/A"}
+               for r in summarize(data, decisions)]
     write_csv(TEST_RESULTS / "offline_metrics.csv", [r for r in metrics if r["scope"] in ("macro", "micro")])
     write_csv(TEST_RESULTS / "offline_dataset_metrics.csv", [r for r in metrics if r["scope"] not in ("macro", "micro")])
     write_csv(TEST_RESULTS / "ablation_summary.csv", [r for r in metrics if r["scope"] == "macro"])
@@ -177,6 +212,11 @@ def evaluate(args):
                 "class_distribution": {d: dict(zip(ARMS, np.bincount(data.labels[ids], minlength=3).tolist()))
                                        for d, ids in data.indices.items()},
                 "classifier_overlap": overlap(rows, classifier_rows), "development_overlap": dev_overlap,
+                "classifier_overlap_by_split": {s: overlap(rows, list(read_lines(SPLITS / f"{s}.jsonl"))) for s in hashes},
+                "classifier_near_duplicates": near_against(rows, classifier_rows),
+                "official_all_wrong_binary_fallback": dict(Counter(r["dataset"] for r in rows
+                                                                  if r["silver_source"] == "dataset_binary_fallback")),
+                "all_f1_zero": int((data.outcomes["f1"].max(axis=1) == 0).sum()),
                 "historical_observed_n": len(rows), "independent_test_n": 0, "latency": "N/A", "tokens": "N/A",
                 "bootstrap_replicates": BOOTSTRAPS})
     write_rows(args.phase45 / "phase6_historical_question_routes.jsonl.gz",
@@ -194,6 +234,7 @@ def main():
     p.add_argument("action", choices=("freeze", "evaluate"))
     p.add_argument("--cache", type=Path, required=True, help="Full transferred official replay.jsonl.gz")
     p.add_argument("--phase45", type=Path, default=PHASE45)
+    p.add_argument("--verify-existing", action="store_true", help="Recompute Dev and verify the frozen policy without replacing it.")
     p.add_argument("--policy-commit", help="Commit recording the frozen policy, required for historical evaluation.")
     a = p.parse_args()
     if a.action == "freeze":

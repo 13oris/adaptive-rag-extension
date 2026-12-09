@@ -23,7 +23,7 @@ class Data:
         self.raw = np.array([r["raw"] for r in rows])
         self.calibrated = np.array([r["calibrated"] for r in rows])
         self.argmax = self.raw.argmax(axis=1)
-        fields = {"em": "em", "f1": "f1", "steps": "official_step", "retrievals": "retrieval_steps",
+        fields = {"em": "em", "f1": "f1", "steps": "retrieval_steps",
                   "generation_calls": "llm_calls", "strategy_latency_s": "strategy_end_to_end_s"} if live else FIELDS
         self.outcomes = {metric: np.array([[r["strategies"][a][field] for a in ARMS] for r in rows], dtype=float)
                          for metric, field in fields.items()}

@@ -203,8 +203,12 @@ def live(args, upstream, items):
     index_contract = {k: origin[k] for k in ("corpus", "count", "metadata", "primary_shards", "elasticsearch", "lucene")}
     routes = read_jsonl(args.routes / "classifier_probabilities.jsonl") if args.routes else ()
     routes = {key(r): r for r in routes}
-    if args.mode == "argmax" and not {key(r) for r in items}.issubset(routes):
-        raise ValueError("Run the separate classifier pass first.")
+    timed_classification = args.mode == "argmax" or (args.mode == "policy" and args.routes is not None)
+    if timed_classification:
+        if not {key(r) for r in items}.issubset(routes):
+            raise ValueError("Run the separate classifier pass first.")
+        if any(routes[key(r)]["classification_s"] is None for r in items):
+            raise ValueError("Use a batch-size-1 classification pass for routed timing.")
     selected_policy = {}
     if args.mode == "policy":
         for r in read_jsonl(args.policy_plan):
@@ -223,6 +227,8 @@ def live(args, upstream, items):
             "max_attempts": args.max_attempts}
     if args.mode == "policy":
         lock["policy_plan_sha256"] = sha256(args.policy_plan)
+        if args.routes:
+            lock["classifier_posteriors_sha256"] = sha256(args.routes / "classifier_probabilities.jsonl")
     signature = frozen_run(args.output, lock)
     if args.mode == "fixed":
         plan = [(row, arm) for row in items for arm in "ABC"]
@@ -283,11 +289,10 @@ def live(args, upstream, items):
                     event.update(dataset=args.dataset, observation=row["observation"], stratum=row["stratum"],
                                  protocol_sha256=signature, mode=args.mode, index_uuid=origin["uuid"], attempt=attempt,
                                  finished_at=now(), classifier=route)
-                    if args.mode == "argmax":
-                        if route["classification_s"] is None:
-                            raise ValueError("Use a batch-size-1 classification pass for live Argmax timing.")
-                        event["strategy_end_to_end_s"] = event["end_to_end_s"]
+                    event["strategy_end_to_end_s"] = event["end_to_end_s"]
+                    if timed_classification:
                         event["end_to_end_s"] += route["classification_s"]
+                        event["latency_kind"] = "sum_of_separately_timed_classification_and_live_strategy"
                     if event["status"] != "pass":
                         event.update(em=0.0, f1=0.0)
                     write_json(folder / f"attempt-{attempt:03}.json", event)
@@ -315,8 +320,9 @@ def report(args):
     result = {"planned_questions": args.count, "rows": len(data), "modes": {},
               "device": protocol["device"], "attention": protocol["attention"],
               "generator_sessions": [v["loaded"] for v in sessions],
-              "clock": ("warm wall incl local search, decoding and measured batch-one classification"
-                        if args.mode == "argmax" else "warm wall incl local search and decoding")}
+              "clock": ("sum of separately timed batch-one classification and live warm strategy"
+                        if args.mode == "argmax" or (args.mode == "policy" and protocol.get("routes_sha256"))
+                        else "warm strategy wall incl local search and decoding")}
     from _phase2 import read_jsonl as read_mps
     reference = ({(r["qid"], r["selected_strategy"]): r for r in read_mps(PHASE4 / "dev_strategy_results.jsonl")
                   if r["phase4_mode"].startswith("fixed_")} if args.benchmark else {})
